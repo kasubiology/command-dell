@@ -9,7 +9,7 @@
 
 ## Overview
 
-This commit comprehensively addresses 4 interconnected issues in the KARIS-KY escrow contract:
+This commit comprehensively addresses 4 interconnected issues in the Command-dell escrow contract:
 - **Issue #414**: Version history getter coverage (test gap)
 - **Issue #415**: Migrate decision tree consolidation (documentation)
 - **Issue #416**: v7→v8 migration path (redeploy procedure)

@@ -2,7 +2,7 @@
 
 **Status:** Accepted  
 **Date:** 2026-07-28  
-**Authors:** karis-ky governance  
+**Authors:** Command-dell governance  
 
 ## Context
 

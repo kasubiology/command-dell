@@ -6,7 +6,7 @@
 // 3. No state changes occur (idempotence)
 // 4. No authorization required
 
-use karis_ky_escrow::{LiquifactEscrow, LiquifactEscrowClient};
+use command_dell_escrow::{LiquifactEscrow, LiquifactEscrowClient};
 use soroban_sdk::testutils::{Address as _, Ledger as _};
 use soroban_sdk::{Address, Env};
 

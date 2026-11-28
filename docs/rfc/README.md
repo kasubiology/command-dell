@@ -1,6 +1,6 @@
 # RFC Process — Request for Comments
 
-The RFC process is a lightweight mechanism for documenting design decisions, gathering feedback, and building institutional knowledge about the karis-ky escrow contract and broader platform architecture.
+The RFC process is a lightweight mechanism for documenting design decisions, gathering feedback, and building institutional knowledge about the Command-dell escrow contract and broader platform architecture.
 
 **RFCs differ from ADRs:**
 - **ADRs** (Architecture Decision Records): *Accepted* decisions already implemented or planned for near-term release
@@ -149,7 +149,7 @@ See [`TEMPLATE.md`](TEMPLATE.md) for the standard structure. Key sections:
 
 ### From GitHub Issue to RFC
 ```markdown
-Fixes: [#1234 — Support EURC in addition to USDC](https://github.com/karis-ky/issues/1234)
+Fixes: [#1234 — Support EURC in addition to USDC](https://github.com/Command-dell/issues/1234)
 RFC: [RFC-001: Multi-Token Support](../rfc/RFC-001-multi-token-support.md)
 ```
 

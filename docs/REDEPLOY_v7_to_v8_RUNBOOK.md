@@ -1,7 +1,7 @@
 # v7 → v8 Redeploy Runbook
 
 **Status:** Schema v8 requires redeploy (XDR struct layout changed).  
-**Release version:** See `/workspaces/KARIS-KY/escrow/src/lib.rs:SCHEMA_VERSION`  
+**Release version:** See `/workspaces/Command-dell/escrow/src/lib.rs:SCHEMA_VERSION`  
 **Last updated:** When this runbook is first created  
 
 ---

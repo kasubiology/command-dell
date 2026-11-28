@@ -398,8 +398,8 @@ fn test_append_attestation_allows_5_per_ledger_then_blocks() {
 ### Verification Checklist
 
 - [ ] Compiles: `cargo build --target wasm32v1-none --release`
-- [ ] Tests pass: `cargo test -p karis-ky_escrow`
-- [ ] Clippy passes: `cargo clippy -p karis-ky_escrow -- -D warnings`
+- [ ] Tests pass: `cargo test -p Command-dell_escrow`
+- [ ] Clippy passes: `cargo clippy -p Command-dell_escrow -- -D warnings`
 - [ ] Coverage maintained: `cargo llvm-cov --fail-under-lines 95`
 - [ ] Error code 94 added to error reference
 - [ ] DOS analysis documentation updated

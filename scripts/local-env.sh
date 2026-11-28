@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ─────────────────────────────────────────────────────────────────────────────
-# karis-ky Escrow — Local Soroban Development Environment
+# Command-dell Escrow — Local Soroban Development Environment
 # ─────────────────────────────────────────────────────────────────────────────
 #
 # Sets up a complete local Soroban standalone network for testing the escrow
@@ -41,7 +41,7 @@ NETWORK_PASSPHRASE="${NETWORK_PASSPHRASE:-Standalone Network ; February 2017}"
 CONTAINER_NAME="${CONTAINER_NAME:-stellar-local}"
 
 WASM_TARGET="wasm32-unknown-unknown"
-WASM_PATH="target/${WASM_TARGET}/release/karis_ky_escrow.wasm"
+WASM_PATH="target/${WASM_TARGET}/release/command_dell_escrow.wasm"
 
 # ── Color helpers ───────────────────────────────────────────────────────────
 
@@ -60,7 +60,7 @@ error()   { echo -e "${RED}[ERR]${NC}  $*"; exit 1; }
 
 echo ""
 echo "═══════════════════════════════════════════════════════════════"
-echo "  karis-ky Escrow — Local Development Environment Setup"
+echo "  Command-dell Escrow — Local Development Environment Setup"
 echo "  Schema v6  |  Interface v1"
 echo "═══════════════════════════════════════════════════════════════"
 echo ""
@@ -130,7 +130,7 @@ info "  TREASURY:  ${TREASURY}"
 info "Building escrow WASM..."
 
 rustup target add "${WASM_TARGET}" 2>/dev/null || true
-cargo build --target "${WASM_TARGET}" --release -p karis_ky_escrow
+cargo build --target "${WASM_TARGET}" --release -p command_dell_escrow
 
 if [ ! -f "${WASM_PATH}" ]; then
   error "WASM artifact not found at ${WASM_PATH}"

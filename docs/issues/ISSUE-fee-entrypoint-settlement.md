@@ -155,7 +155,7 @@ operator runbook, and SDK documentation.
 
 ## Environment Context
 
-- **Repository:** `KARIS-KY` Soroban escrow contracts
+- **Repository:** `Command-dell` Soroban escrow contracts
 - **Platform:** Stellar Soroban
 - **Language/toolchain:** Rust, Cargo, Soroban SDK, SEP-41 token interface
 - **Settlement actor:** configured SME; fee configuration actor should be the

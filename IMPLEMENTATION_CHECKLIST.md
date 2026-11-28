@@ -104,7 +104,7 @@
 
 ### Files Modified
 
-#### 1. `/workspaces/KARIS-KY/escrow/src/tests/yield_slippage.rs`
+#### 1. `/workspaces/Command-dell/escrow/src/tests/yield_slippage.rs`
 **Changes**: Added 7 new boundary test functions
 
 New tests added:
@@ -129,7 +129,7 @@ Preserved existing tests (now enhanced with better documentation):
 
 **Total test functions in file**: 17 ✅
 
-#### 2. `/workspaces/KARIS-KY/docs/escrow-yield-slippage.md`
+#### 2. `/workspaces/Command-dell/docs/escrow-yield-slippage.md`
 **Changes**: Enhanced documentation with threshold semantics
 
 New sections added:
@@ -199,11 +199,11 @@ New sections added:
 ### Prerequisites
 - Rust toolchain installed
 - Soroban SDK available
-- Working directory: `/workspaces/KARIS-KY/escrow`
+- Working directory: `/workspaces/Command-dell/escrow`
 
 ### Run All Slippage Tests
 ```bash
-cd /workspaces/KARIS-KY/escrow
+cd /workspaces/Command-dell/escrow
 cargo test yield_slippage --lib
 ```
 
@@ -231,7 +231,7 @@ cargo test yield_slippage --lib -- --nocapture
 
 ### Generate Coverage Report
 ```bash
-cargo llvm-cov --package karis_ky_escrow --lib yield_slippage
+cargo llvm-cov --package command_dell_escrow --lib yield_slippage
 ```
 
 ---

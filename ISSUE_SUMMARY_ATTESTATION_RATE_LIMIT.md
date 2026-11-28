@@ -163,8 +163,8 @@ if per_ledger_counter >= MAX_ATTESTATION_APPENDS_PER_LEDGER:
 
 ```bash
 cargo build --target wasm32v1-none --release
-cargo test -p karis-ky_escrow
-cargo clippy -p karis-ky_escrow -- -D warnings
+cargo test -p Command-dell_escrow
+cargo clippy -p Command-dell_escrow -- -D warnings
 cargo llvm-cov --fail-under-lines 95
 ```
 

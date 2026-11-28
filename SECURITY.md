@@ -2,7 +2,7 @@
 
 ## Supported Versions
 
-Security updates are provided for the following versions of the karis-ky escrow contracts:
+Security updates are provided for the following versions of the Command-dell escrow contracts:
 
 | Version | Supported          |
 | ------- | ------------------ |

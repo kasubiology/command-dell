@@ -155,7 +155,7 @@ plantuml -tpng docs/arch/plantuml/*.puml
 ### How to Regenerate
 
 ```bash
-cd /workspaces/KARIS-KY
+cd /workspaces/Command-dell
 
 # Generate Mermaid diagrams (embedded in Markdown)
 python3 scripts/generate_architecture_docs.py --output-dir docs/arch

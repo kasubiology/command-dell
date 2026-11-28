@@ -12,7 +12,7 @@
 
 **Current CI command:**
 ```bash
-cargo llvm-cov -p karis-ky_escrow[workspace] --fail-under-lines 95
+cargo llvm-cov -p Command-dell_escrow[workspace] --fail-under-lines 95
 ```
 
 **Workspace exclusion rule (Cargo.toml:11-14):**
@@ -41,11 +41,11 @@ exclude = ["src/test/*", "**/*_test.rs", "tests/*"]  # ← tests/* excludes inte
 
 1. Change CI command from:
    ```bash
-   cargo llvm-cov -p karis-ky_escrow[workspace] --fail-under-lines 95
+   cargo llvm-cov -p Command-dell_escrow[workspace] --fail-under-lines 95
    ```
    to:
    ```bash
-   cargo llvm-cov -p karis-ky_escrow --fail-under-lines 95
+   cargo llvm-cov -p Command-dell_escrow --fail-under-lines 95
    ```
 
 2. Update `Cargo.toml` exclude list to:
@@ -60,7 +60,7 @@ exclude = ["src/test/*", "**/*_test.rs", "tests/*"]  # ← tests/* excludes inte
 ## Verification Steps
 
 1. Make the changes above.
-2. Run locally: `cargo llvm-cov -p karis-ky_escrow --fail-under-lines 95 --summary-only`
+2. Run locally: `cargo llvm-cov -p Command-dell_escrow --fail-under-lines 95 --summary-only`
 3. Confirm integration tests are now included.
 4. Add a test with unreachable code to `escrow/tests/simulation.rs` and verify CI fails.
 

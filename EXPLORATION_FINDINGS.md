@@ -1,17 +1,17 @@
-# KARIS-KY Escrow Repository Exploration Findings
+# Command-dell Escrow Repository Exploration Findings
 
 ## Executive Summary
 
-This document details findings from a comprehensive exploration of the KARIS-KY escrow smart contract codebase, answering four specific research questions about core health metrics, investor cap operations, funding deadline functionality, and event validation testing.
+This document details findings from a comprehensive exploration of the Command-dell escrow smart contract codebase, answering four specific research questions about core health metrics, investor cap operations, funding deadline functionality, and event validation testing.
 
 ---
 
 ## Question 1: `check_escrow_health` Return Type and `time_to_maturity_secs` Semantics
 
 ### Location
-- **Public Interface**: `/workspaces/KARIS-KY/escrow/src/contract.rs` (line: `pub fn check_escrow_health(env: Env) -> (u32, i64, i64)`)
-- **Implementation**: `/workspaces/KARIS-KY/escrow/src/admin.rs` (line 568: `pub(crate) fn check_escrow_health_impl(env: Env) -> (u32, i64, i64)`)
-- **Also exported from**: `/workspaces/KARIS-KY/escrow/src/lib.rs` (via `#[contractimpl]`)
+- **Public Interface**: `/workspaces/Command-dell/escrow/src/contract.rs` (line: `pub fn check_escrow_health(env: Env) -> (u32, i64, i64)`)
+- **Implementation**: `/workspaces/Command-dell/escrow/src/admin.rs` (line 568: `pub(crate) fn check_escrow_health_impl(env: Env) -> (u32, i64, i64)`)
+- **Also exported from**: `/workspaces/Command-dell/escrow/src/lib.rs` (via `#[contractimpl]`)
 
 ### Return Type
 ```rust
@@ -84,8 +84,8 @@ let warning_type = if time_to_maturity_secs < 0
 ## Question 2: `lower_max_unique_investors` Event Emission and Documentation
 
 ### Location
-- **Public Interface**: `/workspaces/KARIS-KY/escrow/src/contract.rs` (pub fn `lower_max_unique_investors`)
-- **Implementation**: `/workspaces/KARIS-KY/escrow/src/funding.rs` (line 852: `pub(crate) fn lower_max_unique_investors_impl`)
+- **Public Interface**: `/workspaces/Command-dell/escrow/src/contract.rs` (pub fn `lower_max_unique_investors`)
+- **Implementation**: `/workspaces/Command-dell/escrow/src/funding.rs` (line 852: `pub(crate) fn lower_max_unique_investors_impl`)
 
 ### Event Emission
 
@@ -134,7 +134,7 @@ pub struct MaxUniqueInvestorsCapLowered {
 
 ### Documentation in EVENT_SCHEMA.md
 
-**YES, fully documented.** From `/workspaces/KARIS-KY/docs/EVENT_SCHEMA.md`, lines 27–57:
+**YES, fully documented.** From `/workspaces/Command-dell/docs/EVENT_SCHEMA.md`, lines 27–57:
 
 ```markdown
 ### `MaxUniqueInvestorsCapLowered`
@@ -165,7 +165,7 @@ Also referenced in Event Catalog table (line 12):
 
 ### Test Coverage
 
-Event is tested in `/workspaces/KARIS-KY/escrow/src/tests/cap_validation.rs`, function `test_lower_cap_emits_event()` (lines 865–897):
+Event is tested in `/workspaces/Command-dell/escrow/src/tests/cap_validation.rs`, function `test_lower_cap_emits_event()` (lines 865–897):
 
 ```rust
 #[test]
@@ -208,7 +208,7 @@ This test validates the event structure by converting to XDR, confirming the imp
 
 ### `DataKey::FundingDeadline` Definition
 
-Location: `/workspaces/KARIS-KY/escrow/src/storage.rs` (line 87–88)
+Location: `/workspaces/Command-dell/escrow/src/storage.rs` (line 87–88)
 
 ```rust
 /// Optional funding deadline (ledger timestamp); after it passes, new funds are rejected.
@@ -221,7 +221,7 @@ FundingDeadline,
 
 ### Operations Interacting with `DataKey::FundingDeadline`
 
-**1. SET — During Initialization** (`/workspaces/KARIS-KY/escrow/src/funding.rs`, lines 205–216)
+**1. SET — During Initialization** (`/workspaces/Command-dell/escrow/src/funding.rs`, lines 205–216)
 
 ```rust
 // Validate funding deadline
@@ -239,7 +239,7 @@ if let Some(deadline) = funding_deadline {
 
 Called from `init_impl` and `init_with_guardian_impl` in both `lib.rs` and `funding.rs`.
 
-**2. READ — Get Deadline** (`/workspaces/KARIS-KY/escrow/src/funding.rs`, lines 481–485)
+**2. READ — Get Deadline** (`/workspaces/Command-dell/escrow/src/funding.rs`, lines 481–485)
 
 ```rust
 pub(crate) fn get_funding_deadline_impl(env: Env) -> Option<u64> {
@@ -249,7 +249,7 @@ pub(crate) fn get_funding_deadline_impl(env: Env) -> Option<u64> {
 
 Public read-only getter (exported from contract.rs).
 
-**3. CHECK — Expiry Status** (`/workspaces/KARIS-KY/escrow/src/funding.rs`, lines 488–495)
+**3. CHECK — Expiry Status** (`/workspaces/Command-dell/escrow/src/funding.rs`, lines 488–495)
 
 ```rust
 pub(crate) fn is_funding_expired_impl(env: Env) -> bool {
@@ -263,7 +263,7 @@ pub(crate) fn is_funding_expired_impl(env: Env) -> bool {
 
 Public read-only status check.
 
-**4. ENFORCE — Reject Expired Funding** (`/workspaces/KARIS-KY/escrow/src/funding.rs`, lines 1085–1093)
+**4. ENFORCE — Reject Expired Funding** (`/workspaces/Command-dell/escrow/src/funding.rs`, lines 1085–1093)
 
 ```rust
 // Check funding deadline
@@ -295,7 +295,7 @@ Embedded in `fund_impl` to block contributions after deadline expires.
 
 ### Location of EVENT_SCHEMA.md
 
-**File**: `/workspaces/KARIS-KY/docs/EVENT_SCHEMA.md`
+**File**: `/workspaces/Command-dell/docs/EVENT_SCHEMA.md`
 
 **Size**: ~600 lines  
 **Scope**: Complete authoritative reference for all contract events and their Soroban layout (topics and data fields).
@@ -306,7 +306,7 @@ Embedded in `fund_impl` to block contributions after deadline expires.
 
 #### Primary Event Validation Test
 
-**File**: `/workspaces/KARIS-KY/escrow/src/tests/cap_validation.rs`  
+**File**: `/workspaces/Command-dell/escrow/src/tests/cap_validation.rs`  
 **Function**: `test_lower_cap_emits_event()` (lines 865–897)
 
 ```rust
@@ -346,10 +346,10 @@ fn test_lower_cap_emits_event() {
 
 #### Test Suite Coverage
 
-The test suite includes multiple other event validation patterns (from `/workspaces/KARIS-KY/escrow/src/tests/`):
+The test suite includes multiple other event validation patterns (from `/workspaces/Command-dell/escrow/src/tests/`):
 
-- `/workspaces/KARIS-KY/escrow/src/tests/cap_validation.rs`: Tests for `MaxUniqueInvestorsCapLowered`
-- `/workspaces/KARIS-KY/escrow/src/tests/health_warnings.rs`: Tests that validate health warning emissions
+- `/workspaces/Command-dell/escrow/src/tests/cap_validation.rs`: Tests for `MaxUniqueInvestorsCapLowered`
+- `/workspaces/Command-dell/escrow/src/tests/health_warnings.rs`: Tests that validate health warning emissions
 - Other tests in the `tests/` directory use `env.events().all()` and `env.auths()` patterns
 
 ### EVENT_SCHEMA.md Coverage
@@ -414,7 +414,7 @@ This pattern ensures:
 | **2. Event tested** | **YES** | `cap_validation.rs` line 865–897 | `test_lower_cap_emits_event()` validates XDR |
 | **3. `FundingDeadlineSet` event exists** | **NO** | All of `events.rs` | No dedicated event; set silently at init |
 | **3. `DataKey::FundingDeadline` operations** | SET (init), GET, CHECK, ENFORCE | `storage.rs` line 87, `funding.rs` multiple | No clear/update; write-once immutable |
-| **4. EVENT_SCHEMA.md location** | `/workspaces/KARIS-KY/docs/EVENT_SCHEMA.md` | 600+ lines | Authoritative Soroban layout reference |
+| **4. EVENT_SCHEMA.md location** | `/workspaces/Command-dell/docs/EVENT_SCHEMA.md` | 600+ lines | Authoritative Soroban layout reference |
 | **4. Event validation tests exist** | **YES** | `cap_validation.rs` + multiple test suites | Uses `env.events().all()` and `.to_xdr()` patterns |
 
 ---
@@ -422,12 +422,12 @@ This pattern ensures:
 ## Code References Summary
 
 ### Key Files
-- **Contract Interface**: `/workspaces/KARIS-KY/escrow/src/contract.rs`
-- **Admin Functions**: `/workspaces/KARIS-KY/escrow/src/admin.rs`
-- **Funding Operations**: `/workspaces/KARIS-KY/escrow/src/funding.rs`
-- **Event Definitions**: `/workspaces/KARIS-KY/escrow/src/events.rs`
-- **Storage Keys**: `/workspaces/KARIS-KY/escrow/src/storage.rs`
-- **Schema Documentation**: `/workspaces/KARIS-KY/docs/EVENT_SCHEMA.md`
-- **Cap Validation Tests**: `/workspaces/KARIS-KY/escrow/src/tests/cap_validation.rs`
-- **Health Warning Tests**: `/workspaces/KARIS-KY/escrow/src/tests/health_warnings.rs`
+- **Contract Interface**: `/workspaces/Command-dell/escrow/src/contract.rs`
+- **Admin Functions**: `/workspaces/Command-dell/escrow/src/admin.rs`
+- **Funding Operations**: `/workspaces/Command-dell/escrow/src/funding.rs`
+- **Event Definitions**: `/workspaces/Command-dell/escrow/src/events.rs`
+- **Storage Keys**: `/workspaces/Command-dell/escrow/src/storage.rs`
+- **Schema Documentation**: `/workspaces/Command-dell/docs/EVENT_SCHEMA.md`
+- **Cap Validation Tests**: `/workspaces/Command-dell/escrow/src/tests/cap_validation.rs`
+- **Health Warning Tests**: `/workspaces/Command-dell/escrow/src/tests/health_warnings.rs`
 

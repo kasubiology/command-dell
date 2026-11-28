@@ -79,7 +79,7 @@ Added comprehensive tests verifying that claim behavior flips exactly at the thr
 
 ### 4. Threshold Semantics Documentation ✅
 
-Updated `/workspaces/KARIS-KY/docs/escrow-yield-slippage.md` with:
+Updated `/workspaces/Command-dell/docs/escrow-yield-slippage.md` with:
 
 #### New Sections Added:
 1. **Threshold Boundary Semantics Table**
@@ -136,12 +136,12 @@ Updated `/workspaces/KARIS-KY/docs/escrow-yield-slippage.md` with:
 
 ### File Changes
 
-1. **`/workspaces/KARIS-KY/escrow/src/tests/yield_slippage.rs`**
+1. **`/workspaces/Command-dell/escrow/src/tests/yield_slippage.rs`**
    - Added 7 new boundary tests
    - Enhanced existing tests with better comments
    - Covers all acceptance criteria
 
-2. **`/workspaces/KARIS-KY/docs/escrow-yield-slippage.md`**
+2. **`/workspaces/Command-dell/docs/escrow-yield-slippage.md`**
    - Added "Threshold Boundary Semantics" section
    - Added "Key Implications" subsection
    - Added "Practical Configuration Guidance" table
@@ -149,7 +149,7 @@ Updated `/workspaces/KARIS-KY/docs/escrow-yield-slippage.md` with:
    - Added test boundaries reference table
    - Updated "Validation Rules" with boundary behavior
 
-### Code Validation Logic (Existing in `/workspaces/KARIS-KY/escrow/src/funding.rs`)
+### Code Validation Logic (Existing in `/workspaces/Command-dell/escrow/src/funding.rs`)
 
 ```rust
 // Validate and store yield slippage threshold
@@ -203,19 +203,19 @@ if threshold > 0 {
 
 ## Verification Steps (For Code Review)
 
-1. **Review test file**: `/workspaces/KARIS-KY/escrow/src/tests/yield_slippage.rs`
+1. **Review test file**: `/workspaces/Command-dell/escrow/src/tests/yield_slippage.rs`
    - Verify all 7 new tests follow naming convention
    - Verify boundary values: 0, 1, 9999, 10000, 10001
    - Verify claim tests cover sub-threshold, at-threshold, above-threshold
 
-2. **Review documentation**: `/workspaces/KARIS-KY/docs/escrow-yield-slippage.md`
+2. **Review documentation**: `/workspaces/Command-dell/docs/escrow-yield-slippage.md`
    - Verify "Threshold Boundary Semantics" table is clear
    - Verify "Practical Configuration Guidance" matches implementation
    - Verify test list is complete and accurate
 
 3. **Run tests** (requires Rust environment):
    ```bash
-   cd /workspaces/KARIS-KY/escrow
+   cd /workspaces/Command-dell/escrow
    cargo test yield_slippage --lib
    ```
 

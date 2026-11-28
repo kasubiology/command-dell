@@ -11,19 +11,19 @@ Enable automatic yield distribution with proper governance controls:
 
 ### ✅ 1. Code Implementation
 
-**File: `/workspaces/KARIS-KY/escrow/src/lib.rs`** (Lines 2991-2998)
+**File: `/workspaces/Command-dell/escrow/src/lib.rs`** (Lines 2991-2998)
 - Added missing helper function: `yield_auto_distribution_enabled(env: &Env) -> bool`
 - Reads from `DataKey::YieldAutoDistributionEnabled` with safe default `false`
 - Enables three contract entry points to function correctly
 
 **Files: Existing implementations verified**
-- `/workspaces/KARIS-KY/escrow/src/settlement.rs`: `enable_yield_auto_distribution_impl()`, `disable_yield_auto_distribution_impl()`, `is_yield_auto_dist_enabled_impl()`
-- `/workspaces/KARIS-KY/escrow/src/contract.rs`: Entry point wrappers
-- `/workspaces/KARIS-KY/escrow/src/admin.rs`: `load_escrow_require_admin()` enforces authorization
+- `/workspaces/Command-dell/escrow/src/settlement.rs`: `enable_yield_auto_distribution_impl()`, `disable_yield_auto_distribution_impl()`, `is_yield_auto_dist_enabled_impl()`
+- `/workspaces/Command-dell/escrow/src/contract.rs`: Entry point wrappers
+- `/workspaces/Command-dell/escrow/src/admin.rs`: `load_escrow_require_admin()` enforces authorization
 
 ### ✅ 2. Test Coverage
 
-**File: `/workspaces/KARIS-KY/escrow/src/tests/yield_distribution.rs`**
+**File: `/workspaces/Command-dell/escrow/src/tests/yield_distribution.rs`**
 
 **New tests added (8 total):**
 
@@ -44,7 +44,7 @@ Enable automatic yield distribution with proper governance controls:
 
 ### ✅ 3. Documentation
 
-**File: `/workspaces/KARIS-KY/docs/escrow-governance-voting.md`** (New section: Lines 21-71)
+**File: `/workspaces/Command-dell/docs/escrow-governance-voting.md`** (New section: Lines 21-71)
 
 **Added comprehensive documentation covering:**
 - Entry point descriptions (`enable_yield_auto_distribution`, `disable_yield_auto_distribution`, `is_yield_auto_dist_enabled`)
@@ -119,17 +119,17 @@ Enable automatic yield distribution with proper governance controls:
 
 ## Files Modified
 
-1. `/workspaces/KARIS-KY/escrow/src/lib.rs`
+1. `/workspaces/Command-dell/escrow/src/lib.rs`
    - Added: `yield_auto_distribution_enabled()` helper function
    - Lines: 2991-2998
    - Change type: Addition (non-breaking)
 
-2. `/workspaces/KARIS-KY/escrow/src/tests/yield_distribution.rs`
+2. `/workspaces/Command-dell/escrow/src/tests/yield_distribution.rs`
    - Added: 8 new test functions
    - Lines: 170-280 (approximate)
    - Change type: Addition (test coverage)
 
-3. `/workspaces/KARIS-KY/docs/escrow-governance-voting.md`
+3. `/workspaces/Command-dell/docs/escrow-governance-voting.md`
    - Added: "Yield Distribution Governance" section
    - Lines: 21-71
    - Change type: Addition (documentation)
@@ -139,7 +139,7 @@ Enable automatic yield distribution with proper governance controls:
 To run the yield distribution governance tests:
 
 ```bash
-cd /workspaces/KARIS-KY/escrow
+cd /workspaces/Command-dell/escrow
 cargo test tests::yield_distribution --lib
 ```
 

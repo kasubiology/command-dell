@@ -1,4 +1,4 @@
-# karis-ky Escrow — Glossary
+# Command-dell Escrow — Glossary
 
 Cross-team reference (legal, product, engineering) for terms used in the
 on-chain contract, off-chain indexers, and user-facing copy.

@@ -1,4 +1,4 @@
-// karis-ky Escrow SDK — Type Definitions
+// Command-dell Escrow SDK — Type Definitions
 //
 // Auto-generated from contract spec (spec.json) and audited against the
 // Rust source (escrow/src/lib.rs). Schema version 8, interface version 1.

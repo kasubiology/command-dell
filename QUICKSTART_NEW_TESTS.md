@@ -15,7 +15,7 @@ Four new test suites have been added to guard against regressions. Here's how to
 
 ### Run all new tests
 ```bash
-cd /workspaces/KARIS-KY
+cd /workspaces/Command-dell
 cargo test --lib health_warning_priority
 cargo test --lib read_only_invariant
 cargo test --lib sharding_aggregate_benchmark

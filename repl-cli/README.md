@@ -1,4 +1,4 @@
-# KARIS-KY Escrow REPL
+# Command-dell Escrow REPL
 
 A minimal interactive command-line interface for read-only escrow diagnostics.
 It delegates contract invocation to the [Stellar CLI](https://developers.stellar.org/docs/tools/stellar-cli).

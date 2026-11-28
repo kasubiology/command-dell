@@ -52,7 +52,7 @@ trace configuration or read/write history to inspect. The repository also has no
 
 ### Environment Context
 
-- **Repository:** `sweet-baddy/KARIS-KY`
+- **Repository:** `sweet-baddy/Command-dell`
 - **Branch:** `main`
 - **Runtime:** Soroban smart contract in Rust
 - **Workspace manifest:** `Cargo.toml` with the `escrow` member

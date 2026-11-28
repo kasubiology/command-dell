@@ -1,7 +1,7 @@
 {
-  "name": "@karis-ky/sdk",
+  "name": "@Command-dell/sdk",
   "version": "0.1.0",
-  "description": "TypeScript SDK for the karis-ky escrow smart contract on Stellar Soroban",
+  "description": "TypeScript SDK for the Command-dell escrow smart contract on Stellar Soroban",
   "license": "MIT",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -41,7 +41,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/karis-ky/karis-ky"
+    "url": "https://github.com/Command-dell/Command-dell"
   },
   "keywords": [
     "stellar",
@@ -49,6 +49,6 @@
     "escrow",
     "invoice",
     "smart-contract",
-    "karis-ky"
+    "Command-dell"
   ]
 }

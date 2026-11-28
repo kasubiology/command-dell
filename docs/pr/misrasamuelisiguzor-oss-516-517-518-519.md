@@ -4,7 +4,7 @@ Adds the tier-ordering unit tests from #519 (one scope item). This PR implements
 
 ## Important: `main` does not compile
 
-`cargo build` fails in the `karis_ky_escrow` lib with 142 errors: 110 are references to `EscrowError` / `DataKey` variants that no longer exist, plus a duplicated discriminant (`181`), missing macros and `symbol_short!` names longer than 9 characters. `cargo test --no-run` fails with 1013 errors, mostly `init(...)` calls with 15-20 arguments against the current 21-parameter signature. None of that is changed here, so **the new tests could not be run**; they were written against the current `init` signature and the existing test helpers, and are `rustfmt`-clean.
+`cargo build` fails in the `command_dell_escrow` lib with 142 errors: 110 are references to `EscrowError` / `DataKey` variants that no longer exist, plus a duplicated discriminant (`181`), missing macros and `symbol_short!` names longer than 9 characters. `cargo test --no-run` fails with 1013 errors, mostly `init(...)` calls with 15-20 arguments against the current 21-parameter signature. None of that is changed here, so **the new tests could not be run**; they were written against the current `init` signature and the existing test helpers, and are `rustfmt`-clean.
 
 ## #519 Validate yield tier table is non-decreasing at `init`
 

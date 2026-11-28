@@ -65,7 +65,7 @@ describe("frontend accessibility", () => {
     await assertAccessible({
       backendResponse: {
         status: "ok",
-        service: "karis-ky",
+        service: "Command-dell",
         contracts: ["escrow"],
       },
     });

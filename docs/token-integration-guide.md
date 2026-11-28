@@ -1,7 +1,7 @@
 # Token Integration Guide
 
 This guide explains how to safely integrate a stablecoin or other SEP-41 fungible token
-with the karis-ky escrow contract. It covers supported token behaviours, explicit
+with the Command-dell escrow contract. It covers supported token behaviours, explicit
 unsupported token warnings with concrete examples, rebasing token pitfalls, and a
 pre-integration test script you can run before deploying to mainnet.
 
@@ -55,7 +55,7 @@ the token satisfies every row below. Error codes are defined in
 
 ## 1. How the escrow holds tokens
 
-The karis-ky escrow contract **records accounting state only**. It does not hold tokens
+The Command-dell escrow contract **records accounting state only**. It does not hold tokens
 natively; the integration layer is responsible for:
 
 1. Transferring tokens from an investor wallet **into the escrow contract address** before
@@ -269,7 +269,7 @@ contract level. The sender sends `amount`, but the recipient receives `amount - 
 - REFLECT Finance tokens — 2–5% fee with holder redistribution
 - Deflationary tokens that burn 1% per transfer
 
-### Why this breaks the karis-ky escrow
+### Why this breaks the Command-dell escrow
 
 Consider a hypothetical Soroban token with a 1% fee:
 
@@ -414,7 +414,7 @@ invariant with your specific token contract.
 ```bash
 #!/usr/bin/env bash
 # pre-integration-test.sh
-# Tests that a Soroban token is compatible with the karis-ky escrow balance-delta checks.
+# Tests that a Soroban token is compatible with the Command-dell escrow balance-delta checks.
 #
 # Prerequisites:
 #   - Stellar CLI >= 21 installed
@@ -427,7 +427,7 @@ set -euo pipefail
 NETWORK="testnet"
 RPC_URL="https://soroban-testnet.stellar.org"
 
-echo "=== karis-ky Token Pre-Integration Test ==="
+echo "=== Command-dell Token Pre-Integration Test ==="
 echo "Token:   $TOKEN_CONTRACT_ID"
 echo "Network: $NETWORK"
 echo ""
@@ -533,7 +533,7 @@ echo "  ✅ Dust sweep succeeded — balance-delta check passes for treasury tra
 
 echo ""
 echo "=== All pre-integration tests passed ==="
-echo "Token $TOKEN_CONTRACT_ID is compatible with the karis-ky escrow."
+echo "Token $TOKEN_CONTRACT_ID is compatible with the Command-dell escrow."
 echo ""
 echo "Checklist before mainnet:"
 echo "  [ ] Repeat on mainnet with a small pilot amount"

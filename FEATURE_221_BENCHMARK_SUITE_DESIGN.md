@@ -186,7 +186,7 @@ pub fn settle_escrow(env: &Env, client: &EscrowClient, sme: &Address) {
 
 ```rust
 use criterion::{black_box, criterion_group, criterion_main, Criterion, Throughput};
-use karis_ky_escrow_benches::*;
+use command_dell_escrow_benches::*;
 
 fn bench_fund_operations(c: &mut Criterion) {
     let mut group = c.benchmark_group("fund");

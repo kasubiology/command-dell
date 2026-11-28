@@ -139,7 +139,7 @@ Introduce a configurable **maximum dispute pause duration** enforced at the `pau
 /// This guards against indefinite admin locks and ensures disputes can be escalated to governance.
 /// Rationale:
 /// - 14 days aligns with standard business dispute resolution windows.
-/// - Sufficient time for ticket coordination between karis-ky operations and SME counterparty.
+/// - Sufficient time for ticket coordination between Command-dell operations and SME counterparty.
 /// - Short enough that indefinite pause is clearly a governance red flag, not operational.
 const MAX_DISPUTE_PAUSE_DURATION_SECS: u64 = 14 * 24 * 60 * 60; // 1,209,600 seconds
 ```
@@ -269,7 +269,7 @@ pub fn pause_dispute(env: Env, ticket_id: String, duration_secs: u64) {
 
 ### 4. CI & Verification
 - [ ] `cargo build` succeeds.
-- [ ] `cargo clippy -p karis-ky_escrow -- -D warnings` passes with no new warnings.
+- [ ] `cargo clippy -p Command-dell_escrow -- -D warnings` passes with no new warnings.
 - [ ] `cargo test` passes (all existing + new tests).
 - [ ] Code coverage for new validation path ≥ 95% (via `cargo llvm-cov`).
 - [ ] TypeScript SDK (`sdk-ts`) updated to reflect error code 170 (contract spec).

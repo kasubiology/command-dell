@@ -1,4 +1,4 @@
-# karis-ky Escrow State Machine
+# Command-dell Escrow State Machine
 
 This document provides the authoritative Mermaid state diagram for the `InvoiceEscrow.status`
 field, clearly labelling every blocked operation per state, and showing the legal hold and

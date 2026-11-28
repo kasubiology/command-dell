@@ -1,12 +1,12 @@
 # Deployment Environments
 
-> **Audience:** karis-ky protocol operators, release engineers, governance multisig signers.
+> **Audience:** Command-dell protocol operators, release engineers, governance multisig signers.
 >
 > **Companion docs:** [`OPERATOR_RUNBOOK.md`](OPERATOR_RUNBOOK.md) (post-deploy operations),
 > [`UPGRADE_CHECKLIST.md`](UPGRADE_CHECKLIST.md) (upgrade procedure), [`docs/adr/ADR-009`](adr/ADR-009-per-investor-persistent-storage.md) (v5 → v6 redeploy),
 > [`scripts/deploy.sh`](../scripts/deploy.sh) + [`scripts/verify_deployment.sh`](../scripts/verify_deployment.sh).
 
-This document describes how to deploy the karis-ky escrow contract to the three
+This document describes how to deploy the Command-dell escrow contract to the three
 target environments — **testnet**, **staging**, and **mainnet** — using the
 config files in the repository root. It enumerates the differences between
 environments, the pre-flight checklist per environment, and the rollback
@@ -106,7 +106,7 @@ What **does not** change between environments:
 
 ### Testnet
 
-- [ ] `WASM_PATH` points at a fresh build (`cargo build --target wasm32v1-none --release -p karis_ky_escrow`).
+- [ ] `WASM_PATH` points at a fresh build (`cargo build --target wasm32v1-none --release -p command_dell_escrow`).
 - [ ] `SOURCE_SECRET` / `DEPLOYER_ADDRESS` are funded testnet keys (`stellar keys address <name>` shows a non-empty balance).
 - [ ] `EXPECTED_SCHEMA_VERSION` matches the source constant.
 - [ ] Optional: `EXPECTED_ADMIN`, `EXPECTED_INVOICE_ID`, `EXPECTED_FUNDING_TOKEN` are filled in for state verification.
@@ -143,11 +143,11 @@ The same procedure applies to all three environments; only the env file differs.
 
 ```bash
 # 1. Build the WASM (run from the repository root)
-cargo build --target wasm32v1-none --release -p karis_ky_escrow
+cargo build --target wasm32v1-none --release -p command_dell_escrow
 
 # 2. Check size (fails the build if the artifact exceeds 1 MB or grew >10% vs baseline)
 python3 scripts/check_wasm_size.py \
-  --wasm target/wasm32v1-none/release/karis_ky_escrow.wasm \
+  --wasm target/wasm32v1-none/release/command_dell_escrow.wasm \
   --baseline scripts/wasm_size_baseline.json
 
 # 3. Deploy (loads the env file)

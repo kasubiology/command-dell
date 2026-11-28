@@ -19,7 +19,7 @@ Implemented comprehensive tests and documentation for automatic yield distributi
   - Returns `false` by default (backwards-compatible)
   - Used internally by `enable/disable/is_yield_auto_dist_enabled` functions
 
-**Location:** `/workspaces/KARIS-KY/escrow/src/lib.rs` (lines 2991-2998)
+**Location:** `/workspaces/Command-dell/escrow/src/lib.rs` (lines 2991-2998)
 
 ```rust
 /// Helper: Check if automatic yield distribution is enabled for this escrow.
@@ -56,13 +56,13 @@ fn yield_auto_distribution_enabled(env: &Env) -> bool {
   - Verifies query always returns most recent state
   - No latency or caching issues
 
-**Test File:** `/workspaces/KARIS-KY/escrow/src/tests/yield_distribution.rs`
+**Test File:** `/workspaces/Command-dell/escrow/src/tests/yield_distribution.rs`
 
 ### 3. Documentation (escrow-governance-voting.md)
 
 **Added new section: "Yield Distribution Governance"**
 
-**Location:** `/workspaces/KARIS-KY/docs/escrow-governance-voting.md` (lines 21-71)
+**Location:** `/workspaces/Command-dell/docs/escrow-governance-voting.md` (lines 21-71)
 
 **Contents:**
 - Entry point documentation with authorization requirements

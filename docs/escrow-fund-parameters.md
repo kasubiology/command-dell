@@ -2,7 +2,7 @@
 
 ## Overview
 
-`fund_batch` is the **canonical** batch funding entrypoint for the karis-ky escrow contract. It is the single public interface for multi-investor funding in a single atomic transaction.
+`fund_batch` is the **canonical** batch funding entrypoint for the Command-dell escrow contract. It is the single public interface for multi-investor funding in a single atomic transaction.
 
 **Decision:** This document establishes `fund_batch` as canonical to prevent duplication and implementation drift. All batch funding requests must use `fund_batch`.
 

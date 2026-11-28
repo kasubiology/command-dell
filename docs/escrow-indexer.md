@@ -1,6 +1,6 @@
 # Escrow Indexer Ops (Stellar/Soroban)
 
-Minimal indexer strategy for `karis-ky_escrow`: what to subscribe to as events, what to poll as
+Minimal indexer strategy for `Command-dell_escrow`: what to subscribe to as events, what to poll as
 state keys, and how to handle stale-RPC vs chainhead disagreement.
 
 ---
@@ -155,7 +155,7 @@ the range to index an unknown schema. The guard fails before event subscription
 or snapshot reads begin.
 
 The offline snapshot tool applies the same guard in
-[`backend/backup_escrow_state.py`](/workspaces/KARIS-KY/backend/backup_escrow_state.py).
+[`backend/backup_escrow_state.py`](/workspaces/Command-dell/backend/backup_escrow_state.py).
 
 ---
 

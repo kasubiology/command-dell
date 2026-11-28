@@ -166,7 +166,7 @@ resolve investor records without knowing the shard layout.
 
 ## Environment Context
 
-- **Repository:** `KARIS-KY` Soroban escrow contracts
+- **Repository:** `Command-dell` Soroban escrow contracts
 - **Platform:** Stellar Soroban
 - **Language/toolchain:** Rust, Cargo, Soroban SDK, contract-to-contract calls
 - **Current storage:** investor-specific persistent address-keyed records in the

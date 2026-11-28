@@ -1,12 +1,12 @@
 # Investor-Facing Yield Tier Selection Guide
 
-This guide explains how to select a yield tier when making your first deposit into a karis-ky escrow contract, and what happens to your earnings after you commit.
+This guide explains how to select a yield tier when making your first deposit into a Command-dell escrow contract, and what happens to your earnings after you commit.
 
 ---
 
 ## What Are Yield Tiers?
 
-When you invest in a karis-ky invoice escrow, the contract can offer you a choice of **yield tiers** based on how long you're willing to lock your capital. Higher yields reward longer commitments.
+When you invest in a Command-dell invoice escrow, the contract can offer you a choice of **yield tiers** based on how long you're willing to lock your capital. Higher yields reward longer commitments.
 
 Each tier has two properties:
 - **Min lock duration** (seconds): the minimum time your capital is locked before you can claim your payout

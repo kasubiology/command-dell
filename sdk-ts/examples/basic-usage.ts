@@ -1,5 +1,5 @@
 /**
- * karis-ky Escrow SDK — Example Usage
+ * Command-dell Escrow SDK — Example Usage
  *
  * Demonstrates the typed client wrapper for common escrow lifecycle operations.
  *
@@ -144,7 +144,7 @@ class MockRpcClient implements SorobanRpcClient {
 // ---------------------------------------------------------------------------
 
 async function main() {
-  console.log("=== karis-ky Escrow SDK — Example Usage ===\n");
+  console.log("=== Command-dell Escrow SDK — Example Usage ===\n");
 
   // 1. Create the client
   const mockRpc = new MockRpcClient();
@@ -153,7 +153,7 @@ async function main() {
       rpcUrl: "http://localhost:8000/soroban/rpc",
       networkPassphrase: "Standalone Network ; February 2017",
       contractId: "CCONTXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
-      specUrl: "https://spec.karis-ky.com/escrow/spec.json",
+      specUrl: "https://spec.Command-dell.com/escrow/spec.json",
     },
     mockRpc,
   );

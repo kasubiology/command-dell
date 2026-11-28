@@ -1,6 +1,6 @@
 # Escrow Contract Upgrade Documentation Index
 
-This section contains comprehensive guides for safely upgrading karis-ky escrow contracts across multiple live instances.
+This section contains comprehensive guides for safely upgrading Command-dell escrow contracts across multiple live instances.
 
 ---
 
@@ -397,5 +397,5 @@ After each upgrade deployment:
 ---
 
 **Last updated:** 2024-07-27 (schema version 6 stable)
-**Maintainer:** karis-ky ops team  
+**Maintainer:** Command-dell ops team  
 **Next review:** After v7 schema is deployed

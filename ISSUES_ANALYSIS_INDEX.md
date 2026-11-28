@@ -165,7 +165,7 @@ Complete analysis of 4 sequential escrow contract issues. Start here.
 ## File Structure in Workspace
 
 ```
-/workspaces/KARIS-KY/
+/workspaces/Command-dell/
 ├── ANALYSIS_COMPLETE.md ...................... Executive summary
 ├── CRITICAL_BUG_VERSIONHISTORY.md ........... Blocking bug
 ├── ISSUES_ANALYSIS_SUMMARY.md .............. Deep analysis

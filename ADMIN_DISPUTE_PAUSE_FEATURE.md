@@ -266,7 +266,7 @@ cargo test test_dispute_pause --lib  # Runs all dispute pause tests
 
 To run full test suite with coverage:
 ```bash
-cargo llvm-cov --features testutils --fail-under-lines 95 --summary-only -p karis-ky_escrow
+cargo llvm-cov --features testutils --fail-under-lines 95 --summary-only -p Command-dell_escrow
 ```
 
 ## Related Documentation

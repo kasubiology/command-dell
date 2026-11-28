@@ -277,7 +277,7 @@ cargo test yield_slippage --lib
 
 For coverage report:
 ```bash
-cargo llvm-cov --package karis_ky_escrow --lib yield_slippage
+cargo llvm-cov --package command_dell_escrow --lib yield_slippage
 ```
 
 ## Integration Checklist

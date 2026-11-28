@@ -1,6 +1,6 @@
 # Investor Quick-Start Guide
 
-**karis-ky** lets you fund tokenized invoices on Stellar and earn a fixed yield
+**Command-dell** lets you fund tokenized invoices on Stellar and earn a fixed yield
 when the invoice is settled. This guide walks you through the full lifecycle —
 from picking an escrow to collecting your payout — in plain language.
 
@@ -319,7 +319,7 @@ This marks your claim on-chain and emits an `InvestorPayoutClaimed` event.
 
 > **Important:** this entrypoint records the claim as a ledger marker — it does
 > **not** transfer tokens directly to your wallet. The actual payout distribution
-> is handled off-chain by the karis-ky integration layer, which reads
+> is handled off-chain by the Command-dell integration layer, which reads
 > `InvestorPayoutClaimed` events and the `FundingCloseSnapshot` to compute and
 > disburse each investor's gross payout. Confirm with the platform how and when
 > the transfer will be completed.

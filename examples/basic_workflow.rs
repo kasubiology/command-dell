@@ -1,6 +1,6 @@
-//! # karis-ky Escrow SDK Examples
+//! # Command-dell Escrow SDK Examples
 //!
-//! This file demonstrates common patterns for interacting with the karis-ky
+//! This file demonstrates common patterns for interacting with the Command-dell
 //! LiquifactEscrow contract on the Stellar/Soroban network.
 //!
 //! ## Covered Patterns
@@ -20,7 +20,7 @@
 //! ## Prerequisites
 //!
 //! ```bash
-//! cargo build -p karis_ky_escrow
+//! cargo build -p command_dell_escrow
 //! ```
 //!
 //! ## Running the Example
@@ -31,7 +31,7 @@
 //! ```bash
 //! cargo run --example basic_workflow
 //! # or the test-gated equivalent (runs the lifecycle assertions):
-//! cargo test -p karis_ky_escrow --example basic_workflow -- --nocapture
+//! cargo test -p command_dell_escrow --example basic_workflow -- --nocapture
 //! ```
 //!
 //! A failure in any of the example scenarios fails CI.
@@ -42,13 +42,13 @@
 //! exits with status `0`:
 //!
 //! ```text
-//! karis-ky Escrow SDK Examples
+//! Command-dell Escrow SDK Examples
 //! ===========================
 //!
 //! This file contains example code demonstrating common patterns
 //! for interacting with the LiquifactEscrow contract.
 //!
-//! Run with: cargo test -p karis_ky_escrow
+//! Run with: cargo test -p command_dell_escrow
 //!
 //! For detailed documentation, see:
 //!   - docs/escrow-data-model.md
@@ -73,13 +73,13 @@
 //!
 //! ---
 
-use karis_ky_escrow::{
+use command_dell_escrow::{
     EscrowError, InvoiceEscrow, LiquifactEscrow, LiquifactEscrowClient, YieldTier,
 };
 
 // ═══════════════════════════════════════════════════════════════════════════════
 // Real compilable example functions — run with:
-//   cargo test -p karis_ky_escrow -- --nocapture
+//   cargo test -p command_dell_escrow -- --nocapture
 // ═══════════════════════════════════════════════════════════════════════════════
 
 /// Example: Initialize escrow, fund as investor, settle as SME, claim as investor.
@@ -949,14 +949,14 @@ fn example_nft_mint_workflow() {
 /// ```
 
 fn main() {
-    println!("karis-ky Escrow SDK Examples");
+    println!("Command-dell Escrow SDK Examples");
     println!("===========================");
     println!();
     println!("This file contains example code demonstrating common patterns");
     println!("for interacting with the LiquifactEscrow contract.");
     println!();
-    println!("Run with: cargo test -p karis_ky_escrow");
-    println!("      or: cargo test -p karis_ky_escrow --example basic_workflow -- --nocapture");
+    println!("Run with: cargo test -p command_dell_escrow");
+    println!("      or: cargo test -p command_dell_escrow --example basic_workflow -- --nocapture");
     println!();
     println!("Expected: all example scenarios pass (init -> fund -> settle -> claim,");
     println!("yield-token, NFT mint, and tiered yield). CI runs this example and");

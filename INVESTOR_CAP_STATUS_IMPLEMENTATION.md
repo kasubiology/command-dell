@@ -196,7 +196,7 @@ Added comprehensive documentation section (lines 118-167):
 
 ```bash
 # Build the contract
-cargo build --target wasm32-unknown-unknown --release -p karis-ky_escrow
+cargo build --target wasm32-unknown-unknown --release -p Command-dell_escrow
 
 # Run all tests
 cargo test
@@ -208,7 +208,7 @@ cargo test test_investor_cap_status
 cargo test --test cap_validation test_investor_cap_status
 
 # Check coverage
-cargo llvm-cov --features testutils --fail-under-lines 95 --summary-only -p karis-ky_escrow
+cargo llvm-cov --features testutils --fail-under-lines 95 --summary-only -p Command-dell_escrow
 ```
 
 ---

@@ -45,7 +45,7 @@ function createServer({ alertHealthWarning = createEscrowHealthAlert() } = {}) {
     if (req.method === 'GET' && url.pathname === '/api/health') {
       sendJson(res, 200, {
         status: 'ok',
-        service: 'karis-ky-backend',
+        service: 'Command-dell-backend',
         contracts: ['escrow']
       });
       return;
@@ -53,7 +53,7 @@ function createServer({ alertHealthWarning = createEscrowHealthAlert() } = {}) {
 
     if (req.method === 'GET' && url.pathname === '/api/contract-summary') {
       sendJson(res, 200, {
-        name: 'karis-ky Escrow Contracts',
+        name: 'Command-dell Escrow Contracts',
         description: 'Soroban smart contracts for invoice liquidity on Stellar.',
         entrypoints: ['init', 'fund', 'settle', 'withdraw']
       });

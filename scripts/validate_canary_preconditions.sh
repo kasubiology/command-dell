@@ -26,7 +26,7 @@ if [[ "$WASM_DIR" == "--wasm-dir" ]]; then
     WASM_DIR="${1:-target/wasm32v1-none/release}"
 fi
 
-WASM_FILE="${WASM_DIR}/karis_ky_escrow.wasm"
+WASM_FILE="${WASM_DIR}/command_dell_escrow.wasm"
 BUILD_METADATA="${WASM_DIR}/../../../target/build_metadata.json"
 BUILD_METADATA_FALLBACK="target/build_metadata.json"
 LIB_RS="escrow/src/lib.rs"
@@ -100,24 +100,24 @@ fi
 # Check 4: Lint check
 echo ""
 echo "Check 4: Lint check (cargo clippy)"
-if cargo clippy -p karis-ky_escrow -- -D warnings >/dev/null 2>&1; then
+if cargo clippy -p Command-dell_escrow -- -D warnings >/dev/null 2>&1; then
     log_info "Lint check passed"
     ((passed++))
 else
     log_error "Lint check failed"
-    log_error "  Run: cargo clippy -p karis-ky_escrow -- -D warnings"
+    log_error "  Run: cargo clippy -p Command-dell_escrow -- -D warnings"
     ((failed++))
 fi
 
 # Check 5: Tests pass
 echo ""
 echo "Check 5: Unit tests (cargo test)"
-if cargo test -p karis-ky_escrow >/dev/null 2>&1; then
+if cargo test -p Command-dell_escrow >/dev/null 2>&1; then
     log_info "All tests passed"
     ((passed++))
 else
     log_error "Tests failed"
-    log_error "  Run: cargo test -p karis-ky_escrow"
+    log_error "  Run: cargo test -p Command-dell_escrow"
     ((failed++))
 fi
 

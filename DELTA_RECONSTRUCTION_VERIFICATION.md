@@ -11,7 +11,7 @@
 
 **Validation Evidence**:
 ```
-File: /workspaces/KARIS-KY/escrow/tests/delta_reconstruction_integrity.rs
+File: /workspaces/Command-dell/escrow/tests/delta_reconstruction_integrity.rs
 Lines: 130-180 (test_reconstruction_matches_live_state_after_multiple_funds)
        414-492 (test_reconstruction_with_long_delta_chain)
 
@@ -25,7 +25,7 @@ Expected Funded Amount Verification:
 
 **Algorithm Verification**:
 ```
-File: /workspaces/KARIS-KY/escrow/src/lib.rs
+File: /workspaces/Command-dell/escrow/src/lib.rs
 Lines: 7659-7768
 
 Algorithm Steps Verified:
@@ -49,7 +49,7 @@ Algorithm Steps Verified:
 
 **Validation Evidence - Broken Linkage**:
 ```
-File: /workspaces/KARIS-KY/escrow/tests/delta_reconstruction_integrity.rs
+File: /workspaces/Command-dell/escrow/tests/delta_reconstruction_integrity.rs
 Lines: 253-291
 
 Setup:
@@ -64,7 +64,7 @@ Expected Result:
 
 **Validation Evidence - Missing Delta**:
 ```
-File: /workspaces/KARIS-KY/escrow/tests/delta_reconstruction_integrity.rs
+File: /workspaces/Command-dell/escrow/tests/delta_reconstruction_integrity.rs
 Lines: 207-250
 
 Setup:
@@ -79,7 +79,7 @@ Expected Result:
 
 **Implementation Verification**:
 ```
-File: /workspaces/KARIS-KY/escrow/src/lib.rs
+File: /workspaces/Command-dell/escrow/src/lib.rs
 Lines: 7677-7691 (Missing delta detection)
 
 Code:
@@ -113,7 +113,7 @@ if delta.based_on_delta_id != expected_based_on {
 
 **Main ADR Update**:
 ```
-File: /workspaces/KARIS-KY/docs/adr/ADR-009-delta-encoded-snapshots.md
+File: /workspaces/Command-dell/docs/adr/ADR-009-delta-encoded-snapshots.md
 Section: Testing → Reconstruction Integrity Tests (Lines 186-220)
 
 Subsections:
@@ -144,7 +144,7 @@ Subsections:
 
 **Inline Documentation**:
 ```
-File: /workspaces/KARIS-KY/escrow/src/lib.rs
+File: /workspaces/Command-dell/escrow/src/lib.rs
 Lines: 7636-7658 (reconstruct_snapshot_from_deltas rustdoc)
 
 Documentation Sections:
@@ -153,7 +153,7 @@ Documentation Sections:
 - Returns (success and error cases) ✅
 - Fallback Behavior ✅
 
-File: /workspaces/KARIS-KY/escrow/src/storage.rs
+File: /workspaces/Command-dell/escrow/src/storage.rs
 Lines: 946-954 (FullSnapshot, SnapshotDeltaChain, SnapshotDelta keys)
 
 Documentation:
@@ -168,7 +168,7 @@ Documentation:
 
 ### Storage Layer ✅
 
-**File**: `/workspaces/KARIS-KY/escrow/src/storage.rs`
+**File**: `/workspaces/Command-dell/escrow/src/storage.rs`
 
 ```
 ✅ FullSnapshot key defined
@@ -186,7 +186,7 @@ Documentation:
 
 ### Reconstruction Function ✅
 
-**File**: `/workspaces/KARIS-KY/escrow/src/lib.rs` (Lines 7659-7768)
+**File**: `/workspaces/Command-dell/escrow/src/lib.rs` (Lines 7659-7768)
 
 ```
 ✅ Function signature: pub(crate) fn reconstruct_snapshot_from_deltas(env: &Env) -> Result<InvoiceEscrow, String>
@@ -224,7 +224,7 @@ Documentation:
 
 ### Type Exports ✅
 
-**File**: `/workspaces/KARIS-KY/escrow/src/lib.rs` (Lines 299-301)
+**File**: `/workspaces/Command-dell/escrow/src/lib.rs` (Lines 299-301)
 
 ```
 ✅ mod types; declared
@@ -237,7 +237,7 @@ Documentation:
 
 ### Test Suite ✅
 
-**File**: `/workspaces/KARIS-KY/escrow/tests/delta_reconstruction_integrity.rs`
+**File**: `/workspaces/Command-dell/escrow/tests/delta_reconstruction_integrity.rs`
 
 ```
 Test Count: 8 tests ✅
@@ -290,7 +290,7 @@ Test 8: test_reconstruction_validates_all_linkages_in_chain ✅
 
 ### Documentation ✅
 
-**Primary**: `/workspaces/KARIS-KY/docs/adr/ADR-009-delta-encoded-snapshots.md`
+**Primary**: `/workspaces/Command-dell/docs/adr/ADR-009-delta-encoded-snapshots.md`
 
 ```
 ✅ Reconstruction Integrity Tests section added (Lines 186-220)
@@ -304,7 +304,7 @@ Test 8: test_reconstruction_validates_all_linkages_in_chain ✅
    - Already explains why deltas matter
 ```
 
-**Secondary**: `/workspaces/KARIS-KY/DELTA_RECONSTRUCTION_INTEGRITY_SUMMARY.md` (THIS DOCUMENT)
+**Secondary**: `/workspaces/Command-dell/DELTA_RECONSTRUCTION_INTEGRITY_SUMMARY.md` (THIS DOCUMENT)
 
 ```
 ✅ Comprehensive summary of all changes
@@ -398,7 +398,7 @@ Test 8: test_reconstruction_validates_all_linkages_in_chain ✅
 
 ```bash
 # To run tests (requires Rust/Cargo):
-cd /workspaces/KARIS-KY/escrow
+cd /workspaces/Command-dell/escrow
 cargo test delta_reconstruction_integrity
 
 # Expected: 8 tests pass
@@ -409,8 +409,8 @@ cargo test delta_reconstruction_integrity
 
 ## References
 
-- **Summary Document**: `/workspaces/KARIS-KY/DELTA_RECONSTRUCTION_INTEGRITY_SUMMARY.md`
-- **ADR-009**: `/workspaces/KARIS-KY/docs/adr/ADR-009-delta-encoded-snapshots.md`
-- **Storage Keys**: `/workspaces/KARIS-KY/escrow/src/storage.rs` (lines 946–954)
-- **Implementation**: `/workspaces/KARIS-KY/escrow/src/lib.rs` (lines 7659–7768)
-- **Tests**: `/workspaces/KARIS-KY/escrow/tests/delta_reconstruction_integrity.rs` (lines 1–564)
+- **Summary Document**: `/workspaces/Command-dell/DELTA_RECONSTRUCTION_INTEGRITY_SUMMARY.md`
+- **ADR-009**: `/workspaces/Command-dell/docs/adr/ADR-009-delta-encoded-snapshots.md`
+- **Storage Keys**: `/workspaces/Command-dell/escrow/src/storage.rs` (lines 946–954)
+- **Implementation**: `/workspaces/Command-dell/escrow/src/lib.rs` (lines 7659–7768)
+- **Tests**: `/workspaces/Command-dell/escrow/tests/delta_reconstruction_integrity.rs` (lines 1–564)

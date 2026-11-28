@@ -131,7 +131,7 @@ artifact are tested.
 
 ## Environment Context
 
-- **Repository:** `KARIS-KY`
+- **Repository:** `Command-dell`
 - **Contract:** `escrow` Soroban smart contract
 - **Platform:** Stellar Soroban
 - **Language/toolchain:** Rust, Cargo, Soroban SDK

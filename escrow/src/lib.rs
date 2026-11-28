@@ -1,5 +1,5 @@
 #![cfg_attr(not(test), no_std)]
-//! karis-ky Escrow Contract
+//! Command-dell Escrow Contract
 //!
 //! Holds investor funds for an invoice until settlement.
 //! - SME receives stablecoin when funding target is met ([`LiquifactEscrow::withdraw`])
@@ -493,7 +493,7 @@ pub struct ContractLimits {
     pub legal_hold_proposal_ttl_secs: u64,
 }
 
-/// Stable typed errors emitted by karis-ky escrow entrypoints.
+/// Stable typed errors emitted by Command-dell escrow entrypoints.
 ///
 /// Codes are append-only: never reuse or renumber a variant. Client SDKs should branch on the
 /// numeric code rather than legacy panic strings. See `docs/escrow-error-messages.md`.

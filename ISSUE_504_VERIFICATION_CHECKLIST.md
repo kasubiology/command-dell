@@ -210,7 +210,7 @@
 ## Final Verification
 
 ### Files Modified
-- ✅ `/workspaces/KARIS-KY/repl-cli/src/main.rs` — 280+ lines changed
+- ✅ `/workspaces/Command-dell/repl-cli/src/main.rs` — 280+ lines changed
   - Command enum extended
   - Parser logic added
   - Display function added
@@ -219,8 +219,8 @@
   - Unit tests added
 
 ### Files Created (for documentation)
-- ✅ `/workspaces/KARIS-KY/ISSUE_504_IMPLEMENTATION_SUMMARY.md`
-- ✅ `/workspaces/KARIS-KY/ISSUE_504_VERIFICATION_CHECKLIST.md` (this file)
+- ✅ `/workspaces/Command-dell/ISSUE_504_IMPLEMENTATION_SUMMARY.md`
+- ✅ `/workspaces/Command-dell/ISSUE_504_VERIFICATION_CHECKLIST.md` (this file)
 
 ### Files Verified (No Changes Needed)
 - ✅ `escrow/src/lib.rs` — Implementation complete and correct

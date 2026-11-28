@@ -1,7 +1,7 @@
 # Design Phase Complete ✅
 
 **Status Report for Four Major Features Implementation**  
-**karis-ky Escrow Contract**  
+**Command-dell Escrow Contract**  
 **Date: 2026-07-27 | Completed by: Kiro**
 
 ---
@@ -219,7 +219,7 @@ First task: Create repl-cli/src/main.rs with REPL loop
 ## Design Artifacts Provided
 
 ```
-/workspaces/KARIS-KY/
+/workspaces/Command-dell/
   ├─ EXECUTIVE_SUMMARY.md          (Decision-makers)
   ├─ ARCHITECTURE_ANALYSIS.md       (Architects)
   ├─ FEATURE_224_TRACE_MODE_DESIGN.md

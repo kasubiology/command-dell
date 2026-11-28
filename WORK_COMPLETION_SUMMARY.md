@@ -13,7 +13,7 @@ Implement configuration-safety tests for the yield slippage threshold feature (#
 
 ### 1. Test Implementation ✅
 
-**File**: `/workspaces/KARIS-KY/escrow/src/tests/yield_slippage.rs`
+**File**: `/workspaces/Command-dell/escrow/src/tests/yield_slippage.rs`
 
 **New Tests Added (7)**:
 - `init_accepts_minimum_threshold()` - Validates threshold = 1 bps
@@ -42,7 +42,7 @@ Implement configuration-safety tests for the yield slippage threshold feature (#
 
 ### 2. Documentation Updates ✅
 
-**File**: `/workspaces/KARIS-KY/docs/escrow-yield-slippage.md`
+**File**: `/workspaces/Command-dell/docs/escrow-yield-slippage.md`
 
 **New Sections Added**:
 

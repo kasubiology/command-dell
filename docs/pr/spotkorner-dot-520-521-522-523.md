@@ -4,7 +4,7 @@ Adds the tier-vs-base yield tests from #520 (one scope item). This PR implements
 
 ## Important: `main` does not compile
 
-At `d31d298`, `cargo build` fails in the `karis_ky_escrow` lib with 178 errors (mostly references to `EscrowError` / `DataKey` variants that no longer exist), and the test target fails as well. None of that is changed here, so **the new tests could not be run**. They were written against the current 21-argument `init` and the shared test helpers (`deploy`, `free_addresses`, `assert_contract_error`), and are `rustfmt`-clean.
+At `d31d298`, `cargo build` fails in the `command_dell_escrow` lib with 178 errors (mostly references to `EscrowError` / `DataKey` variants that no longer exist), and the test target fails as well. None of that is changed here, so **the new tests could not be run**. They were written against the current 21-argument `init` and the shared test helpers (`deploy`, `free_addresses`, `assert_contract_error`), and are `rustfmt`-clean.
 
 ## #520 Enforce that tier `yield_bps` values are >= base `yield_bps`
 
@@ -34,7 +34,7 @@ Not done in this PR: the documentation.
 
 ## Notes
 
-sweet-baddy/KARIS-KY#632 (misrasamuelisiguzor-oss) adds `mod tier_table;` at the same spot in `escrow/src/tests.rs`; if both merge, keep both lines.
+sweet-baddy/Command-dell#632 (misrasamuelisiguzor-oss) adds `mod tier_table;` at the same spot in `escrow/src/tests.rs`; if both merge, keep both lines.
 
 Closes #520
 Closes #521

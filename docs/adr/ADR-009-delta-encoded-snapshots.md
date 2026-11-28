@@ -244,4 +244,4 @@ SnapshotDeltaNotFound = 166,
 - [ADR-007: Storage Key Evolution](ADR-007-storage-key-evolution.md)
 - [Escrow Data Model](../escrow-data-model.md)
 - [Escrow Pro-Rata Math](../escrow-pro-rata.md)
-- [Issue #217](https://github.com/karis-ky/escrow-contracts/issues/217)
+- [Issue #217](https://github.com/Command-dell/escrow-contracts/issues/217)

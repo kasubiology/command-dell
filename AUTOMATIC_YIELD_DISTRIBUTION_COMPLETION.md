@@ -1,7 +1,7 @@
 # Automatic Yield Distribution Implementation Summary
 
 ## Overview
-Successfully implemented automatic yield distribution snapshot capability for the KARIS-KY escrow contract. The feature allows settlement to pre-compute per-investor yield amounts, enabling batch distribution operations without individual claim recalculation.
+Successfully implemented automatic yield distribution snapshot capability for the Command-dell escrow contract. The feature allows settlement to pre-compute per-investor yield amounts, enabling batch distribution operations without individual claim recalculation.
 
 ## Acceptance Criteria - All Satisfied ✅
 

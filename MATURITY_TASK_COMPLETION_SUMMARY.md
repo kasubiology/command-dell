@@ -18,7 +18,7 @@ Three complementary deliverables:
 ## Deliverable 1: Code Confirmation ✅
 
 ### Finding
-**File:** `/workspaces/KARIS-KY/escrow/src/settlement.rs` (settlement.rs)
+**File:** `/workspaces/Command-dell/escrow/src/settlement.rs` (settlement.rs)
 
 **Function:** `settle_impl(env: Env, partial_amount: Option<i128>)` at line ~281
 
@@ -48,7 +48,7 @@ if escrow.maturity > 0 {
 ### Finding
 Tests **already exist** in the codebase covering all required boundary conditions.
 
-**File:** `/workspaces/KARIS-KY/escrow/src/tests/settlement.rs`
+**File:** `/workspaces/Command-dell/escrow/src/tests/settlement.rs`
 
 #### Test 1: Before Maturity (Fails with Code 122)
 **Function:** `settle_one_second_before_maturity_traps_and_preserves_state()` (line ~724)
@@ -147,7 +147,7 @@ fn partial_settlement_respects_maturity() {
 ## Deliverable 3: Documentation ✅
 
 ### Document 1: Operator-Facing Maturity Explanation
-**File:** `/workspaces/KARIS-KY/docs/escrow-lifecycle.md`
+**File:** `/workspaces/Command-dell/docs/escrow-lifecycle.md`
 
 **Section:** "Maturity gate" → "Ledger-Timestamp Basis (Critical for Operators)"
 
@@ -168,7 +168,7 @@ fn partial_settlement_respects_maturity() {
 - Notes that partial settlements do not reset or modify maturity timestamp
 
 ### Document 2: SDK Integrator Warning
-**File:** `/workspaces/KARIS-KY/docs/escrow-fund-parameters.md`
+**File:** `/workspaces/Command-dell/docs/escrow-fund-parameters.md`
 
 **Location:** Document header (line 1, before "Quick Comparison" section)
 
@@ -179,7 +179,7 @@ fn partial_settlement_respects_maturity() {
 - Marked as "Essential for off-chain tooling and operator dashboards"
 
 ### Document 3: Verification Report
-**File:** `/workspaces/KARIS-KY/MATURITY_LEDGER_TIMESTAMP_VERIFICATION.md` (new)
+**File:** `/workspaces/Command-dell/MATURITY_LEDGER_TIMESTAMP_VERIFICATION.md` (new)
 
 **Content:**
 - Complete verification of all three acceptance criteria
@@ -265,13 +265,13 @@ Documentation now makes this unambiguous for all stakeholders.
 ## Files Modified
 
 ### Core Implementation (No Changes Required)
-- `/workspaces/KARIS-KY/escrow/src/settlement.rs` — Already uses `env.ledger().timestamp()`
-- `/workspaces/KARIS-KY/escrow/src/tests/settlement.rs` — Boundary tests already exist
+- `/workspaces/Command-dell/escrow/src/settlement.rs` — Already uses `env.ledger().timestamp()`
+- `/workspaces/Command-dell/escrow/src/tests/settlement.rs` — Boundary tests already exist
 
 ### Documentation (Enhanced)
-- ✅ `/workspaces/KARIS-KY/docs/escrow-lifecycle.md` — Added "Ledger-Timestamp Basis" subsection and "`partial_settle` Maturity Behavior" documentation
-- ✅ `/workspaces/KARIS-KY/docs/escrow-fund-parameters.md` — Added critical warning box about ledger timestamp
-- ✅ `/workspaces/KARIS-KY/MATURITY_LEDGER_TIMESTAMP_VERIFICATION.md` — New comprehensive verification report
+- ✅ `/workspaces/Command-dell/docs/escrow-lifecycle.md` — Added "Ledger-Timestamp Basis" subsection and "`partial_settle` Maturity Behavior" documentation
+- ✅ `/workspaces/Command-dell/docs/escrow-fund-parameters.md` — Added critical warning box about ledger timestamp
+- ✅ `/workspaces/Command-dell/MATURITY_LEDGER_TIMESTAMP_VERIFICATION.md` — New comprehensive verification report
 
 ---
 

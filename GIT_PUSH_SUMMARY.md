@@ -6,7 +6,7 @@
 
 **Commit Hash**: `817177e`
 
-**Remote URL**: `https://github.com/EbzyJones/KARIS-KY/pull/new/feat/delta-snapshot-reconstruction-integrity`
+**Remote URL**: `https://github.com/EbzyJones/Command-dell/pull/new/feat/delta-snapshot-reconstruction-integrity`
 
 ## Commit Details
 
@@ -147,7 +147,7 @@ Included in the branch:
 ## Next Steps
 
 1. **Create Pull Request** (optional): 
-   - GitHub suggests: `https://github.com/EbzyJones/KARIS-KY/pull/new/feat/delta-snapshot-reconstruction-integrity`
+   - GitHub suggests: `https://github.com/EbzyJones/Command-dell/pull/new/feat/delta-snapshot-reconstruction-integrity`
 
 2. **Run Tests Locally**:
    ```bash

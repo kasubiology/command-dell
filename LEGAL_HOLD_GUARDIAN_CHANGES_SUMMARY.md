@@ -2,7 +2,7 @@
 
 ## Files Modified
 
-### 1. Core Contract: `/workspaces/KARIS-KY/escrow/src/lib.rs`
+### 1. Core Contract: `/workspaces/Command-dell/escrow/src/lib.rs`
 
 #### Change 1.1: Add Error Code 213
 
@@ -205,7 +205,7 @@ pub fn confirm_legal_hold(env: Env) {
 
 ---
 
-### 2. Test File: `/workspaces/KARIS-KY/escrow/src/tests/legal_hold.rs`
+### 2. Test File: `/workspaces/Command-dell/escrow/src/tests/legal_hold.rs`
 
 #### Change 2.1: Add Test Section 16 - Guardian-Based Legal Hold
 

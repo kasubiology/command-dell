@@ -2,7 +2,7 @@
 
 ## Status: READY FOR USE
 
-A complete cargo-fuzz fuzzing harness has been implemented for the karis-ky escrow contract with **21 comprehensive invariant checks** across **3 fuzz targets**, testing funding operations, settlement flows, and yield calculations.
+A complete cargo-fuzz fuzzing harness has been implemented for the Command-dell escrow contract with **21 comprehensive invariant checks** across **3 fuzz targets**, testing funding operations, settlement flows, and yield calculations.
 
 ## Acceptance Criteria - ALL MET ✅
 
@@ -29,7 +29,7 @@ escrow/fuzz/
 
 ### Documentation (1,074 lines)
 ```
-/workspaces/KARIS-KY/
+/workspaces/Command-dell/
 ├── FUZZING_GUIDE.md                           # 318 lines - Quick start guide
 ├── FUZZING_IMPLEMENTATION.md                  # 456 lines - Technical details
 ├── FUZZING_VERIFICATION.md                    # 300 lines - Acceptance criteria
@@ -156,7 +156,7 @@ Use `-jobs=4 -workers=4` for 3-4x speedup on multi-core systems.
 ## File Structure
 
 ```
-/workspaces/KARIS-KY/
+/workspaces/Command-dell/
 ├── run_fuzz.sh                          ⚡ Quick runner
 ├── FUZZING_GUIDE.md                     👤 Quick start
 ├── FUZZING_IMPLEMENTATION.md            🔧 Technical

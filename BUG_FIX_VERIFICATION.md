@@ -5,7 +5,7 @@
 
 ## Summary
 
-This document verifies the implementation of two bug fixes for the KARIS-KY escrow contract:
+This document verifies the implementation of two bug fixes for the Command-dell escrow contract:
 
 1. **BUG-011:** `set_legal_hold` can be called on an already-settled escrow, creating misleading hold state
 2. **BUG-010:** `migrate` emits NoMigrationPath for all from_version < SCHEMA_VERSION, hiding version mismatch
@@ -258,13 +258,13 @@ pub fn migrate(env: Env, from_version: u32) -> u32 {
 
 To verify functionality in CI:
 ```bash
-cd /workspaces/KARIS-KY/escrow
+cd /workspaces/Command-dell/escrow
 
 # Check formatting
 cargo fmt --all -- --check
 
 # Run clippy
-cargo clippy -p karis-ky_escrow -- -D warnings
+cargo clippy -p Command-dell_escrow -- -D warnings
 
 # Build
 cargo build
@@ -282,7 +282,7 @@ cargo test test_migrate_diagnostic_event_version_delta
 cargo test
 
 # Coverage check
-cargo llvm-cov --features testutils --fail-under-lines 95 --summary-only -p karis-ky_escrow
+cargo llvm-cov --features testutils --fail-under-lines 95 --summary-only -p Command-dell_escrow
 ```
 
 ---

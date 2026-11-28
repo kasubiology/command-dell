@@ -88,7 +88,7 @@ Timeline: Config → Propose → Confirm → Active
 
 ## Test Coverage
 
-**6 new tests in `/workspaces/KARIS-KY/escrow/src/tests/legal_hold.rs`:**
+**6 new tests in `/workspaces/Command-dell/escrow/src/tests/legal_hold.rs`:**
 
 | Test | Purpose |
 |------|---------|
@@ -204,13 +204,13 @@ client.init(
 
 ## Files Modified
 
-- **Core:** `/workspaces/KARIS-KY/escrow/src/lib.rs`
+- **Core:** `/workspaces/Command-dell/escrow/src/lib.rs`
   - 1 new error code (213)
   - 2 new storage keys
   - 2 new functions (propose_legal_hold, confirm_legal_hold)
   - 1 enhanced function (init with guardian parameter)
 
-- **Tests:** `/workspaces/KARIS-KY/escrow/src/tests/legal_hold.rs`
+- **Tests:** `/workspaces/Command-dell/escrow/src/tests/legal_hold.rs`
   - 6 new tests
   - 15 existing tests unchanged
 
@@ -244,6 +244,6 @@ client.init(
 ## Questions?
 
 Refer to:
-- Inline documentation in `/workspaces/KARIS-KY/escrow/src/lib.rs`
-- Test cases in `/workspaces/KARIS-KY/escrow/src/tests/legal_hold.rs`
-- ADR-004 (Legal Hold ADR) in `/workspaces/KARIS-KY/docs/adr/`
+- Inline documentation in `/workspaces/Command-dell/escrow/src/lib.rs`
+- Test cases in `/workspaces/Command-dell/escrow/src/tests/legal_hold.rs`
+- ADR-004 (Legal Hold ADR) in `/workspaces/Command-dell/docs/adr/`

@@ -160,7 +160,7 @@ SCHEMA_VERSION: u32 = 8
 Need to read `InvoiceEscrow` struct to confirm exact field addition:
 
 ```bash
-grep -n "pub struct InvoiceEscrow" /workspaces/KARIS-KY/escrow/src/*.rs
+grep -n "pub struct InvoiceEscrow" /workspaces/Command-dell/escrow/src/*.rs
 ```
 
 (Not read yet in this analysis session, but from comments: `guardian: Option<Address>`)

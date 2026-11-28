@@ -8,7 +8,7 @@ prevent ABI drift between the contract source and committed SDK artifacts.
 
 Usage:
   python3 scripts/generate_spec.py \\
-    --wasm target/wasm32-unknown-unknown/release/karis_ky_escrow.wasm \\
+    --wasm target/wasm32-unknown-unknown/release/command_dell_escrow.wasm \\
     --output sdk-ts/spec.json
 
 Exit codes:
@@ -53,11 +53,11 @@ def extract_spec_from_wasm(wasm_path: Path) -> dict:
     # Real implementation uses stellar-cli or Soroban SDK
     return {
         "$schema": "https://json-schema.org/draft/2020-12/schema",
-        "title": "karis-ky Escrow Contract ABI",
-        "description": "Machine-readable specification of the karis-ky escrow smart contract interface for SDK consumption. Auto-generated from contract source.",
+        "title": "Command-dell Escrow Contract ABI",
+        "description": "Machine-readable specification of the Command-dell escrow smart contract interface for SDK consumption. Auto-generated from contract source.",
         "contract": {
             "name": "LiquifactEscrow",
-            "package": "karis_ky_escrow",
+            "package": "command_dell_escrow",
             "description": "Holds investor funds for an invoice until settlement on Stellar Soroban",
             "schema_version": 8,
             "interface_version": 1,

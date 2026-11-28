@@ -56,7 +56,7 @@ This guide explains how to establish bidirectional links between RFCs, Architect
 **In RFC:**
 ```markdown
 **Related:** 
-- Issue #847: [Support EURC in addition to USDC](https://github.com/karis-ky/escrow-contracts/issues/847)
+- Issue #847: [Support EURC in addition to USDC](https://github.com/Command-dell/escrow-contracts/issues/847)
 ```
 
 **In GitHub Issue:**

@@ -7,7 +7,7 @@
 
 ## Overview
 
-This implementation addresses all four issues identified in the KARIS-KY escrow project by adding comprehensive tests, benchmarks, and validation to guard against future regressions.
+This implementation addresses all four issues identified in the Command-dell escrow project by adding comprehensive tests, benchmarks, and validation to guard against future regressions.
 
 ---
 

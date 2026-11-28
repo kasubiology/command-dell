@@ -7,7 +7,7 @@
 
 ## Overview
 
-Implemented two major features for the karis-ky escrow contract:
+Implemented two major features for the Command-dell escrow contract:
 
 1. **FEAT-010:** Interactive REPL CLI tool for contract inspection (MVP)
 2. **FEAT-011:** Escrow health check endpoints with typed warnings
@@ -359,16 +359,16 @@ This task requires:
 
 ### New files created
 
-1. `/workspaces/KARIS-KY/FEAT_011_HEALTH_CHECK_SPECIFICATION.md` — 365 lines
-2. `/workspaces/KARIS-KY/repl-cli/Cargo.toml` — 19 lines
-3. `/workspaces/KARIS-KY/repl-cli/src/main.rs` — 367 lines (+ tests)
-4. `/workspaces/KARIS-KY/repl-cli/README.md` — 261 lines
+1. `/workspaces/Command-dell/FEAT_011_HEALTH_CHECK_SPECIFICATION.md` — 365 lines
+2. `/workspaces/Command-dell/repl-cli/Cargo.toml` — 19 lines
+3. `/workspaces/Command-dell/repl-cli/src/main.rs` — 367 lines (+ tests)
+4. `/workspaces/Command-dell/repl-cli/README.md` — 261 lines
 
 ### Files modified
 
-1. `/workspaces/KARIS-KY/escrow/src/lib.rs` — ~210 lines added
-2. `/workspaces/KARIS-KY/docs/escrow-sim-stellar-cli.md` — Section 17 added
-3. `/workspaces/KARIS-KY/README.md` — Health check & REPL sections added
+1. `/workspaces/Command-dell/escrow/src/lib.rs` — ~210 lines added
+2. `/workspaces/Command-dell/docs/escrow-sim-stellar-cli.md` — Section 17 added
+3. `/workspaces/Command-dell/README.md` — Health check & REPL sections added
 
 ### Total changes
 
@@ -383,9 +383,9 @@ This task requires:
 
 1. **Run Rust compilation:**
    ```bash
-   cd /workspaces/KARIS-KY
-   cargo build -p karis_ky_escrow
-   cargo build -p karis-ky-repl-cli
+   cd /workspaces/Command-dell
+   cargo build -p command_dell_escrow
+   cargo build -p Command-dell-repl-cli
    ```
 
 2. **Run health check tests:**
@@ -402,7 +402,7 @@ This task requires:
 
 4. **Manual integration testing:**
    ```bash
-   cargo build --release -p karis-ky-repl-cli
+   cargo build --release -p Command-dell-repl-cli
    ./repl-cli/target/release/escrow-repl
    ```
 

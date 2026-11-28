@@ -157,7 +157,7 @@ escrow/src/tests.rs
 
 ### Documentation (2 files)
 ```
-/workspace/KARIS-KY/
+/workspace/Command-dell/
 ├── TEST_IMPLEMENTATION_SUMMARY.md    (14 KB - detailed reference)
 └── QUICKSTART_NEW_TESTS.md          (6.4 KB - developer guide)
 ```
@@ -183,7 +183,7 @@ escrow/src/tests.rs
 
 ### Run all new tests
 ```bash
-cd /workspaces/KARIS-KY
+cd /workspaces/Command-dell
 
 # Run all new test suites
 cargo test --lib health_warning_priority

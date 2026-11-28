@@ -28,8 +28,8 @@ This script checks:
 - [ ] New WASM built: `cargo build --target wasm32v1-none --release`
 - [ ] All CI gates pass:
   - [ ] Format: `cargo fmt --all -- --check`
-  - [ ] Linter: `cargo clippy -p karis-ky_escrow -- -D warnings`
-  - [ ] Tests: `cargo test -p karis-ky_escrow`
+  - [ ] Linter: `cargo clippy -p Command-dell_escrow -- -D warnings`
+  - [ ] Tests: `cargo test -p Command-dell_escrow`
   - [ ] Coverage: `cargo llvm-cov --fail-under-lines 95`
 - [ ] Security code review completed and approved
 - [ ] ADR/changelog updated for new version

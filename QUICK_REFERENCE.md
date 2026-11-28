@@ -85,7 +85,7 @@ Used by:  Trace mode (event-based traces)
 Cargo.toml:
   [features]
   trace-mode = []
-  parallel-yield = ["karis-ky-yield-parallel"]
+  parallel-yield = ["Command-dell-yield-parallel"]
 
 Code:
   #[cfg(feature = "trace-mode")]
@@ -108,7 +108,7 @@ Returns:    Vec<(Address, i128)> of payouts
 ## File Structure After Implementation
 
 ```
-KARIS-KY/
+Command-dell/
   ├─ escrow/
   │   ├─ src/
   │   │   ├─ lib.rs                    [MODIFY] Add trace + batch yield entrypoints
@@ -226,9 +226,9 @@ cargo new --lib yield-parallel
 
 # Update main Cargo.toml
 # [dependencies]
-# karis_ky_yield_parallel = { path = "../yield-parallel", optional = true }
+# command_dell_yield_parallel = { path = "../yield-parallel", optional = true }
 # [features]
-# parallel-yield = ["karis_ky_yield_parallel"]
+# parallel-yield = ["command_dell_yield_parallel"]
 
 # Verify both paths work
 cargo build --features parallel-yield
@@ -248,11 +248,11 @@ cargo new --bin repl-cli
 touch repl-cli/src/{commands,network,state_inspector,transaction}.rs
 
 # Test against local testnet
-cargo run -p karis-ky-repl-cli -- --network local
+cargo run -p Command-dell-repl-cli -- --network local
 
 # Integration tests
 touch repl-cli/tests/integration.rs
-cargo test -p karis-ky-repl-cli
+cargo test -p Command-dell-repl-cli
 ```
 
 ### Phase 5: Integration & Testing
@@ -271,8 +271,8 @@ cargo bench --bench main
 
 # Final CI pass
 cargo fmt --all -- --check
-cargo clippy -p karis-ky_escrow -- -D warnings
-cargo clippy -p karis-ky-repl-cli -- -D warnings
+cargo clippy -p Command-dell_escrow -- -D warnings
+cargo clippy -p Command-dell-repl-cli -- -D warnings
 ```
 
 ---

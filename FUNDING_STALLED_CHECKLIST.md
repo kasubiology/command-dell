@@ -8,7 +8,7 @@
 - [x] Updated `compute_and_emit_health_warning()` to detect stalled condition
 - [x] Stall detection logic: `time_since_last_fund > threshold` AND `status == 0` AND `unfunded`
 - [x] Test: `test_health_warning_funding_stalled_after_threshold` ✓
-- **Evidence:** Lines 1800-1830 in `/workspaces/KARIS-KY/escrow/src/lib.rs` show complete staleness detection logic
+- **Evidence:** Lines 1800-1830 in `/workspaces/Command-dell/escrow/src/lib.rs` show complete staleness detection logic
 
 ### Criterion 2: No warning emitted when threshold not exceeded or not configured
 - [x] Threshold check: `if stall_threshold_secs > 0`
@@ -39,7 +39,7 @@
   - Never-funded escrow detects stall via CreatedAt
   - Line 498-522 in `health_warnings.rs`
 
-**Evidence:** 6 comprehensive test cases added to `/workspaces/KARIS-KY/escrow/src/tests/health_warnings.rs`
+**Evidence:** 6 comprehensive test cases added to `/workspaces/Command-dell/escrow/src/tests/health_warnings.rs`
 
 ### Criterion 4: Specification and README updated
 - [x] ADR-008 updated:
@@ -53,8 +53,8 @@
   - Links to ADR-008 for codes 4001–4004
   
 **Evidence:** 
-- `/workspaces/KARIS-KY/docs/adr/ADR-008-escrow-health-warnings.md` fully updated
-- `/workspaces/KARIS-KY/README.md` line 196 documents check_escrow_health
+- `/workspaces/Command-dell/docs/adr/ADR-008-escrow-health-warnings.md` fully updated
+- `/workspaces/Command-dell/README.md` line 196 documents check_escrow_health
 
 ### Criterion 5: CI passes
 - [x] Code follows Rust idioms and safety patterns:
@@ -85,7 +85,7 @@
 ## ✅ Implementation Completeness
 
 ### Code Changes
-- [x] **File:** `/workspaces/KARIS-KY/escrow/src/lib.rs`
+- [x] **File:** `/workspaces/Command-dell/escrow/src/lib.rs`
   - [x] Added `DataKey::FundingStallThresholdSecs` (line 627)
   - [x] Added `DataKey::LastFundLedgerTimestamp` (line 631)
   - [x] Updated `compute_and_emit_health_warning()` (line 1763+)
@@ -95,7 +95,7 @@
   - [x] Storage initialization in init (line 2157-2163)
 
 ### Test Changes
-- [x] **File:** `/workspaces/KARIS-KY/escrow/src/tests/health_warnings.rs`
+- [x] **File:** `/workspaces/Command-dell/escrow/src/tests/health_warnings.rs`
   - [x] `test_health_warning_funding_stalled_after_threshold()` (line 307)
   - [x] `test_no_health_warning_funding_not_stalled()` (line 359)
   - [x] `test_no_warning_stall_threshold_not_configured()` (line 401)
@@ -103,19 +103,19 @@
   - [x] `test_funding_stalled_never_funded_escrow()` (line 498)
 
 ### Documentation Changes
-- [x] **File:** `/workspaces/KARIS-KY/docs/adr/ADR-008-escrow-health-warnings.md`
+- [x] **File:** `/workspaces/Command-dell/docs/adr/ADR-008-escrow-health-warnings.md`
   - [x] Warning codes table: code 4004 fully documented
   - [x] Health computation logic: staleness detection algorithm explained
   - [x] Storage section: new DataKey variants documented
   - [x] Testing section: 6 new test cases listed
   - [x] Future enhancements: updated with stall detection completion
 
-- [x] **File:** `/workspaces/KARIS-KY/README.md`
+- [x] **File:** `/workspaces/Command-dell/README.md`
   - [x] Entrypoint table: `check_escrow_health` added with description
   - [x] Link to ADR-008 for warning codes reference
 
 ### Deliverables
-- [x] Implementation summary document: `/workspaces/KARIS-KY/FUNDING_STALLED_IMPLEMENTATION.md`
+- [x] Implementation summary document: `/workspaces/Command-dell/FUNDING_STALLED_IMPLEMENTATION.md`
 - [x] This verification checklist
 
 ---

@@ -1,6 +1,6 @@
 # Schema Version Interoperability Matrix
 
-This matrix documents which schema versions are compatible with each other and defines the upgrade paths for the karis-ky escrow contract.
+This matrix documents which schema versions are compatible with each other and defines the upgrade paths for the Command-dell escrow contract.
 
 ## Quick Reference
 

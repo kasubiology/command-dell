@@ -11,11 +11,11 @@ FundingCloseSnapshot did not validate that the snapshot timestamp was before the
 ## Key Code Locations
 
 ### Implementation
-- **Main fund path:** `/workspaces/KARIS-KY/escrow/src/lib.rs:5485-5509`
-- **Partial settle path:** `/workspaces/KARIS-KY/escrow/src/lib.rs:5674-5698`
+- **Main fund path:** `/workspaces/Command-dell/escrow/src/lib.rs:5485-5509`
+- **Partial settle path:** `/workspaces/Command-dell/escrow/src/lib.rs:5674-5698`
 
 ### Tests
-- **All tests:** `/workspaces/KARIS-KY/escrow/src/tests/funding.rs:3638-3874`
+- **All tests:** `/workspaces/Command-dell/escrow/src/tests/funding.rs:3638-3874`
 - 4 tests covering all scenarios
 
 ### Documentation
@@ -25,7 +25,7 @@ FundingCloseSnapshot did not validate that the snapshot timestamp was before the
 ## Verification
 To verify the fix works:
 ```bash
-cd /workspaces/KARIS-KY
+cd /workspaces/Command-dell
 cargo test test_funding_close_snapshot_validates_against_maturity --lib -- --nocapture
 cargo test test_partial_settle_close_snapshot_validates_against_maturity --lib -- --nocapture
 cargo test test_funding_close_snapshot_before_maturity_no_warning --lib -- --nocapture

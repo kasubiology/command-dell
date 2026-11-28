@@ -137,7 +137,7 @@ escrow.
 
 ## Environment Context
 
-- **Repository:** `KARIS-KY`
+- **Repository:** `Command-dell`
 - **Contract:** `escrow` Soroban smart contract
 - **Test target:** `escrow/tests/simulation.rs`
 - **Language/toolchain:** Rust, Cargo, Soroban SDK test environment

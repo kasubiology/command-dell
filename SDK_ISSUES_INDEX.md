@@ -47,7 +47,7 @@ export const MAX_ATTESTATION_APPEND_ENTRIES = 32;
 
 **Usage:**
 ```typescript
-import { MAX_FUND_BATCH } from "@karis-ky/sdk";
+import { MAX_FUND_BATCH } from "@Command-dell/sdk";
 if (entries.length > MAX_FUND_BATCH) throw new Error("Batch too large");
 ```
 
@@ -106,7 +106,7 @@ npm test -- integration.test.ts --verbose   # Verbose output
 ## File Structure
 
 ```
-/workspaces/KARIS-KY/
+/workspaces/Command-dell/
 ├── sdk-ts/
 │   ├── src/
 │   │   ├── client.ts              (MODIFIED - +4 methods)
@@ -151,7 +151,7 @@ Verify everything works:
 
 ```bash
 # Navigate to SDK directory
-cd /workspaces/KARIS-KY/sdk-ts
+cd /workspaces/Command-dell/sdk-ts
 
 # Install dependencies (if needed)
 npm install

@@ -1,5 +1,10 @@
 [workspace]
-members = ["escrow", "repl-cli"]
+members = [
+    "escrow",
+    "repl-cli",
+    "backend-rs",
+    "sdk-rs",
+]
 resolver = "2"
 
 [workspace.package]

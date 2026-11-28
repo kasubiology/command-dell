@@ -11,7 +11,7 @@
 
 ## Executive Summary
 
-The CI workflow's code coverage gate (`cargo llvm-cov --fail-under-lines 95`) only enforces the 95% line coverage threshold on the main `karis_ky_escrow` library crate via the `-p karis-ky_escrow[workspace]` flag. Integration tests located in `escrow/tests/` (e.g., `simulation.rs`, `snapshots.rs`) execute during `cargo test` but are **excluded from coverage measurement**, allowing them to have unmeasured test code paths. This creates a coverage blind spot and inconsistency with the project's documented CI standard.
+The CI workflow's code coverage gate (`cargo llvm-cov --fail-under-lines 95`) only enforces the 95% line coverage threshold on the main `command_dell_escrow` library crate via the `-p Command-dell_escrow[workspace]` flag. Integration tests located in `escrow/tests/` (e.g., `simulation.rs`, `snapshots.rs`) execute during `cargo test` but are **excluded from coverage measurement**, allowing them to have unmeasured test code paths. This creates a coverage blind spot and inconsistency with the project's documented CI standard.
 
 ---
 
@@ -27,7 +27,7 @@ The CI workflow's code coverage gate (`cargo llvm-cov --fail-under-lines 95`) on
       --features testutils \
       --fail-under-lines 95 \
       --summary-only \
-      -p karis-ky_escrow[workspace]
+      -p Command-dell_escrow[workspace]
 ```
 
 **Workspace configuration (Cargo.toml:9-14):**
@@ -54,7 +54,7 @@ The project has two categories of tests:
 
 **Documented expectation (README.md:320):**
 ```bash
-cargo llvm-cov --features testutils --fail-under-lines 95 --summary-only -p karis-ky_escrow
+cargo llvm-cov --features testutils --fail-under-lines 95 --summary-only -p Command-dell_escrow
 ```
 
 The command in the README does not use `[workspace]`, which would measure integration tests by default.
@@ -75,7 +75,7 @@ The command in the README does not use `[workspace]`, which would measure integr
 1. Clone the repository:
    ```bash
    git clone <repo-url>
-   cd KARIS-KY
+   cd Command-dell
    ```
 
 2. Install cargo-llvm-cov (if not present):
@@ -97,7 +97,7 @@ The command in the README does not use `[workspace]`, which would measure integr
      --features testutils \
      --fail-under-lines 95 \
      --summary-only \
-     -p karis-ky_escrow[workspace]
+     -p Command-dell_escrow[workspace]
    ```
 
    **Expected (current broken behavior):** Coverage passes ≥95% (integration test not counted).  
@@ -105,7 +105,7 @@ The command in the README does not use `[workspace]`, which would measure integr
 
 5. Run the README command to compare:
    ```bash
-   cargo llvm-cov --features testutils --fail-under-lines 95 --summary-only -p karis-ky_escrow
+   cargo llvm-cov --features testutils --fail-under-lines 95 --summary-only -p Command-dell_escrow
    ```
 
    **Observation:** May show different coverage or fail if integration tests have gaps.
@@ -118,7 +118,7 @@ The command in the README does not use `[workspace]`, which would measure integr
      --features testutils \
      --summary-only \
      --ignore-filename-regex "src/test/" \
-     -p karis-ky_escrow
+     -p Command-dell_escrow
    ```
 
    **Observation:** Integration tests in `escrow/tests/` are now included. If any are uncovered, the percentage drops below 95%.
@@ -140,7 +140,7 @@ The command in the README does not use `[workspace]`, which would measure integr
 
 - **OS:** Linux (ubuntu-latest in CI)
 - **Rust:** Stable (with llvm-tools-preview component)
-- **Project:** karis-ky escrow contract (Soroban/Stellar smart contract)
+- **Project:** Command-dell escrow contract (Soroban/Stellar smart contract)
 - **Workspace:** Single-package workspace: `escrow`
 - **CI Platform:** GitHub Actions
 - **Tool:** cargo-llvm-cov (version: latest from Swatinem/rust-cache action)
@@ -148,7 +148,7 @@ The command in the README does not use `[workspace]`, which would measure integr
 ### Crate and Test Layout
 
 ```
-KARIS-KY/
+Command-dell/
 ├── Cargo.toml (workspace)
 ├── escrow/
 │   ├── Cargo.toml (lib crate)
@@ -168,8 +168,8 @@ KARIS-KY/
 └── .github/workflows/ci.yml
 ```
 
-**Unit tests in `src/test/`:** Run as part of `cargo test -p karis_ky_escrow`. Included in coverage by default.  
-**Integration tests in `tests/`:** Run as part of `cargo test -p karis_ky_escrow`. Normally included in coverage, but **excluded by workspace.metadata**.
+**Unit tests in `src/test/`:** Run as part of `cargo test -p command_dell_escrow`. Included in coverage by default.  
+**Integration tests in `tests/`:** Run as part of `cargo test -p command_dell_escrow`. Normally included in coverage, but **excluded by workspace.metadata**.
 
 ---
 
@@ -237,7 +237,7 @@ KARIS-KY/
          --features testutils \
          --fail-under-lines 95 \
          --summary-only \
-         -p karis-ky_escrow
+         -p Command-dell_escrow
    ```
    *(Remove `[workspace]` to include integration tests by default.)*
 
@@ -256,7 +256,7 @@ KARIS-KY/
 3. **Update `README.md` (line 320):**
    Keep the documented command as-is (it already matches the correct behavior):
    ```bash
-   cargo llvm-cov --features testutils --fail-under-lines 95 --summary-only -p karis-ky_escrow
+   cargo llvm-cov --features testutils --fail-under-lines 95 --summary-only -p Command-dell_escrow
    ```
 
 4. **Add new documentation file `docs/coverage-policy.md`:**
@@ -285,7 +285,7 @@ If the team decides integration tests should **not** be gated at 95% (e.g., they
          --fail-under-lines 95 \
          --summary-only \
          --ignore-filename-regex "tests/" \
-         -p karis-ky_escrow
+         -p Command-dell_escrow
 
    - name: Report integration test coverage (informational)
      run: |
@@ -293,7 +293,7 @@ If the team decides integration tests should **not** be gated at 95% (e.g., they
          --features testutils \
          --summary-only \
          --ignore-filename-regex "src/" \
-         -p karis-ky_escrow
+         -p Command-dell_escrow
    ```
 
 2. Document the decision in `docs/coverage-policy.md`.
@@ -361,7 +361,7 @@ If the team decides integration tests should **not** be gated at 95% (e.g., they
 
 ## Developer Notes
 
-- Run coverage locally with: `cargo llvm-cov --features testutils --fail-under-lines 95 --summary-only -p karis-ky_escrow`
+- Run coverage locally with: `cargo llvm-cov --features testutils --fail-under-lines 95 --summary-only -p Command-dell_escrow`
 - See existing docs: `escrow/LOCAL_REPRODUCTION.md`, `TEST_RUNNER_GUIDE.md`
 - Coverage tool: [cargo-llvm-cov](https://github.com/taiki-e/cargo-llvm-cov)
 - CI step runs on: `ubuntu-latest` with stable Rust + llvm-tools-preview

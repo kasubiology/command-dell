@@ -233,7 +233,7 @@ Examples:
 
 ```toml
 [package]
-name = "karis-ky-repl-cli"
+name = "Command-dell-repl-cli"
 version = "0.1.0"
 edition = "2021"
 
@@ -271,7 +271,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
     let mut editor = DefaultEditor::new()?;
     let mut repl = ReplContext::new(&args.network).await?;
     
-    println!("karis-ky Escrow REPL v1.0");
+    println!("Command-dell Escrow REPL v1.0");
     println!("Type 'help' for command list");
     println!("");
     
@@ -410,9 +410,9 @@ fn format_escrow(json: &str) -> String {
 ### 4. Usage Example Session
 
 ```
-$ cargo run -p karis-ky-repl-cli -- --network local --contract CBXYZ...
+$ cargo run -p Command-dell-repl-cli -- --network local --contract CBXYZ...
 
-karis-ky Escrow REPL v1.0
+Command-dell Escrow REPL v1.0
 Type 'help' for command list
 
 escrow> info

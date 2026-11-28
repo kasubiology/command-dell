@@ -1,6 +1,6 @@
-# karis-ky TypeScript SDK
+# Command-dell TypeScript SDK
 
-Typed client wrapper for the karis-ky LiquifactEscrow Soroban contract.
+Typed client wrapper for the Command-dell LiquifactEscrow Soroban contract.
 
 ## Features
 
@@ -15,13 +15,13 @@ Typed client wrapper for the karis-ky LiquifactEscrow Soroban contract.
 ### Installation
 
 ```bash
-npm install @karis-ky/escrow-sdk
+npm install @Command-dell/escrow-sdk
 ```
 
 ### Basic Usage
 
 ```typescript
-import { EscrowClient } from "@karis-ky/escrow-sdk";
+import { EscrowClient } from "@Command-dell/escrow-sdk";
 import { SorobanServer } from "@stellar/stellar-sdk";
 
 // Initialize RPC client
@@ -56,8 +56,8 @@ await client.claimInvestorPayout("GINVESTOR...");
 `parseEvent` turns a raw `EscrowEvent` (as returned by `subscribeEscrowEvents` or any Soroban RPC adapter) into a typed discriminated union. All 24 event types from `docs/EVENT_SCHEMA.md` are covered.
 
 ```typescript
-import { parseEvent } from "@karis-ky/escrow-sdk";
-import type { EscrowFundedEvent, EscrowSettledEvent } from "@karis-ky/escrow-sdk";
+import { parseEvent } from "@Command-dell/escrow-sdk";
+import type { EscrowFundedEvent, EscrowSettledEvent } from "@Command-dell/escrow-sdk";
 
 // Inside a subscribeEscrowEvents loop:
 for await (const rawEvent of client.subscribeEscrowEvents({ start_ledger: 1000 })) {
@@ -83,7 +83,7 @@ for await (const rawEvent of client.subscribeEscrowEvents({ start_ledger: 1000 }
 
 ### Routing
 
-`parseEvent` routes on `topics[1]`, the karis-ky short event symbol (e.g. `"funded"`, `"escrow_sd"`). The function never throws: unrecognised symbols return `{ type: "Unknown", name, raw }` so callers remain forward-compatible with new contract events.
+`parseEvent` routes on `topics[1]`, the Command-dell short event symbol (e.g. `"funded"`, `"escrow_sd"`). The function never throws: unrecognised symbols return `{ type: "Unknown", name, raw }` so callers remain forward-compatible with new contract events.
 
 ### Data field access
 
@@ -136,7 +136,7 @@ import {
   ESCROW_ERROR_LABELS,
   classifyError,
   SorobanContractError,
-} from "@karis-ky/escrow-sdk";
+} from "@Command-dell/escrow-sdk";
 
 try {
   await client.fund(investor, amount);
@@ -227,7 +227,7 @@ import {
   classifyError,
   toBaseUnits,
   fromBaseUnits,
-} from "@karis-ky/escrow-sdk";
+} from "@Command-dell/escrow-sdk";
 
 // Escrow status constants
 console.log(EscrowStatus.Open); // 0

@@ -1,6 +1,6 @@
 # Architecture Decision Records
 
-Key design decisions for the karis-ky escrow contract.
+Key design decisions for the Command-dell escrow contract.
 
 | ADR | Title | Status |
 |-----|-------|--------|

@@ -1,7 +1,7 @@
 # Yield Claim Delegation Feature Implementation Summary
 
 ## Overview
-Successfully implemented yield claim delegation feature for karis-ky escrow contract, allowing investors to delegate their yield claim rights to another address (e.g., fund via multisig, claim via delegate).
+Successfully implemented yield claim delegation feature for Command-dell escrow contract, allowing investors to delegate their yield claim rights to another address (e.g., fund via multisig, claim via delegate).
 
 ## Schema Version Update
 - **Updated**: `SCHEMA_VERSION` from 6 to 7
@@ -239,8 +239,8 @@ Created comprehensive test suite (`escrow/src/tests/delegation.rs`) with 13 test
 
 1. Run full test suite: `cargo test`
 2. Run coverage analysis: `cargo llvm-cov --features testutils --fail-under-lines 95`
-3. Verify lint: `cargo clippy -p karis-ky_escrow -- -D warnings`
-4. Build WASM: `cargo build --target wasm32v1-none --release -p karis-ky_escrow`
+3. Verify lint: `cargo clippy -p Command-dell_escrow -- -D warnings`
+4. Build WASM: `cargo build --target wasm32v1-none --release -p Command-dell_escrow`
 5. Deploy with schema version check (old instances compatible without redeploy)
 6. Update off-chain SDKs to support new delegation entrypoints
 

@@ -1,6 +1,6 @@
 # Implementation Complete: Issues #238, #239, #240, #241
 
-This document provides a comprehensive overview of the implementation of four GitHub issues for the karis-ky escrow contract smart contract.
+This document provides a comprehensive overview of the implementation of four GitHub issues for the Command-dell escrow contract smart contract.
 
 ---
 

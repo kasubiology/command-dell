@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ─────────────────────────────────────────────────────────────────────────────
-# karis-ky Escrow — Deployer Script (Config-driven)
+# Command-dell Escrow — Deployer Script (Config-driven)
 # ─────────────────────────────────────────────────────────────────────────────
 #
 # Deploys the escrow contract with environment-specific configuration.
@@ -61,7 +61,7 @@ NETWORK_PASSPHRASE="${NETWORK_PASSPHRASE:-Standalone Network ; February 2017}"
 SOURCE_SECRET="${SOURCE_SECRET:-}"
 DEPLOYER_ADDRESS="${DEPLOYER_ADDRESS:-}"
 WASM_TARGET="${WASM_TARGET:-wasm32-unknown-unknown}"
-WASM_PATH="${WASM_PATH:-target/${WASM_TARGET}/release/karis_ky_escrow.wasm}"
+WASM_PATH="${WASM_PATH:-target/${WASM_TARGET}/release/command_dell_escrow.wasm}"
 
 # ── Validate ────────────────────────────────────────────────────────────────
 
@@ -103,7 +103,7 @@ fi
 if [ ! -f "${WASM_PATH}" ]; then
   info "WASM not found at ${WASM_PATH}. Building..."
   rustup target add "${WASM_TARGET}" 2>/dev/null || true
-  cargo build --target "${WASM_TARGET}" --release -p karis_ky_escrow
+  cargo build --target "${WASM_TARGET}" --release -p command_dell_escrow
 fi
 
 WASM_SIZE=$(du -h "${WASM_PATH}" | cut -f1)

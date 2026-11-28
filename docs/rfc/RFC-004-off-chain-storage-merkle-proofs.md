@@ -1,7 +1,7 @@
 # RFC-004: Off-Chain Storage with Merkle Proof Verification
 
 **Status:** DRAFT  
-**Author:** Platform Architecture (@karis-ky)  
+**Author:** Platform Architecture (@Command-dell)  
 **Date Proposed:** 2026-07-27  
 **Target Release:** v2.1 (Q2 2027)  
 **Related:** Issue #1234, ADR-006 (Token Safety), ADR-007 (Storage Key Evolution)

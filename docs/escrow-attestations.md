@@ -1,6 +1,6 @@
 # Escrow Attestations: KYC/KYB Operational Flows
 
-This document describes how the attestation entrypoints on the karis-ky escrow contract
+This document describes how the attestation entrypoints on the Command-dell escrow contract
 are used in KYC (Know Your Customer) and KYB (Know Your Business) compliance workflows.
 
 ## What this is — and what it is not

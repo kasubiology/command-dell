@@ -105,7 +105,7 @@ bash scripts/validate_canary_preconditions.sh
    - [ ] Verify all file paths and function names are correct
 
 2. **Test (Issue 2):**
-   - [ ] Run `cargo test -p karis-ky_escrow test_upgrade_rejects_arbitrary_invalid_wasm_hash`
+   - [ ] Run `cargo test -p Command-dell_escrow test_upgrade_rejects_arbitrary_invalid_wasm_hash`
    - [ ] Verify test passes (should fail gracefully with contract error, not panic)
 
 3. **Script (Issue 3):**

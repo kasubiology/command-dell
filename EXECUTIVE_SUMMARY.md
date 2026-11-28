@@ -8,7 +8,7 @@
 
 ## Overview
 
-Four interconnected features designed to enhance debugging, performance monitoring, and yield optimization for the karis-ky escrow contract. Each feature is independent but benefits from integration with others.
+Four interconnected features designed to enhance debugging, performance monitoring, and yield optimization for the Command-dell escrow contract. Each feature is independent but benefits from integration with others.
 
 ---
 

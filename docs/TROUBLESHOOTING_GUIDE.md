@@ -1,6 +1,6 @@
 # Escrow Contract Troubleshooting Guide
 
-This guide covers common issues encountered by operators, investors, and SMEs when interacting with the karis-ky escrow contract, including symptoms, causes, and solutions.
+This guide covers common issues encountered by operators, investors, and SMEs when interacting with the Command-dell escrow contract, including symptoms, causes, and solutions.
 
 ---
 

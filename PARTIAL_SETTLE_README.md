@@ -38,7 +38,7 @@ Integrates new tests into contract test harness.
 When Rust/Cargo is available:
 
 ```bash
-cd /workspaces/KARIS-KY/escrow
+cd /workspaces/Command-dell/escrow
 cargo test partial_settle_invariants -- --nocapture
 ```
 
@@ -115,7 +115,7 @@ claim_investor_payout(investor)
 ## File Structure
 
 ```
-/workspaces/KARIS-KY/
+/workspaces/Command-dell/
 ├── PARTIAL_SETTLE_README.md              ← You are here
 ├── PARTIAL_SETTLE_INVARIANTS.md          ← Detailed invariant definitions
 ├── WORK_SUMMARY.md                       ← Implementation summary

@@ -147,7 +147,7 @@ env.storage().instance().set(&DataKey::MigrationExecutionLog(6, 7), &env.ledger(
 All documents are located in the repository root:
 
 ```
-/workspaces/KARIS-KY/
+/workspaces/Command-dell/
 ├── SECURITY_ISSUE_INDEX.md ⭐ Navigation hub
 ├── SECURITY_ISSUE_MIGRATE_REPLAY_PROTECTION.md 📋 Full specification
 ├── ISSUE_SUMMARY_MIGRATE_REPLAY.md 📝 Quick reference

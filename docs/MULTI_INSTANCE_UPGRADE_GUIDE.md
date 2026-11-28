@@ -2,7 +2,7 @@
 
 ## Overview
 
-This guide documents the upgrade path for KARIS-KY escrow instances as schema versions evolve. Each version transition is either:
+This guide documents the upgrade path for Command-dell escrow instances as schema versions evolve. Each version transition is either:
 
 - **Additive**: New optional keys are introduced; old instances continue working without redeploy or migration.
 - **Breaking**: Existing data structures change; redeploy or migration is required.

@@ -161,15 +161,15 @@ Potential enhancements (not implemented):
 
 ## Files Modified
 
-1. `/workspaces/KARIS-KY/escrow/src/lib.rs`
+1. `/workspaces/Command-dell/escrow/src/lib.rs`
    - Added `StateInconsistencyReport` struct (line 674)
    - Added `StateInconsistenciesDetected` event (line 999)
    - Added `detect_state_inconsistencies` entrypoint (line 1978)
 
-2. `/workspaces/KARIS-KY/escrow/src/tests.rs`
+2. `/workspaces/Command-dell/escrow/src/tests.rs`
    - Added `mod state_inconsistency` declaration
 
-3. `/workspaces/KARIS-KY/escrow/src/tests/state_inconsistency.rs`
+3. `/workspaces/Command-dell/escrow/src/tests/state_inconsistency.rs`
    - New comprehensive test module with 8 tests
 
 ## Compatibility

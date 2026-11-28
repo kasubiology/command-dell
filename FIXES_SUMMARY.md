@@ -49,7 +49,7 @@ export const CONTRACT_INTERFACE_VERSION = 1;
 
 **Usage Example:**
 ```typescript
-import { MAX_FUND_BATCH } from "@karis-ky/sdk";
+import { MAX_FUND_BATCH } from "@Command-dell/sdk";
 
 if (entries.length > MAX_FUND_BATCH) {
   throw new Error(`Batch too large; max is ${MAX_FUND_BATCH}`);

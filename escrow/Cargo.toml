@@ -1,8 +1,8 @@
 [package]
-name = "karis_ky_escrow"
+name = "command_dell_escrow"
 version = "0.1.0"
 edition = "2021"
-description = "karis-ky invoice escrow contract - holds funds until settlement"
+description = "Command-dell invoice escrow contract - holds funds until settlement"
 
 [lib]
 crate-type = ["cdylib", "rlib"]

@@ -104,7 +104,7 @@ import {
   MAX_BATCH_CLAIM,
   MAX_ATTESTATION_APPEND_ENTRIES,
   // ... etc
-} from "@karis-ky/sdk";
+} from "@Command-dell/sdk";
 
 // Usage: validate batch before sending
 if (contributions.length > MAX_FUND_BATCH) {
@@ -124,7 +124,7 @@ A tool to regenerate `spec.json` from the built WASM contract:
 
 ```bash
 python3 scripts/generate_spec.py \
-  --wasm target/wasm32-unknown-unknown/release/karis_ky_escrow.wasm \
+  --wasm target/wasm32-unknown-unknown/release/command_dell_escrow.wasm \
   --output sdk-ts/spec.json \
   --check  # Only check for drift; do not write
 ```

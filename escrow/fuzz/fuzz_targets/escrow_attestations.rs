@@ -4,7 +4,7 @@ use arbitrary::Arbitrary;
 use libfuzzer_sys::fuzz_target;
 use soroban_sdk::{testutils::*, Address, BytesN, Env, String, Symbol};
 
-use karis_ky_escrow::{
+use command_dell_escrow::{
     AuditLogFilter, LiquifactEscrow, MAX_ATTESTATION_APPEND_ENTRIES,
 };
 

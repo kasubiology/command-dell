@@ -1,4 +1,4 @@
-// karis-ky Escrow SDK — Operational Limits and Constants
+// Command-dell Escrow SDK — Operational Limits and Constants
 //
 // Provides typed access to contract-level operational limits for validation
 // and batch size calculations. These constants are also available at runtime

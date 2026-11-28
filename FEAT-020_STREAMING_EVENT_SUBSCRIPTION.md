@@ -30,7 +30,7 @@ No SDK event API exists. `SorobanRpcClient` has no event retrieval capability, s
 
 ## Environment
 
-- TypeScript SDK: `@karis-ky/sdk` 0.1.x
+- TypeScript SDK: `@Command-dell/sdk` 0.1.x
 - Runtime: Node.js 18 or later
 - Network: Stellar Soroban RPC endpoint
 - Contract: `LiquifactEscrow`, schema version 6, interface version 1

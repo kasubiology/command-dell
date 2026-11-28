@@ -1,4 +1,4 @@
-# Cargo-Fuzz Implementation for Karis-KY Escrow Contract
+# Cargo-Fuzz Implementation for Command-dell Escrow Contract
 
 ## Overview
 
@@ -451,6 +451,6 @@ When `cargo +nightly fuzz run escrow_funding_operations` finds a crash:
 
 ## See Also
 
-- `/workspaces/KARIS-KY/FUZZING_GUIDE.md` — User-friendly guide
-- `/workspaces/KARIS-KY/escrow/fuzz/README.md` — Technical documentation
-- `/workspaces/KARIS-KY/escrow/src/lib.rs` — Contract implementation
+- `/workspaces/Command-dell/FUZZING_GUIDE.md` — User-friendly guide
+- `/workspaces/Command-dell/escrow/fuzz/README.md` — Technical documentation
+- `/workspaces/Command-dell/escrow/src/lib.rs` — Contract implementation

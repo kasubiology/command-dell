@@ -17,10 +17,10 @@ Use this checklist for every upgrade. Cross off items as you complete them. Keep
 
 - [ ] `rustup target add wasm32v1-none`
 - [ ] `cargo fmt --all -- --check` ✓ passes
-- [ ] `cargo clippy -p karis-ky_escrow -- -D warnings` ✓ passes (zero warnings)
-- [ ] `cargo test -p karis-ky_escrow` ✓ all pass
-- [ ] `cargo llvm-cov --features testutils --fail-under-lines 95 --summary-only -p karis-ky_escrow` ✓ >= 95%
-- [ ] `ls -lh target/wasm32v1-none/release/karis-ky_escrow.wasm` ✓ exists
+- [ ] `cargo clippy -p Command-dell_escrow -- -D warnings` ✓ passes (zero warnings)
+- [ ] `cargo test -p Command-dell_escrow` ✓ all pass
+- [ ] `cargo llvm-cov --features testutils --fail-under-lines 95 --summary-only -p Command-dell_escrow` ✓ >= 95%
+- [ ] `ls -lh target/wasm32v1-none/release/Command-dell_escrow.wasm` ✓ exists
 
 ### Security and governance approval
 
@@ -61,7 +61,7 @@ done
 
 ```bash
 stellar contract upload \
-  --wasm target/wasm32v1-none/release/karis-ky_escrow.wasm \
+  --wasm target/wasm32v1-none/release/Command-dell_escrow.wasm \
   --source $SOURCE_SECRET \
   --network mainnet
 ```
@@ -405,9 +405,9 @@ done
 
 | Role | Contact | Response time |
 |------|---------|----------------|
-| Ops on-call | `ops@karis-ky.dev` / Slack #ops-emergency | 15 min |
-| Governance multisig | `gov@karis-ky.dev` | 1 hour |
-| Security team | `security@karis-ky.dev` | 30 min |
+| Ops on-call | `ops@Command-dell.dev` / Slack #ops-emergency | 15 min |
+| Governance multisig | `gov@Command-dell.dev` | 1 hour |
+| Security team | `security@Command-dell.dev` | 30 min |
 
 ---
 

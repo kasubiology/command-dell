@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ─────────────────────────────────────────────────────────────────────────────
-# karis-ky Escrow — Post-Deployment Verification
+# Command-dell Escrow — Post-Deployment Verification
 # ─────────────────────────────────────────────────────────────────────────────
 #
 # Runs after `scripts/deploy.sh` (or any equivalent deployer) to verify that:
@@ -13,12 +13,12 @@
 # Every check prints a structured line; CI pipelines can grep the output.
 #
 # Usage:
-#   CONTRACT_ID=C... WASM_PATH=target/.../karis_ky_escrow.wasm \
+#   CONTRACT_ID=C... WASM_PATH=target/.../command_dell_escrow.wasm \
 #     bash scripts/verify_deployment.sh
 #
 #   bash scripts/verify_deployment.sh \
 #     --contract-id C... \
-#     --wasm target/.../karis_ky_escrow.wasm \
+#     --wasm target/.../command_dell_escrow.wasm \
 #     --network testnet \
 #     --rpc-url https://soroban-testnet.stellar.org \
 #     --expected-schema-version 7
@@ -33,7 +33,7 @@ set -uo pipefail
 
 # ── Defaults ─────────────────────────────────────────────────────────────────
 
-WASM_PATH="${WASM_PATH:-target/wasm32-unknown-unknown/release/karis_ky_escrow.wasm}"
+WASM_PATH="${WASM_PATH:-target/wasm32-unknown-unknown/release/command_dell_escrow.wasm}"
 CONTRACT_ID="${CONTRACT_ID:-}"
 STELLAR_NETWORK="${STELLAR_NETWORK:-local}"
 SOROBAN_RPC_URL="${SOROBAN_RPC_URL:-http://localhost:8000/soroban/rpc}"

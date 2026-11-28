@@ -368,7 +368,7 @@ class ArchitectureDocGenerator:
             "# Auto-Generated Architecture Documentation\n",
             "_Generated from contract code analysis_\n",
             "## Overview\n",
-            "The karis-ky escrow contract manages invoice-backed liquidity via role-based authorization, ",
+            "The Command-dell escrow contract manages invoice-backed liquidity via role-based authorization, ",
             "immutable state transitions, and bounded per-investor storage.\n",
             "## Quick Navigation\n",
             "- [Entity Relationships](entity-relationships.md) — data model and storage layout",

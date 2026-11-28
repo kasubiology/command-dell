@@ -78,7 +78,7 @@ A complete test suite and function for reconstructing escrow state from an immut
 
 ## 📚 Documentation
 
-**Main**: `/workspaces/KARIS-KY/docs/adr/ADR-009-delta-encoded-snapshots.md`
+**Main**: `/workspaces/Command-dell/docs/adr/ADR-009-delta-encoded-snapshots.md`
 
 **New section**: "Reconstruction Integrity Tests" (Lines 186–220)
 
@@ -93,7 +93,7 @@ A complete test suite and function for reconstructing escrow state from an immut
 For integration tests:
 
 ```rust
-use karis_ky_escrow::{LiquifactEscrow, SnapshotDelta, DataKey};
+use command_dell_escrow::{LiquifactEscrow, SnapshotDelta, DataKey};
 
 // Directly call the reconstruction function
 let result = LiquifactEscrow::reconstruct_snapshot_from_deltas(&env);

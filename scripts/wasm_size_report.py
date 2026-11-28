@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-WASM size trend report generator for karis-ky escrow contract.
+WASM size trend report generator for Command-dell escrow contract.
 
 Usage:
     python3 scripts/wasm_size_report.py [--baseline PATH] [--out PATH] [--format {text,markdown,json}]
@@ -112,7 +112,7 @@ def report_text(data: dict) -> str:
     current_bytes: int | None = data.get("baseline_bytes")
 
     lines.append("=" * 70)
-    lines.append("  karis-ky Escrow · WASM Size Trend Report")
+    lines.append("  Command-dell Escrow · WASM Size Trend Report")
     lines.append("=" * 70)
     lines.append(f"  Absolute limit : {_human(ABSOLUTE_LIMIT_BYTES)}")
     lines.append(f"  Growth alert   : >{RELATIVE_THRESHOLD:.0%} vs. previous recorded build")
@@ -222,7 +222,7 @@ def report_json(data: dict) -> str:
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="Generate a WASM size trend report for karis-ky escrow."
+        description="Generate a WASM size trend report for Command-dell escrow."
     )
     parser.add_argument(
         "--baseline",

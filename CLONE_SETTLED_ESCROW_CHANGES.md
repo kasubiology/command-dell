@@ -2,7 +2,7 @@
 
 ## Files Modified
 
-### 1. `/workspaces/KARIS-KY/escrow/src/lib.rs` (Main Implementation)
+### 1. `/workspaces/Command-dell/escrow/src/lib.rs` (Main Implementation)
 
 **Changes:**
 - Added 2 new error codes to `EscrowError` enum (lines 365-368):
@@ -31,7 +31,7 @@
 
 ---
 
-### 2. `/workspaces/KARIS-KY/escrow/src/tests.rs` (Test Module Registration)
+### 2. `/workspaces/Command-dell/escrow/src/tests.rs` (Test Module Registration)
 
 **Changes:**
 - Added `mod clone;` to module tree (between cap_validation and coverage)
@@ -39,7 +39,7 @@
 
 ---
 
-### 3. `/workspaces/KARIS-KY/escrow/src/tests/clone.rs` (NEW FILE - Test Suite)
+### 3. `/workspaces/Command-dell/escrow/src/tests/clone.rs` (NEW FILE - Test Suite)
 
 **New File Contents:**
 - 11 comprehensive tests (442 lines)
@@ -60,7 +60,7 @@
 
 ---
 
-### 4. `/workspaces/KARIS-KY/README.md` (Documentation)
+### 4. `/workspaces/Command-dell/README.md` (Documentation)
 
 **Changes to "Escrow contract — public entrypoints" table:**
 - Added row for `clone_settled_escrow`:
@@ -73,7 +73,7 @@
 
 ---
 
-### 5. `/workspaces/KARIS-KY/docs/escrow-error-messages.md` (Error Documentation)
+### 5. `/workspaces/Command-dell/docs/escrow-error-messages.md` (Error Documentation)
 
 **Changes:**
 
@@ -94,7 +94,7 @@
 
 ---
 
-### 6. `/workspaces/KARIS-KY/CLONE_SETTLED_ESCROW_IMPLEMENTATION.md` (NEW FILE - Detailed Docs)
+### 6. `/workspaces/Command-dell/CLONE_SETTLED_ESCROW_IMPLEMENTATION.md` (NEW FILE - Detailed Docs)
 
 **New File Contents:** (247 lines)
 - Complete technical specification
@@ -114,7 +114,7 @@
 
 ---
 
-### 7. `/workspaces/KARIS-KY/CLONE_OPERATOR_GUIDE.md` (NEW FILE - Operator Manual)
+### 7. `/workspaces/Command-dell/CLONE_OPERATOR_GUIDE.md` (NEW FILE - Operator Manual)
 
 **New File Contents:** (258 lines)
 - Quick reference guide

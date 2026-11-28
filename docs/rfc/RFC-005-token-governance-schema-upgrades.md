@@ -1,7 +1,7 @@
 # RFC-005: Token-Based Governance for Schema Version Upgrades
 
 **Status:** DRAFT  
-**Author:** Platform Governance (@karis-ky)  
+**Author:** Platform Governance (@Command-dell)  
 **Date Proposed:** 2026-07-27  
 **Target Release:** v2.2 (Q3 2027)  
 **Related:** ADR-007 (Storage Evolution), OPERATOR_RUNBOOK.md, Issue #1567

@@ -1,6 +1,6 @@
 use super::*;
 
-/// Stable typed errors emitted by karis-ky escrow entrypoints.
+/// Stable typed errors emitted by Command-dell escrow entrypoints.
 ///
 /// Codes are append-only: never reuse or renumber a variant. Client SDKs should branch on the
 /// numeric code rather than legacy panic strings. See `docs/escrow-error-messages.md`.

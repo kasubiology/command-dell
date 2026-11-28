@@ -2,7 +2,7 @@
 
 This guide is for compliance officers responsible for monitoring escrows, interpreting legal holds,
 managing sanctions integration, and reviewing audit logs. It assumes familiarity with the
-karis-ky escrow contract and Soroban event indexing.
+Command-dell escrow contract and Soroban event indexing.
 
 ---
 

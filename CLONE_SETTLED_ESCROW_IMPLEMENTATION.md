@@ -120,17 +120,17 @@ pub struct EscrowCloned {
 
 ## Implementation Files Modified
 
-### 1. `/workspaces/KARIS-KY/escrow/src/lib.rs`
+### 1. `/workspaces/Command-dell/escrow/src/lib.rs`
 - Added error codes 170 and 171 to `EscrowError` enum
 - Added `EscrowCloned` event struct
 - Implemented `clone_settled_escrow` function (~140 lines)
 - Placed after `settle` function for logical organization
 
-### 2. `/workspaces/KARIS-KY/escrow/src/tests.rs`
+### 2. `/workspaces/Command-dell/escrow/src/tests.rs`
 - Added `mod clone;` to module tree
 - Tests automatically discovered and run with `cargo test`
 
-### 3. `/workspaces/KARIS-KY/escrow/src/tests/clone.rs` (NEW)
+### 3. `/workspaces/Command-dell/escrow/src/tests/clone.rs` (NEW)
 - Created comprehensive test suite with 11 tests:
   - `test_clone_settled_escrow_happy_path`: Basic clone functionality
   - `test_clone_settled_escrow_not_settled`: Error on non-settled template
@@ -141,11 +141,11 @@ pub struct EscrowCloned {
   - `test_clone_settled_escrow_idempotent`: Multiple clones from same template
   - Additional edge case coverage
 
-### 4. `/workspaces/KARIS-KY/README.md`
+### 4. `/workspaces/Command-dell/README.md`
 - Added `clone_settled_escrow` to public entrypoints table
 - Updated description to mention it requires settled template
 
-### 5. `/workspaces/KARIS-KY/docs/escrow-error-messages.md`
+### 5. `/workspaces/Command-dell/docs/escrow-error-messages.md`
 - Added error codes 170–171 to canonical reference table
 - Added "Clone escrow | 170–171" range group
 - Documented trigger conditions and recommended client actions

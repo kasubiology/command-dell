@@ -1,7 +1,7 @@
 # RFC-001: Multi-Token Support
 
 **Status:** DRAFT  
-**Author:** Platform Team (@karis-ky)  
+**Author:** Platform Team (@Command-dell)  
 **Date Proposed:** 2026-07-27  
 **Target Release:** v2.0 (Q1 2027)  
 **Related:** Issue #847, [Token Integration Checklist](../ESCROW_TOKEN_INTEGRATION_CHECKLIST.md)
@@ -392,7 +392,7 @@ settle(settlement_token: None)  // Default to USDC
 ## References
 
 - **Stellar SEP-41 Token Interface:** https://stellar.org/protocol/core/cap-0046-06
-- **GitHub Issue #847:** "Support EURC settlement" (karis-ky/escrow-contracts#847)
+- **GitHub Issue #847:** "Support EURC settlement" (Command-dell/escrow-contracts#847)
 - **Token Integration Checklist:** [`docs/ESCROW_TOKEN_INTEGRATION_CHECKLIST.md`](../ESCROW_TOKEN_INTEGRATION_CHECKLIST.md)
 - **ADR-006 (Token Safety):** [`docs/adr/ADR-006-dust-sweep-and-token-safety.md`](../adr/ADR-006-dust-sweep-and-token-safety.md)
 - **Related RFC:** RFC-002 (Yield Reinvestment) — may need adjustment for multi-token

@@ -154,7 +154,7 @@ Save the returned `EscrowStateExport` XDR to a file (e.g. `export.xdr`).
 
 ```bash
 stellar contract deploy \
-  --wasm target/wasm32v1-none/release/karis_ky_escrow.wasm \
+  --wasm target/wasm32v1-none/release/command_dell_escrow.wasm \
   --network <TARGET_NETWORK> \
   --source <DEPLOYER_SECRET_KEY>
 ```

@@ -1,8 +1,18 @@
-# karis-ky Escrow Contracts
+# Command-dell Escrow Contracts
 
-Soroban smart contracts for karis-ky, the invoice liquidity network on Stellar.
+> **🦀 Now 90%+ Rust** - High-performance, type-safe implementation
+
+Soroban smart contracts for Command-dell, the invoice liquidity network on Stellar.
 This repository contains the `escrow` contract that holds investor funds for
-tokenized invoices until settlement and is maintained under the `karis-ky` project name.
+tokenized invoices until settlement and is maintained under the `Command-dell` project name.
+
+**Architecture**: Rust-first with optional JavaScript frontend
+- **Contracts**: Rust (Soroban)
+- **SDK**: Rust (native + WASM)
+- **Backend**: Rust (Axum)
+- **Frontend**: JavaScript (uses Rust WASM SDK)
+
+See [RUST_MIGRATION.md](RUST_MIGRATION.md) for migration details and performance benchmarks.
 
 > **Security:** To report a vulnerability, please follow our [security policy](SECURITY.md).
 > Do not open public issues for security reports.
@@ -11,6 +21,8 @@ tokenized invoices until settlement and is maintained under the `karis-ky` proje
 
 ## Getting started (full stack)
 
+**🚀 NEW: See [QUICKSTART_RUST.md](QUICKSTART_RUST.md) for the fast path with the new Rust backend and SDK!**
+
 This repository ships five cooperating pieces. The contract is the source of
 truth; everything else is a client of it.
 
@@ -18,31 +30,68 @@ truth; everything else is a client of it.
                     ┌──────────────────────────────┐
                     │  escrow/  (Soroban contract) │
                     │  funds, settle, claim, tiers │
+                    │  🦀 RUST                     │
                     └──────────────┬───────────────┘
                                    │  Soroban RPC
               ┌────────────────────┼────────────────────┐
               │                    │                    │
-     ┌────────▼────────┐  ┌────────▼────────┐  ┌────────▼────────┐
-     │  sdk-ts/        │  │  REPL / CLI     │  │  backend/       │
-     │  typed client   │  │  (Stellar CLI)  │  │  indexer + API  │
-     └────────┬────────┘  └─────────────────┘  └────────┬────────┘
-              │                                         │  HTTP
-              │                                         │
-              └──────────────────┬──────────────────────┘
+     ┌────────▼────────┐  ┌────────▼────────┐  ┌────────▼────────────┐
+     │  sdk-rs/        │  │  REPL / CLI     │  │  backend-rs/        │
+     │  Rust + WASM    │  │  (Stellar CLI)  │  │  Axum API           │
+     │  🦀 RUST        │  │  🦀 RUST        │  │  🦀 RUST            │
+     └────────┬────────┘  └─────────────────┘  └────────┬────────────┘
+              │                                           │  HTTP
+              │  WASM                                     │
+              └──────────────────┬────────────────────────┘
                                  │
                         ┌────────▼────────┐
                         │  frontend/      │
-                        │  investor UI    │
+                        │  JS + Rust WASM │
+                        │  📊 10% JS      │
                         └─────────────────┘
 ```
 
-- **`escrow/`** — the Soroban contract. Build with `cargo build`, test with `cargo test`.
-- **`sdk-ts/`** — TypeScript SDK wrapping the contract's typed client and contract types.
-- **REPL / CLI** — the Stellar CLI pointed at the locally deployed contract for ad-hoc calls.
-- **`backend/`** — indexer and HTTP API that reads contract events and serves the frontend.
-- **`frontend/`** — investor-facing UI that talks to the backend API.
+- **`escrow/`** — the Soroban contract. Build with `cargo build`, test with `cargo test`. 🦀
+- **`sdk-rs/`** — Rust SDK with native (tokio) and WASM (browser) support. Replaces `sdk-ts/`. 🦀
+- **`backend-rs/`** — Axum-based HTTP API and indexer. Replaces Python/Node.js backend. 10-100x faster. 🦀
+- **REPL / CLI** — the Stellar CLI pointed at the locally deployed contract for ad-hoc calls. 🦀
+- **`frontend/`** — investor-facing UI that uses the Rust WASM SDK. Minimal JavaScript. 📊
+- **`sdk-ts/`** — ⚠️ Legacy TypeScript SDK (archived, use `sdk-rs` instead)
+- **`backend/`** — ⚠️ Legacy Python/Node.js backend (archived, use `backend-rs` instead)
 
 ### Run everything locally
+
+**🦀 Option A: Rust Stack (Recommended)**
+
+1. **Build the Rust workspace**:
+   ```bash
+   cargo build --workspace --release
+   ```
+
+2. **Start the Rust backend**:
+   ```bash
+   cd backend-rs
+   cargo run --release
+   ```
+   
+   Backend runs on `http://127.0.0.1:8000`
+
+3. **Build WASM SDK** (optional, for browser):
+   ```bash
+   cd sdk-rs
+   wasm-pack build --target web --features wasm
+   ```
+
+4. **Copy WASM to frontend**:
+   ```bash
+   cp sdk-rs/pkg/* frontend/
+   ```
+
+See [QUICKSTART_RUST.md](QUICKSTART_RUST.md) for detailed instructions.
+
+---
+
+**Option B: Legacy Stack** (for reference)
 
 1. **Prerequisites** — the Rust toolchain pinned in [`rust-toolchain.toml`](rust-toolchain.toml)
    (see [Supported Rust toolchain](#supported-rust-toolchain)), the `wasm32v1-none` target
@@ -110,7 +159,7 @@ A new contributor can follow steps 1–6 in order to run the full stack locally.
 ## FAQ
 
 **How do I run the tests?**
-Run `cargo test` from the repository root to execute the full workspace test suite, or `cargo test -p karis-ky_escrow` to target the escrow crate only. CI mirrors these commands, so a green local run is a good pre-push signal.
+Run `cargo test` from the repository root to execute the full workspace test suite, or `cargo test -p Command-dell_escrow` to target the escrow crate only. CI mirrors these commands, so a green local run is a good pre-push signal.
 See also: [Quick start](#quick-start) and [`escrow/`](escrow/).
 
 **What is the current schema version?**

@@ -2,7 +2,7 @@
 
 ## Overview
 
-This implementation adds a **guardian-based legal hold** mechanism to the KARIS-KY escrow contract. The key innovation is enforcing guardian/admin distinctness **at configuration time** (during `init`), not at proposal time, so invalid states never get stored on-chain.
+This implementation adds a **guardian-based legal hold** mechanism to the Command-dell escrow contract. The key innovation is enforcing guardian/admin distinctness **at configuration time** (during `init`), not at proposal time, so invalid states never get stored on-chain.
 
 ## Changes Made
 
@@ -124,7 +124,7 @@ All existing legal hold tests remain unchanged and passing:
 ### 7. File Updates
 
 **Core Changes:**
-- `/workspaces/KARIS-KY/escrow/src/lib.rs`
+- `/workspaces/Command-dell/escrow/src/lib.rs`
   - Added error 213
   - Added two storage keys to DataKey enum
   - Added `legal_hold_guardian` parameter to `init()`
@@ -133,7 +133,7 @@ All existing legal hold tests remain unchanged and passing:
   - Implemented `confirm_legal_hold()`
 
 **Test Files:**
-- `/workspaces/KARIS-KY/escrow/src/tests/legal_hold.rs`
+- `/workspaces/Command-dell/escrow/src/tests/legal_hold.rs`
   - Added 6 new comprehensive tests (section 16)
   - All existing 15 test sections remain intact
 

@@ -135,7 +135,7 @@ pub fn upgrade_wasm(env: Env, new_wasm_hash: BytesN<32>) {
 **Storage:**
 ```bash
 # Local, encrypted
-~/.karis-ky/canary_operator_secret.enc
+~/.Command-dell/canary_operator_secret.enc
 
 # Unlock before canary deployment
 export CANARY_OPERATOR_SECRET=$(decrypt_secret canary_operator_secret.enc)
@@ -201,21 +201,21 @@ Log all RBAC-gated actions:
     {
       "timestamp": "2024-07-27T09:00:00Z",
       "action": "upload_wasm",
-      "actor": "canary_operator@karis-ky.dev",
+      "actor": "canary_operator@Command-dell.dev",
       "wasm_hash": "abc123...",
       "status": "success"
     },
     {
       "timestamp": "2024-07-27T09:15:00Z",
       "action": "deploy_canary",
-      "actor": "canary_operator@karis-ky.dev",
+      "actor": "canary_operator@Command-dell.dev",
       "instances": ["CAAA...", "CBBB..."],
       "status": "success"
     },
     {
       "timestamp": "2024-07-28T12:00:00Z",
       "action": "canary_report_submitted",
-      "actor": "canary_operator@karis-ky.dev",
+      "actor": "canary_operator@Command-dell.dev",
       "canary_health": "OK",
       "error_rate": 0.05,
       "status": "submitted"

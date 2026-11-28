@@ -32,7 +32,7 @@ When snapshot timestamp >= maturity, emit `EscrowHealthWarning` with:
 
 ### 3. **Code Changes**
 
-#### File: `/workspaces/KARIS-KY/escrow/src/lib.rs`
+#### File: `/workspaces/Command-dell/escrow/src/lib.rs`
 
 **Location 1: `fund_impl()` function (around line 5485)**
 - Added validation block after FundingCloseSnapshot is stored
@@ -44,7 +44,7 @@ When snapshot timestamp >= maturity, emit `EscrowHealthWarning` with:
 - Identical validation block (code reuse pattern from ADR-001: DRY principle)
 - Ensures both funding paths properly validate maturity
 
-#### File: `/workspaces/KARIS-KY/docs/adr/ADR-008-escrow-health-warnings.md`
+#### File: `/workspaces/Command-dell/docs/adr/ADR-008-escrow-health-warnings.md`
 
 **Updated Warning Type Documentation:**
 - Changed code 4004 from "FundingStalled (reserved)" to "FundingClosedAfterMaturity"
@@ -53,7 +53,7 @@ When snapshot timestamp >= maturity, emit `EscrowHealthWarning` with:
 
 ### 4. **Test Coverage**
 
-All tests added to `/workspaces/KARIS-KY/escrow/src/tests/funding.rs`:
+All tests added to `/workspaces/Command-dell/escrow/src/tests/funding.rs`:
 
 #### Test 1: `test_funding_close_snapshot_validates_against_maturity()`
 - **Scenario:** Fund with maturity in the past

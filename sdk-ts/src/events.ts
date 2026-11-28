@@ -1,11 +1,11 @@
-// karis-ky Escrow SDK — Typed Event Parser
+// Command-dell Escrow SDK — Typed Event Parser
 //
 // Maps raw Soroban contract events (EscrowEvent) to typed structs mirroring
-// docs/EVENT_SCHEMA.md. Routing is done on `topic[1]`, the karis-ky short
+// docs/EVENT_SCHEMA.md. Routing is done on `topic[1]`, the Command-dell short
 // event symbol (e.g. "funded", "escrow_sd").
 //
 // Usage:
-//   import { parseEvent } from "@karis-ky/escrow-sdk";
+//   import { parseEvent } from "@Command-dell/escrow-sdk";
 //   const parsed = parseEvent(rawEvent);
 //   if (parsed.type === "EscrowFunded") { ... parsed.data.amount ... }
 
@@ -332,7 +332,7 @@ export type ParsedEscrowEvent =
 // ---------------------------------------------------------------------------
 
 /**
- * Extract the karis-ky routing symbol from topic[1].
+ * Extract the Command-dell routing symbol from topic[1].
  * Returns an empty string when the topics array is too short or the value is
  * not a string.
  */
@@ -381,7 +381,7 @@ function num(v: unknown): number {
 /**
  * Parse a raw {@link EscrowEvent} into a typed {@link ParsedEscrowEvent}.
  *
- * Routing is done on `topics[1]` (the karis-ky short event symbol). Fields are
+ * Routing is done on `topics[1]` (the Command-dell short event symbol). Fields are
  * extracted from `event.value` using both plain-object and `_map` envelope
  * formats so the function works with any Soroban RPC adapter.
  *
@@ -390,7 +390,7 @@ function num(v: unknown): number {
  *
  * @example
  * ```ts
- * import { parseEvent } from "@karis-ky/escrow-sdk";
+ * import { parseEvent } from "@Command-dell/escrow-sdk";
  *
  * const parsed = parseEvent(rawEvent);
  * if (parsed.type === "EscrowFunded") {

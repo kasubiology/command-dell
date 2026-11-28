@@ -7,7 +7,7 @@
 #### 1. EscrowError::LegalHoldGuardianSameAsAdmin = 213 exists
 **Status:** ✅ COMPLETE
 
-**Location:** `/workspaces/KARIS-KY/escrow/src/lib.rs:470`
+**Location:** `/workspaces/Command-dell/escrow/src/lib.rs:470`
 
 **Code:**
 ```rust
@@ -23,7 +23,7 @@ LegalHoldGuardianSameAsAdmin = 213,
 #### 2. Guardian check fires at configuration time (init), NOT at proposal time
 **Status:** ✅ COMPLETE
 
-**Location:** `/workspaces/KARIS-KY/escrow/src/lib.rs:1975-1983`
+**Location:** `/workspaces/Command-dell/escrow/src/lib.rs:1975-1983`
 
 **Code:**
 ```rust
@@ -49,7 +49,7 @@ if let Some(ref guardian) = legal_hold_guardian {
 #### 3. Regression test: set guardian == admin at config fails with code 213
 **Status:** ✅ COMPLETE
 
-**Location:** `/workspaces/KARIS-KY/escrow/src/tests/legal_hold.rs:762-787`
+**Location:** `/workspaces/Command-dell/escrow/src/tests/legal_hold.rs:762-787`
 
 **Test:**
 ```rust
@@ -74,7 +74,7 @@ fn init_with_guardian_same_as_admin_fails() {
 #### 4. Test confirms valid guardian (distinct) is accepted
 **Status:** ✅ COMPLETE
 
-**Location:** `/workspaces/KARIS-KY/escrow/src/tests/legal_hold.rs:790-825`
+**Location:** `/workspaces/Command-dell/escrow/src/tests/legal_hold.rs:790-825`
 
 **Test:**
 ```rust
@@ -102,7 +102,7 @@ fn init_with_valid_guardian_succeeds() {
 #### 5. propose_legal_hold with valid guardian succeeds and proposal flow works
 **Status:** ✅ COMPLETE
 
-**Location:** `/workspaces/KARIS-KY/escrow/src/tests/legal_hold.rs:828-867`
+**Location:** `/workspaces/Command-dell/escrow/src/tests/legal_hold.rs:828-867`
 
 **Test:**
 ```rust
@@ -131,7 +131,7 @@ fn propose_and_confirm_legal_hold_succeeds() {
 #### 6. No new storage keys introduced (beyond feature requirements)
 **Status:** ✅ COMPLETE
 
-**Location:** `/workspaces/KARIS-KY/escrow/src/lib.rs:533-536`
+**Location:** `/workspaces/Command-dell/escrow/src/lib.rs:533-536`
 
 **New Storage Keys:**
 ```rust
@@ -246,7 +246,7 @@ PendingLegalHoldProposal,
 - Inline code comments: ✅
 - DocString comments: ✅
 - Error messages: ✅
-- Implementation summary: `/workspaces/KARIS-KY/LEGAL_HOLD_GUARDIAN_IMPLEMENTATION.md`
+- Implementation summary: `/workspaces/Command-dell/LEGAL_HOLD_GUARDIAN_IMPLEMENTATION.md`
 
 
 ### Backward Compatibility

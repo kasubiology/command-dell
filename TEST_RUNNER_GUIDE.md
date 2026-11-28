@@ -156,8 +156,8 @@ The new tests are automatically run as part of the standard CI pipeline:
 
 ```bash
 # This is what CI runs (from .github/workflows/ci.yml)
-cargo fmt -p karis-ky_escrow -- --check
-cargo clippy -p karis-ky_escrow -- -D warnings
+cargo fmt -p Command-dell_escrow -- --check
+cargo clippy -p Command-dell_escrow -- -D warnings
 cargo build
 cargo test                                          # ← Runs all tests including new ones
 cargo llvm-cov --features testutils --fail-under-lines 95
@@ -171,10 +171,10 @@ Before committing test changes:
 
 ```bash
 # 1. Format check
-cargo fmt -p karis-ky_escrow -- --check
+cargo fmt -p Command-dell_escrow -- --check
 
 # 2. Lint check
-cargo clippy -p karis-ky_escrow -- -D warnings
+cargo clippy -p Command-dell_escrow -- -D warnings
 
 # 3. Build
 cargo build

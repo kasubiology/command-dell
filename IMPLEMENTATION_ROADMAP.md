@@ -72,7 +72,7 @@ Cargo.toml                         # Add criterion dev-dependency, [[bench]] sec
 
 ### Deliverables
 1. Implement `compute_investor_payouts_batch()` in-contract
-2. Create separate `karis-ky-yield-parallel` library (with rayon)
+2. Create separate `Command-dell-yield-parallel` library (with rayon)
 3. Add benchmark comparisons (sequential vs batch vs parallel)
 4. Feature flag for parallel mode
 5. Documentation on WASM limitations
@@ -206,10 +206,10 @@ criterion = { version = "0.5", features = ["html_reports"] }
 [features]
 default = []
 trace-mode = []
-parallel-yield = ["karis-ky-yield-parallel"]
+parallel-yield = ["Command-dell-yield-parallel"]
 
 [dependencies]
-karis-ky-yield-parallel = { path = "../yield-parallel", optional = true }
+Command-dell-yield-parallel = { path = "../yield-parallel", optional = true }
 ```
 
 **In `repl-cli/Cargo.toml`:**
@@ -248,8 +248,8 @@ parallel = ["rayon"]
 ### Pre-Commit Checks
 ```bash
 cargo fmt --all -- --check
-cargo clippy -p karis-ky_escrow -- -D warnings
-cargo clippy -p karis-ky-repl-cli -- -D warnings
+cargo clippy -p Command-dell_escrow -- -D warnings
+cargo clippy -p Command-dell-repl-cli -- -D warnings
 ```
 
 ### CI Workflow
@@ -257,7 +257,7 @@ cargo clippy -p karis-ky-repl-cli -- -D warnings
 cargo build
 cargo test
 cargo bench --bench main --no-fail-fast
-cargo llvm-cov --features testutils --fail-under-lines 95 --summary-only -p karis-ky_escrow
+cargo llvm-cov --features testutils --fail-under-lines 95 --summary-only -p Command-dell_escrow
 ```
 
 ### Feature Flag Testing

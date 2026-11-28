@@ -1,6 +1,6 @@
 # TypeScript SDK Error Handling Guide
 
-The karis-ky escrow contract emits typed Soroban contract errors, which surface in the TypeScript SDK as `ContractError(code)` exceptions. This guide explains how to detect, classify, and handle these errors in your SDK integration.
+The Command-dell escrow contract emits typed Soroban contract errors, which surface in the TypeScript SDK as `ContractError(code)` exceptions. This guide explains how to detect, classify, and handle these errors in your SDK integration.
 
 ## Table of Contents
 
@@ -30,7 +30,7 @@ The SDK can emit three distinct error types:
 Check if an exception is a contract error by inspecting the error object:
 
 ```typescript
-import { EscrowErrorCode, EscrowClient } from "@karis-ky/escrow-sdk";
+import { EscrowErrorCode, EscrowClient } from "@Command-dell/escrow-sdk";
 
 try {
   await client.fund(investor, amount);
@@ -56,7 +56,7 @@ try {
 ### Checking Against Specific Codes
 
 ```typescript
-import { EscrowErrorCode } from "@karis-ky/escrow-sdk";
+import { EscrowErrorCode } from "@Command-dell/escrow-sdk";
 
 try {
   await client.fund(investor, amount);
@@ -81,7 +81,7 @@ try {
 The SDK provides human-readable error descriptions and category helpers:
 
 ```typescript
-import { ESCROW_ERROR_LABELS, classifyError } from "@karis-ky/escrow-sdk";
+import { ESCROW_ERROR_LABELS, classifyError } from "@Command-dell/escrow-sdk";
 
 try {
   await client.fund(investor, amount);
@@ -270,7 +270,7 @@ import {
   classifyError,
   toBaseUnits,
   SorobanContractError,
-} from "@karis-ky/escrow-sdk";
+} from "@Command-dell/escrow-sdk";
 
 async function safeFund(
   client: EscrowClient,
@@ -351,7 +351,7 @@ import {
   ESCROW_STATUS_LABELS,
   ESCROW_ERROR_LABELS,
   SorobanContractError,
-} from "@karis-ky/escrow-sdk";
+} from "@Command-dell/escrow-sdk";
 
 async function settleWhenReady(
   client: EscrowClient,
@@ -417,7 +417,7 @@ async function settleWhenReady(
           break;
 
         default:
-          console.error(`  → See docs: https://github.com/karis-ky/karis-ky-escrow/docs/escrow-error-messages.md`);
+          console.error(`  → See docs: https://github.com/Command-dell/Command-dell-escrow/docs/escrow-error-messages.md`);
       }
     } else {
       console.error(`✗ Unexpected error: ${err}`);
@@ -440,7 +440,7 @@ import {
   ESCROW_ERROR_LABELS,
   fromBaseUnits,
   SorobanContractError,
-} from "@karis-ky/escrow-sdk";
+} from "@Command-dell/escrow-sdk";
 
 async function claimPayoutWhenEligible(
   client: EscrowClient,
@@ -571,7 +571,7 @@ and re-evaluate if another transaction changed any of the affected positions.
 import {
   filterFundingBatchForRetry,
   type FundingBatchEntry,
-} from "@karis-ky/sdk";
+} from "@Command-dell/sdk";
 
 const entries: FundingBatchEntry[] = [
   ["GINVESTOR_A...", "5000000"],

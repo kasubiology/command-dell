@@ -406,27 +406,27 @@ Starting from schema version 7:
 - [ ] Error code 93 documented in `docs/escrow-error-messages.md`
 - [ ] Operator runbook updated with replay-protection section
 - [ ] Security checklist §5.1 revised (no longer "has no auth guard")
-- [ ] Code compiles: `cargo build --target wasm32v1-none --release -p karis-ky_escrow`
-- [ ] Tests pass: `cargo test -p karis-ky_escrow`
-- [ ] Clippy lint passes: `cargo clippy -p karis-ky_escrow -- -D warnings`
-- [ ] Coverage maintained: `cargo llvm-cov -p karis-ky_escrow --fail-under-lines 95`
+- [ ] Code compiles: `cargo build --target wasm32v1-none --release -p Command-dell_escrow`
+- [ ] Tests pass: `cargo test -p Command-dell_escrow`
+- [ ] Clippy lint passes: `cargo clippy -p Command-dell_escrow -- -D warnings`
+- [ ] Coverage maintained: `cargo llvm-cov -p Command-dell_escrow --fail-under-lines 95`
 
 ---
 
 ## Testing Locally
 
 ```bash
-cd /workspaces/KARIS-KY
+cd /workspaces/Command-dell
 
 # Compile and run tests
-cargo test -p karis-ky_escrow migrate --lib
+cargo test -p Command-dell_escrow migrate --lib
 
 # Full CI verification
 cargo fmt --all -- --check
-cargo clippy -p karis-ky_escrow -- -D warnings
-cargo build --target wasm32v1-none --release -p karis-ky_escrow
+cargo clippy -p Command-dell_escrow -- -D warnings
+cargo build --target wasm32v1-none --release -p Command-dell_escrow
 cargo test
-cargo llvm-cov -p karis-ky_escrow --features testutils --fail-under-lines 95 --summary-only
+cargo llvm-cov -p Command-dell_escrow --features testutils --fail-under-lines 95 --summary-only
 ```
 
 ---

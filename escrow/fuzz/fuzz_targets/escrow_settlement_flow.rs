@@ -3,7 +3,7 @@ use arbitrary::{Arbitrary, Unstructured};
 use libfuzzer_sys::fuzz_target;
 use soroban_sdk::{testutils::*, Address, Env, String};
 
-use karis_ky_escrow::LiquifactEscrow;
+use command_dell_escrow::LiquifactEscrow;
 
 /// Fuzz harness for escrow settlement operations.
 ///

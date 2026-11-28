@@ -4,11 +4,11 @@
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
-│  KARIS-KY Workspace                                             │
+│  Command-dell Workspace                                             │
 ├─────────────────────────────────────────────────────────────────┤
 │                                                                 │
 │  ┌──────────────────────────────────────────────────────────┐  │
-│  │ Escrow Crate (karis_ky_escrow)                          │  │
+│  │ Escrow Crate (command_dell_escrow)                          │  │
 │  ├──────────────────────────────────────────────────────────┤  │
 │  │                                                          │  │
 │  │  ┌─────────────────────────────────────────────────┐   │  │
@@ -36,7 +36,7 @@
 └─────────────────────────────────────────────────────────────────┘
 
 CI Command (line .github/workflows/ci.yml:185):
-  cargo llvm-cov -p karis-ky_escrow[workspace] --fail-under-lines 95
+  cargo llvm-cov -p Command-dell_escrow[workspace] --fail-under-lines 95
 
 Workspace Metadata (Cargo.toml:9-14):
   exclude = ["src/test/*", "**/*_test.rs", "tests/*"]
@@ -54,11 +54,11 @@ Coverage Gate Result:
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
-│  KARIS-KY Workspace                                             │
+│  Command-dell Workspace                                             │
 ├─────────────────────────────────────────────────────────────────┤
 │                                                                 │
 │  ┌──────────────────────────────────────────────────────────┐  │
-│  │ Escrow Crate (karis_ky_escrow)                          │  │
+│  │ Escrow Crate (command_dell_escrow)                          │  │
 │  ├──────────────────────────────────────────────────────────┤  │
 │  │                                                          │  │
 │  │  ┌─────────────────────────────────────────────────┐   │  │
@@ -86,7 +86,7 @@ Coverage Gate Result:
 └─────────────────────────────────────────────────────────────────┘
 
 CI Command (updated line .github/workflows/ci.yml:185):
-  cargo llvm-cov -p karis-ky_escrow --fail-under-lines 95
+  cargo llvm-cov -p Command-dell_escrow --fail-under-lines 95
                                      ↑ Remove [workspace]
 
 Workspace Metadata (updated Cargo.toml:9-14):
@@ -124,7 +124,7 @@ Coverage Gate Result:
       --features testutils \
       --fail-under-lines 95 \
       --summary-only \
-      -p karis-ky_escrow[workspace]     ← Remove [workspace]
+      -p Command-dell_escrow[workspace]     ← Remove [workspace]
 ```
 
 **After:**
@@ -135,7 +135,7 @@ Coverage Gate Result:
       --features testutils \
       --fail-under-lines 95 \
       --summary-only \
-      -p karis-ky_escrow               ← Without [workspace]
+      -p Command-dell_escrow               ← Without [workspace]
 ```
 
 ### 2. `Cargo.toml` (line 11–14)
@@ -163,7 +163,7 @@ exclude = [
 
 Already documents the correct command:
 ```bash
-cargo llvm-cov --features testutils --fail-under-lines 95 --summary-only -p karis-ky_escrow
+cargo llvm-cov --features testutils --fail-under-lines 95 --summary-only -p Command-dell_escrow
 ```
 
 ---
@@ -243,10 +243,10 @@ fn integration_test_with_unreachable_code() {
 Run both locally:
 ```bash
 # README command
-cargo llvm-cov --features testutils --fail-under-lines 95 --summary-only -p karis-ky_escrow
+cargo llvm-cov --features testutils --fail-under-lines 95 --summary-only -p Command-dell_escrow
 
 # CI command (after fix)
-cargo llvm-cov --features testutils --fail-under-lines 95 --summary-only -p karis-ky_escrow
+cargo llvm-cov --features testutils --fail-under-lines 95 --summary-only -p Command-dell_escrow
 ```
 
 **Expected:** Same results (commands are identical).

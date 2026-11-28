@@ -1,4 +1,4 @@
-# KARIS-KY Escrow Contract: Architecture Analysis & Implementation Plan
+# Command-dell Escrow Contract: Architecture Analysis & Implementation Plan
 
 **Date:** 2026-07-27  
 **Scope:** Four major features (#224, #221, #220, #218)  
@@ -8,8 +8,8 @@
 
 ### 1.1 Core Contract Structure
 
-**Contract:** `karis_ky_escrow` (Soroban smart contract)
-- **Location:** `/workspaces/KARIS-KY/escrow/src/lib.rs` (122KB, ~3000 lines)
+**Contract:** `command_dell_escrow` (Soroban smart contract)
+- **Location:** `/workspaces/Command-dell/escrow/src/lib.rs` (122KB, ~3000 lines)
 - **Language:** Rust (Soroban SDK 25.0)
 - **Schema Version:** 6 (current)
 - **Entrypoints:** 19+ public methods

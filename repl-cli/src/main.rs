@@ -1,6 +1,6 @@
-//! KARIS-KY REPL command-line interface.
+//! Command-dell REPL command-line interface.
 //!
-//! This binary provides a minimal REPL entry point for the KARIS-KY
+//! This binary provides a minimal REPL entry point for the Command-dell
 //! workspace. It reads a single command from the process arguments and
 //! reports it back to the user.
 //!
@@ -52,7 +52,7 @@ fn main() {
                 );
                 return;
             }
-            println!("KARIS-KY REPL CLI");
+            println!("Command-dell REPL CLI");
             if command == "help" {
                 match args.get(2) {
                     Some(name) => match repl::help_text(name) {

@@ -12,7 +12,7 @@
 **Status:** VERIFIED
 
 **Test Evidence:**
-- File: `/workspaces/KARIS-KY/escrow/src/tests/settlement.rs`
+- File: `/workspaces/Command-dell/escrow/src/tests/settlement.rs`
 - Test 1: `settle_one_second_before_maturity_traps_and_preserves_state()` (line ~724)
   - Sets `maturity = 20_000`
   - Calls `settle()` at `ledger.timestamp = maturity - 1 = 19_999`
@@ -48,7 +48,7 @@ if escrow.maturity > 0 {
 
 **Status:** VERIFIED AND ENHANCED
 
-#### Document 1: `/workspaces/KARIS-KY/docs/escrow-lifecycle.md`
+#### Document 1: `/workspaces/Command-dell/docs/escrow-lifecycle.md`
 
 **Previous State:**
 ```markdown
@@ -73,7 +73,7 @@ New content includes:
   4. Maturity is immutable after initialization
 - **`partial_settle` Maturity Behavior:** Explicitly documented that maturity gate also applies to partial settlements
 
-#### Document 2: `/workspaces/KARIS-KY/docs/escrow-fund-parameters.md`
+#### Document 2: `/workspaces/Command-dell/docs/escrow-fund-parameters.md`
 
 **Updated State (New):**
 Added warning box at the top of the document linking to comprehensive maturity documentation:
@@ -96,7 +96,7 @@ Links readers to the detailed explanation in `escrow-lifecycle.md`.
 
 #### Code-Level Verification
 
-**File:** `/workspaces/KARIS-KY/escrow/src/settlement.rs`
+**File:** `/workspaces/Command-dell/escrow/src/settlement.rs`
 
 The `settle_impl()` function handles **both** full and partial settlement with a single maturity check:
 
@@ -137,7 +137,7 @@ Both paths enforce the same gate using the same timestamp source.
 - **Result:** ✅ Test confirms panic occurs
 
 **Documentation Update:**
-In `/workspaces/KARIS-KY/docs/escrow-lifecycle.md`, under "Ledger-Timestamp Basis" subsection:
+In `/workspaces/Command-dell/docs/escrow-lifecycle.md`, under "Ledger-Timestamp Basis" subsection:
 
 ```markdown
 #### `partial_settle` Maturity Behavior

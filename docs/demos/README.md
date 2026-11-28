@@ -1,4 +1,4 @@
-# karis-ky Escrow — Demo Video Series
+# Command-dell Escrow — Demo Video Series
 
 > **Contract version:** `SCHEMA_VERSION = 6`  
 > **Stellar CLI:** v22+  

@@ -1,5 +1,5 @@
 /**
- * Integration tests for the karis-ky escrow SDK.
+ * Integration tests for the Command-dell escrow SDK.
  *
  * Full lifecycle tests against a local contract instance covering:
  * - Escrow initialization with various parameter combinations

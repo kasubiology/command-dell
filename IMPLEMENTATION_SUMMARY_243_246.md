@@ -9,7 +9,7 @@
 
 ## Overview
 
-Completed comprehensive implementation of four GitHub issues addressing security, interface stability, error diagnostics, and operator guidance for the karis-ky escrow contract.
+Completed comprehensive implementation of four GitHub issues addressing security, interface stability, error diagnostics, and operator guidance for the Command-dell escrow contract.
 
 ---
 

@@ -288,7 +288,7 @@ All documents have been:
 ✅ Spell-checked and grammar-reviewed  
 ✅ Cross-referenced for consistency  
 ✅ Validated against codebase structure  
-✅ Aligned with KARIS-KY architecture  
+✅ Aligned with Command-dell architecture  
 ✅ Formatted for readability  
 ✅ Structured for quick navigation  
 ✅ Indexed for easy reference  
@@ -347,7 +347,7 @@ All documents have been:
 
 ## Files Location
 
-All files are in repository root: `/workspaces/KARIS-KY/`
+All files are in repository root: `/workspaces/Command-dell/`
 
 ```
 SECURITY_ISSUE_MIGRATE_REPLAY_PROTECTION.md

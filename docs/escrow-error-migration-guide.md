@@ -1,6 +1,6 @@
 # Error Code Migration Guide
 
-This guide documents the migration errors (codes 90–92) that arise when upgrading or initializing a karis-ky escrow contract, how to detect them, and how to recover.
+This guide documents the migration errors (codes 90–92) that arise when upgrading or initializing a Command-dell escrow contract, how to detect them, and how to recover.
 
 ---
 
@@ -163,11 +163,11 @@ Create a new contract instance with the current WASM:
 
 ```bash
 # Build the current WASM
-cargo build --target wasm32-unknown-unknown --release -p karis-ky_escrow
+cargo build --target wasm32-unknown-unknown --release -p Command-dell_escrow
 
 # Deploy as a new contract
 stellar contract deploy \
-  --wasm target/wasm32-unknown-unknown/release/karis_ky_escrow.wasm \
+  --wasm target/wasm32-unknown-unknown/release/command_dell_escrow.wasm \
   --source-account "$DEPLOYER_ADDRESS" \
   --secret-key "$SOURCE_SECRET" \
   --rpc-url "$SOROBAN_RPC_URL" \
@@ -244,7 +244,7 @@ fn migrate_v1_to_v6(env: &Env) -> Result<(), EscrowError> {
 ### TypeScript / JavaScript
 
 ```typescript
-import { EscrowClient, EscrowErrorCode, classifyError } from "@karis-ky/escrow-sdk";
+import { EscrowClient, EscrowErrorCode, classifyError } from "@Command-dell/escrow-sdk";
 
 async function safelyMigrate(client: EscrowClient, invoiceId: string): Promise<boolean> {
     try {
@@ -295,8 +295,8 @@ if (!success) {
 ### Python
 
 ```python
-from karis_ky_escrow.client import EscrowClient
-from karis_ky_escrow.types import EscrowErrorCode
+from command_dell_escrow.client import EscrowClient
+from command_dell_escrow.types import EscrowErrorCode
 
 def safely_migrate(client: EscrowClient, invoice_id: str) -> bool:
     """Attempt to migrate escrow to current schema version."""
@@ -343,7 +343,7 @@ if not success:
 ### Rust
 
 ```rust
-use karis_ky_escrow::{LiquifactEscrow, EscrowError};
+use command_dell_escrow::{LiquifactEscrow, EscrowError};
 use soroban_sdk::Env;
 
 fn safely_migrate(env: Env, contract_id: &str, from_version: u32) -> Result<u32, EscrowError> {

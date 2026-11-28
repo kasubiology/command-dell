@@ -4,7 +4,7 @@ Adds the tests requested in #527 for the `get_yield_tier_table` read API (one sc
 
 ## Important: `main` does not compile
 
-At `d31d298`, `cargo build` fails in the `karis_ky_escrow` lib (178 errors, mostly references to `EscrowError` / `DataKey` variants that no longer exist) and the test target fails as well. None of that is changed here, so **the new tests could not be run**. They were written against the current 21-argument `init`, the existing entrypoint and the shared test helpers, and are `rustfmt`-clean.
+At `d31d298`, `cargo build` fails in the `command_dell_escrow` lib (178 errors, mostly references to `EscrowError` / `DataKey` variants that no longer exist) and the test target fails as well. None of that is changed here, so **the new tests could not be run**. They were written against the current 21-argument `init`, the existing entrypoint and the shared test helpers, and are `rustfmt`-clean.
 
 ## #527 `get_yield_tier_table` read-only entrypoint
 

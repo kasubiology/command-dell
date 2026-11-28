@@ -248,10 +248,10 @@ export SOROBAN_RPC_URL=https://soroban-mainnet.stellar.org
 export CANARY_OPERATOR_SECRET=S...
 
 # Build and upload
-cargo build --target wasm32v1-none --release -p karis-ky_escrow
+cargo build --target wasm32v1-none --release -p Command-dell_escrow
 
 CANARY_WASM_HASH=$(stellar contract upload \
-  --wasm target/wasm32v1-none/release/karis-ky_escrow.wasm \
+  --wasm target/wasm32v1-none/release/Command-dell_escrow.wasm \
   --source $CANARY_OPERATOR_SECRET \
   --network $STELLAR_NETWORK \
   | grep -oP 'Upload result: \K.*')

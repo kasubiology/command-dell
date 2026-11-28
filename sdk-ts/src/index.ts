@@ -1,4 +1,4 @@
-// karis-ky Escrow SDK — Public API
+// Command-dell Escrow SDK — Public API
 //
 // Re-exports all types, constants, the client class, and the event parser.
 

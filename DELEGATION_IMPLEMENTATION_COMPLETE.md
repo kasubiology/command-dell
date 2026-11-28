@@ -8,7 +8,7 @@
 
 ## Executive Summary
 
-Successfully implemented a complete yield claim delegation system for the karis-ky escrow contract. This feature allows investors to delegate their yield claim rights to another address, enabling use cases like:
+Successfully implemented a complete yield claim delegation system for the Command-dell escrow contract. This feature allows investors to delegate their yield claim rights to another address, enabling use cases like:
 
 - **Multisig-backed funding**: Fund through a multisig (governance), claim through delegated authority
 - **Custody segregation**: Generate yield in escrow, claim through secure delegate address
@@ -136,7 +136,7 @@ Examples:
 
 ## Files Changed
 
-### 1. `/workspaces/KARIS-KY/escrow/src/lib.rs`
+### 1. `/workspaces/Command-dell/escrow/src/lib.rs`
 
 **Lines added**: ~350  
 **Key changes**:
@@ -147,19 +147,19 @@ Examples:
 - Event structures (lines 895-910)
 - SCHEMA_VERSION: 6 → 7 (line 138)
 
-### 2. `/workspaces/KARIS-KY/escrow/src/tests.rs`
+### 2. `/workspaces/Command-dell/escrow/src/tests.rs`
 
 **Lines added**: ~5  
 **Key changes**:
 - Added `mod delegation;` import
 - Updated use imports for delegation events
 
-### 3. `/workspaces/KARIS-KY/escrow/src/tests/delegation.rs` (NEW)
+### 3. `/workspaces/Command-dell/escrow/src/tests/delegation.rs` (NEW)
 
 **Lines**: 303  
 **Content**: Complete delegation test suite with 13 tests
 
-### 4. `/workspaces/KARIS-KY/YIELD_CLAIM_DELEGATION_SUMMARY.md` (NEW)
+### 4. `/workspaces/Command-dell/YIELD_CLAIM_DELEGATION_SUMMARY.md` (NEW)
 
 **Lines**: 261  
 **Content**: Detailed feature documentation
@@ -214,9 +214,9 @@ Before production deployment:
 
 - [ ] Run: `cargo test` (all 1200+ tests pass)
 - [ ] Run: `cargo test --test '*' -- --nocapture` (integration tests)
-- [ ] Run: `cargo clippy -p karis-ky_escrow -- -D warnings` (lint pass)
-- [ ] Run: `cargo llvm-cov --features testutils --fail-under-lines 95 -p karis-ky_escrow` (coverage >95%)
-- [ ] Build: `cargo build --target wasm32v1-none --release -p karis-ky_escrow`
+- [ ] Run: `cargo clippy -p Command-dell_escrow -- -D warnings` (lint pass)
+- [ ] Run: `cargo llvm-cov --features testutils --fail-under-lines 95 -p Command-dell_escrow` (coverage >95%)
+- [ ] Build: `cargo build --target wasm32v1-none --release -p Command-dell_escrow`
 - [ ] Hash: Verify WASM hash matches governance approval
 - [ ] Deploy: Use Soroban CLI with schema 7 declaration
 - [ ] Verify: Confirm old instances still work without redeploy

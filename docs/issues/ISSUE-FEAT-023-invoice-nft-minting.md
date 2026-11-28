@@ -21,7 +21,7 @@ The settlement path does not currently invoke an NFT contract. The metadata and 
 
 ## Steps to Reproduce
 
-1. Run `cargo test -p karis_ky_escrow example_nft_mint_workflow -- --nocapture`.
+1. Run `cargo test -p command_dell_escrow example_nft_mint_workflow -- --nocapture`.
 2. Inspect `examples/basic_workflow.rs` and note that an NFT contract address is passed to `init` before `settle()`.
 3. Inspect the configured NFT contract or a mock NFT ledger after settlement.
 4. Observe that no mint call, owner balance increase, persisted token ID, or verifiable `SettlementNftMinted` event is required by the test.
@@ -97,7 +97,7 @@ Document deployment ordering, trusted contract addresses, admin/upgrade responsi
 
 ## Environment Context
 
-- **Repository:** `KARIS-KY`
+- **Repository:** `Command-dell`
 - **Platform:** Stellar Soroban
 - **Language/toolchain:** Rust, Cargo, Soroban SDK, SEP-41 funding token
 - **Settlement actor and NFT recipient:** configured `InvoiceEscrow::sme_address`
@@ -123,7 +123,7 @@ Document deployment ordering, trusted contract addresses, admin/upgrade responsi
 - [ ] The basic workflow example asserts recipient, token ID, persisted record, and exactly-one mint behavior.
 - [ ] Unit/integration tests cover configured, unconfigured, partial, failure, retry, duplicate, authorization, and cross-invoice uniqueness cases.
 - [ ] Event, read API, SDK, operator, and deployment documentation is updated.
-- [ ] `cargo fmt --check`, `cargo test -p karis_ky_escrow`, and relevant clippy checks pass.
+- [ ] `cargo fmt --check`, `cargo test -p command_dell_escrow`, and relevant clippy checks pass.
 
 ## Open Questions Before Assignment
 

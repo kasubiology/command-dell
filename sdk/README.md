@@ -1,4 +1,4 @@
-# KARIS-KY Escrow SDK
+# Command-dell Escrow SDK
 
 ## Compute a payout before claiming
 

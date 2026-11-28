@@ -1,7 +1,7 @@
 # Changes Quick Reference
 
 ## Overview
-Fixed four audit-trail and test-coverage gaps in the KARIS-KY escrow system with 11 new comprehensive tests.
+Fixed four audit-trail and test-coverage gaps in the Command-dell escrow system with 11 new comprehensive tests.
 
 ## Issues Fixed
 
@@ -86,7 +86,7 @@ test_low_funding_fund_call_succeeds_and_emits_4001()
 
 ### Run All Tests
 ```bash
-cd /workspaces/KARIS-KY
+cd /workspaces/Command-dell
 cargo test --lib
 ```
 

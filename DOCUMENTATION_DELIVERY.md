@@ -1,14 +1,14 @@
 # Documentation Delivery Summary
 
 **Date:** 2026-07-28  
-**Project:** karis-ky Escrow Smart Contract  
+**Project:** Command-dell Escrow Smart Contract  
 **Deliverable:** 4 Documentation Tasks (Issues #170, #171, #172, #168)
 
 ---
 
 ## Overview
 
-Successfully completed all four documentation tasks for the karis-ky escrow contract. These guides provide operators, developers, and risk teams with the information needed to deploy, integrate, and audit the contract.
+Successfully completed all four documentation tasks for the Command-dell escrow contract. These guides provide operators, developers, and risk teams with the information needed to deploy, integrate, and audit the contract.
 
 ---
 

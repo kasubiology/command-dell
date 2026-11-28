@@ -154,7 +154,7 @@ resolution.
 
 ## Environment Context
 
-- **Repository:** `KARIS-KY` Soroban escrow contracts
+- **Repository:** `Command-dell` Soroban escrow contracts
 - **Platform:** Stellar Soroban
 - **Current tooling:** Rust/Cargo contract workspace, shell deployment scripts,
   and documented Stellar CLI operations

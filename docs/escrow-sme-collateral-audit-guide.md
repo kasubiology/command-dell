@@ -1,6 +1,6 @@
 # SME Collateral Metadata Audit Trail Guide
 
-This guide explains how risk teams and off-chain auditors can query, interpret, and verify SME collateral commitment metadata recorded on-chain through the karis-ky escrow contract.
+This guide explains how risk teams and off-chain auditors can query, interpret, and verify SME collateral commitment metadata recorded on-chain through the Command-dell escrow contract.
 
 ---
 
@@ -74,7 +74,7 @@ pub struct CollateralRecordedEvt {
 ### Using the Escrow Client (TypeScript)
 
 ```typescript
-import { EscrowClient } from "@karis-ky/escrow-sdk";
+import { EscrowClient } from "@Command-dell/escrow-sdk";
 
 async function auditCollateralRecord(
     client: EscrowClient,
@@ -112,7 +112,7 @@ await auditCollateralRecord(client, "INVOICE-2026-001");
 
 ```rust
 use soroban_sdk::{Address, Env, Symbol};
-use karis_ky_escrow::{LiquifactEscrow, SmeCollateralCommitment};
+use command_dell_escrow::{LiquifactEscrow, SmeCollateralCommitment};
 
 fn audit_collateral_record(env: &Env, contract_id: &str) {
     let client = LiquifactEscrow::client(env, &contract_id);
@@ -260,7 +260,7 @@ async function reconstructCollateralStateAtLedger(
 Before relying on a collateral record, verify:
 
 - [ ] **Authorized signer:** The transaction was signed by the correct SME address (linked to the invoice)
-- [ ] **Contract integrity:** The contract at `contract_id` matches the known karis-ky escrow deployment
+- [ ] **Contract integrity:** The contract at `contract_id` matches the known Command-dell escrow deployment
 - [ ] **Event authenticity:** The `CollateralRecordedEvt` was emitted by the contract (check event source in ledger)
 - [ ] **Escrow existence:** The escrow has been initialized (check `get_escrow` returns data)
 - [ ] **On-chain record read:** Query the contract directly using `get_sme_collateral_commitment()` to confirm the current state
@@ -268,7 +268,7 @@ Before relying on a collateral record, verify:
 ### Example Verification Script
 
 ```typescript
-import { EscrowClient, EscrowErrorCode } from "@karis-ky/escrow-sdk";
+import { EscrowClient, EscrowErrorCode } from "@Command-dell/escrow-sdk";
 import { stellar } from "@stellar/stellar-sdk";
 
 async function verifyCollateralRecord(
@@ -537,7 +537,7 @@ Save as `scripts/audit-collateral.sh`:
 #!/usr/bin/env bash
 set -euo pipefail
 
-# karis-ky Collateral Metadata Audit Script
+# Command-dell Collateral Metadata Audit Script
 # Queries on-chain collateral records and generates risk report.
 #
 # Usage:

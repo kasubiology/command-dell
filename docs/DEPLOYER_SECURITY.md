@@ -2,7 +2,7 @@
 
 > **Audience:** Operators, DevOps, and governance teams deploying or managing escrow contract instances on Stellar/Soroban.
 >
-> **Scope:** Secret key protection, audit practices, post-deployment monitoring, and incident response specific to the karis-ky escrow contract.
+> **Scope:** Secret key protection, audit practices, post-deployment monitoring, and incident response specific to the Command-dell escrow contract.
 
 ---
 
@@ -105,10 +105,10 @@ Every merge to `main` must:
 1. **Pass CI** (see `README.md`):
    ```bash
    cargo fmt --all -- --check
-   cargo clippy -p karis-ky_escrow -- -D warnings
+   cargo clippy -p Command-dell_escrow -- -D warnings
    cargo build
    cargo test
-   cargo llvm-cov --features testutils --fail-under-lines 95 --summary-only -p karis-ky_escrow
+   cargo llvm-cov --features testutils --fail-under-lines 95 --summary-only -p Command-dell_escrow
    ```
 
 2. **Require at least 2 independent code reviews** from team members with merge authority.
@@ -236,7 +236,7 @@ If any of the following occur, **immediately activate a legal hold** via `set_le
 When a legal hold is activated:
 
 1. **Notify stakeholders** (within 1 hour):
-   - Email karis-ky governance list.
+   - Email Command-dell governance list.
    - Notify affected SMEs and investors.
    - Alert legal / compliance.
 
@@ -277,7 +277,7 @@ If the current admin key is compromised:
 
 **For investors:**
 ```
-Subject: karis-ky Escrow Alert: [ESCROW_ID] Temporary Hold
+Subject: Command-dell Escrow Alert: [ESCROW_ID] Temporary Hold
 
 Due to [brief reason: regulatory inquiry / security review / operational issue],
 we have temporarily frozen the escrow for invoice [ESCROW_ID].
@@ -287,7 +287,7 @@ What this means for you:
 - Your principal is safe and held by the contract.
 - We are investigating and will provide an update within [X hours/days].
 
-Questions? Contact support@karis-ky.com.
+Questions? Contact support@Command-dell.com.
 ```
 
 **For governance:**
@@ -309,7 +309,7 @@ Evidence: [links to event logs, storage snapshots, etc.]
 Maintain a **permanent, immutable log** of all deployments:
 
 ```
-Deployment Log (escrow.karis-ky.com, mainnet)
+Deployment Log (escrow.Command-dell.com, mainnet)
 
 Date        | WASM Hash              | Schema Version | Admin Address                       | Trigger         | Status | Notes
 ------------|------------------------|----------------|-------------------------------------|-----------------|--------|-------
@@ -378,20 +378,20 @@ The contract's `admin` (see §1.1) can invoke the following privileged entrypoin
 | Admin power | Worst-case impact | Current mitigation | Recommended mitigation |
 |---|---|---|---|
 | `update_target` | Redirect funding goals; mislead investors about the raise size | `require_auth()` on admin only | Multisig admin (§1.1); emit + monitor `TargetUpdated` events |
-| `update_maturity` (extension) | Extend maturity indefinitely, delaying investor repayment | `require_auth()` on admin only | **Propose/confirm or delay mechanism** — tracked in follow-up [#241](https://github.com/karis-ky/escrow/issues/241); see §7.1 |
+| `update_maturity` (extension) | Extend maturity indefinitely, delaying investor repayment | `require_auth()` on admin only | **Propose/confirm or delay mechanism** — tracked in follow-up [#241](https://github.com/Command-dell/escrow/issues/241); see §7.1 |
 | `update_maturity` (shortening) | Accelerate settlement earlier than investors expect | `require_auth()` on admin only | Out of scope for #241; keep admin-only but monitor events |
 | `lower_cap` | Reduce the funding cap below already-committed amounts | `require_auth()` on admin only | Multisig admin; emit + monitor `CapLowered` events |
 | `set_legal_hold` | Freeze all fund movement (`settle`, `withdraw`, `claim_investor_payout`, `fund`) | `require_auth()` on admin only; reversible by admin | Multisig admin; alerting on `LegalHoldActivated` (§3.1) |
 | `set_dispute_pause` | Halt operations pending dispute resolution | `require_auth()` on admin only | Multisig admin; alerting on `DisputePausedEvt` (§3.1) |
 | `set_rate_limit` | Throttle or block investor actions | `require_auth()` on admin only | Multisig admin; document limits in operator runbook |
-| `upgrade` / `update_current_contract_wasm` | Swap contract code in a single transaction; total loss of funds | `require_auth()` on admin only | **Two-step `propose_upgrade` / `execute_upgrade` with minimum delay** — tracked in follow-up [#242](https://github.com/karis-ky/escrow/issues/242); see §7.2 |
+| `upgrade` / `update_current_contract_wasm` | Swap contract code in a single transaction; total loss of funds | `require_auth()` on admin only | **Two-step `propose_upgrade` / `execute_upgrade` with minimum delay** — tracked in follow-up [#242](https://github.com/Command-dell/escrow/issues/242); see §7.2 |
 | `archive` | Move instance to archived state; halt operations | `require_auth()` on admin only | Multisig admin; require legal-hold clear before archive |
 | `rotate_beneficiary` | Redirect payouts to an attacker-controlled address | `require_auth()` on admin only | Multisig admin; emit + monitor beneficiary-rotation events |
 | `propose_admin` / `accept_admin` | Full transfer of admin authority to attacker | Two-step propose/accept, but **no timelock** (§4.3) | Multisig or DAO contract as `admin`; consider timelock on `accept_admin` |
 
 ### 7.1 `update_maturity` extension guard (follow-up #241)
 
-Maturity **extensions** are the highest-impact non-upgrade power because they indefinitely delay investor repayment. The recommended design (tracked in [#241](https://github.com/karis-ky/escrow/issues/241)) is a propose/confirm or delay mechanism:
+Maturity **extensions** are the highest-impact non-upgrade power because they indefinitely delay investor repayment. The recommended design (tracked in [#241](https://github.com/Command-dell/escrow/issues/241)) is a propose/confirm or delay mechanism:
 
 - `propose_maturity_extension(new_maturity)` records the intent and starts a delay window.
 - `confirm_maturity_extension()` (or a guardian confirmation) executes the extension after the delay elapses.
@@ -401,7 +401,7 @@ Until #241 lands, operators must treat any `update_maturity` extension as a high
 
 ### 7.2 `upgrade` propose/execute flow (follow-up #242)
 
-`upgrade(new_wasm_hash)` currently takes effect immediately on admin authorization, so a single compromised key can swap the contract code in one transaction. The recommended design (tracked in [#242](https://github.com/karis-ky/escrow/issues/242)) is:
+`upgrade(new_wasm_hash)` currently takes effect immediately on admin authorization, so a single compromised key can swap the contract code in one transaction. The recommended design (tracked in [#242](https://github.com/Command-dell/escrow/issues/242)) is:
 
 - `propose_upgrade(new_wasm_hash)` records the pending hash and emits a `UpgradeProposed` event.
 - `execute_upgrade()` applies the pending hash after a minimum delay and emits an `UpgradeExecuted` event.
@@ -413,9 +413,9 @@ Operators should monitor for `UpgradeProposed` events and treat any proposal wit
 
 The following follow-ups track the unmitigated high-impact powers identified above:
 
-- [#240](https://github.com/karis-ky/escrow/issues/240) — Threat model review of all admin-only entrypoints (this section).
-- [#241](https://github.com/karis-ky/escrow/issues/241) — Require a timelock or guardian confirmation for `update_maturity` extensions.
-- [#242](https://github.com/karis-ky/escrow/issues/242) — Guard `upgrade` with a two-step propose/execute and delay.
+- [#240](https://github.com/Command-dell/escrow/issues/240) — Threat model review of all admin-only entrypoints (this section).
+- [#241](https://github.com/Command-dell/escrow/issues/241) — Require a timelock or guardian confirmation for `update_maturity` extensions.
+- [#242](https://github.com/Command-dell/escrow/issues/242) — Guard `upgrade` with a two-step propose/execute and delay.
 
 ---
 

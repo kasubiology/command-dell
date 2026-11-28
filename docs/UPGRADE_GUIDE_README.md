@@ -1,6 +1,6 @@
 # Escrow Multi-Instance Upgrade Documentation
 
-Complete operator guide for safely upgrading karis-ky escrow contracts across multiple live instances on Stellar/Soroban.
+Complete operator guide for safely upgrading Command-dell escrow contracts across multiple live instances on Stellar/Soroban.
 
 ---
 
@@ -339,7 +339,7 @@ For upgrades affecting future versions, update:
 ## 📄 Document index
 
 ```
-/workspaces/KARIS-KY/docs/
+/workspaces/Command-dell/docs/
 ├── UPGRADE_DOCUMENTATION_INDEX.md           ← Navigation and overview
 ├── MULTI_INSTANCE_UPGRADE_GUIDE.md          ← Complete step-by-step guide
 ├── UPGRADE_CHECKLIST.md                     ← Fillable checklist (print)

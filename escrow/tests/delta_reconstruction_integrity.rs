@@ -15,7 +15,7 @@ use soroban_sdk::{
 };
 
 // Use the escrow contract from the lib crate
-use karis_ky_escrow::{LiquifactEscrow, LiquifactEscrowClient, SnapshotDelta, DataKey};
+use command_dell_escrow::{LiquifactEscrow, LiquifactEscrowClient, SnapshotDelta, DataKey};
 
 fn deploy_contract(env: &Env) -> (LiquifactEscrowClient, Address) {
     let id = env.register(LiquifactEscrow, ());

@@ -224,7 +224,7 @@ DAY 4+: Production deployment (Admin-only)
 ## Key files and locations
 
 ```
-/workspaces/KARIS-KY/docs/
+/workspaces/Command-dell/docs/
 ├── CANARY_DEPLOYMENT_STRATEGY.md              (584 lines)
 │   ├─ Part 1: Instance classification
 │   ├─ Part 2: CanaryOperator role

@@ -1,4 +1,4 @@
-//! Real-time yield slippage detection tests for the karis-ky escrow contract.
+//! Real-time yield slippage detection tests for the Command-dell escrow contract.
 //!
 //! Covers the yield slippage anomaly detection feature (#232):
 //! - Configuration of `yield_slippage_threshold` at initialization

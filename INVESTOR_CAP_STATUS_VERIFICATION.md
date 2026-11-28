@@ -256,7 +256,7 @@ pub fn get_investor_cap_status(env: Env) -> InvestorCapStatus {
 
 ## Next Steps
 
-1. **Build Verification:** Run `cargo build --release -p karis-ky_escrow` to verify compilation
+1. **Build Verification:** Run `cargo build --release -p Command-dell_escrow` to verify compilation
 2. **Test Execution:** Run `cargo test test_investor_cap_status` to verify all tests pass
 3. **Coverage Check:** Run `cargo llvm-cov` to ensure coverage stays ≥95%
 4. **Integration:** Run full CI pipeline to verify no regressions

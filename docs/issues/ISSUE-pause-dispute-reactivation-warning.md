@@ -256,7 +256,7 @@ pub fn pause_dispute(env: Env, ticket_id: String, duration_secs: u64) {
 
 ## Environment Context
 
-- **Repository:** `KARIS-KY`
+- **Repository:** `Command-dell`
 - **Contract:** `escrow` (Soroban smart contract)
 - **Affected function:** `LiquifactEscrow::pause_dispute(ticket_id, duration_secs)`
 - **Storage:** `DataKey::DisputePaused`
@@ -313,9 +313,9 @@ pub fn pause_dispute(env: Env, ticket_id: String, duration_secs: u64) {
   - [ ] [State machine](../state-machine.md) or text description clarifies dispute pause as non-reentrant during active state
 
 - [ ] **Verification: CI pass**
-  - `cargo test -p karis-ky_escrow` passes all tests including new ones
-  - `cargo clippy -p karis-ky_escrow -- -D warnings` passes
-  - `cargo llvm-cov -p karis-ky_escrow --fail-under-lines 95` maintains coverage threshold
+  - `cargo test -p Command-dell_escrow` passes all tests including new ones
+  - `cargo clippy -p Command-dell_escrow -- -D warnings` passes
+  - `cargo llvm-cov -p Command-dell_escrow --fail-under-lines 95` maintains coverage threshold
 
 - [ ] **Release notes**
   - [ ] Changelog entry: `pause_dispute` now rejects calls when pause already active (prevents silent overwrite)

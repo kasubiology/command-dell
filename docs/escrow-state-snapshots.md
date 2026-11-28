@@ -1,6 +1,6 @@
 # State Snapshot Recovery Guide
 
-**Purpose:** Emergency recovery and rollback procedures for the karis-ky escrow contract.
+**Purpose:** Emergency recovery and rollback procedures for the Command-dell escrow contract.
 
 ## Off-chain Backup Integrity
 
@@ -304,7 +304,7 @@ If you encounter issues during snapshot/revert:
 1. **Verify admin authorization:** Ensure your admin key/multisig has required signatures.
 2. **Check network:** Verify you are targeting the correct network (testnet vs mainnet).
 3. **Review events:** Query `soroban events` to see if the operation succeeded.
-4. **Contact governance:** If a revert requires approval or if you suspect a bug, escalate to karis-ky governance team.
+4. **Contact governance:** If a revert requires approval or if you suspect a bug, escalate to Command-dell governance team.
 
 ## References
 

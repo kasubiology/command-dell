@@ -39,7 +39,7 @@ def _log_escrow_summary(contract_id, status):
         if status >= 400
         else logging.INFO
     )
-    logging.getLogger("karis_ky.backend").log(
+    logging.getLogger("command_dell.backend").log(
         log_level, json.dumps(record, separators=(",", ":"))
     )
 
@@ -97,14 +97,14 @@ class Handler(BaseHTTPRequestHandler):
         if path == "/api/health":
             self._send_json(200, {
                 "status": "ok",
-                "service": "karis-ky-backend",
+                "service": "Command-dell-backend",
                 "contracts": ["escrow"]
             })
             return
 
         if path == "/api/contract-summary":
             self._send_json(200, {
-                "name": "karis-ky Escrow Contracts",
+                "name": "Command-dell Escrow Contracts",
                 "description": "Soroban smart contracts for invoice liquidity on Stellar.",
                 "entrypoints": ENTRYPOINTS
             })

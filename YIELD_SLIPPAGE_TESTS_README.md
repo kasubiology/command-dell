@@ -56,11 +56,11 @@ cargo test yield_slippage --lib
 
 ## Files Modified
 
-1. `/workspaces/KARIS-KY/escrow/src/tests/yield_slippage.rs`
+1. `/workspaces/Command-dell/escrow/src/tests/yield_slippage.rs`
    - Added 7 new test functions
    - Enhanced existing tests with better documentation
 
-2. `/workspaces/KARIS-KY/docs/escrow-yield-slippage.md`
+2. `/workspaces/Command-dell/docs/escrow-yield-slippage.md`
    - Added 4 new sections/subsections
    - Added 2 reference tables
    - Expanded testing section

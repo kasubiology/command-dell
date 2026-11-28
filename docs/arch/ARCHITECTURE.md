@@ -4,7 +4,7 @@ _Generated from contract code analysis_
 
 ## Overview
 
-The karis-ky escrow contract manages invoice-backed liquidity via role-based authorization, 
+The Command-dell escrow contract manages invoice-backed liquidity via role-based authorization, 
 immutable state transitions, and bounded per-investor storage.
 
 ## Quick Navigation

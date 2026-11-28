@@ -113,7 +113,7 @@ VersionHistory,
 ### Step 2: Verify Compilation
 
 ```bash
-cd /workspaces/KARIS-KY
+cd /workspaces/Command-dell
 cargo check
 # or
 cargo build --release

@@ -124,7 +124,7 @@ Implement the RFC-005 design in the following slices:
 
 ## Environment Context
 
-- **Repository:** `KARIS-KY` Soroban escrow contracts
+- **Repository:** `Command-dell` Soroban escrow contracts
 - **Platform:** Stellar Soroban smart contracts
 - **Language/toolchain:** Rust, Cargo, Soroban SDK
 - **Current schema constant:** `escrow/src/lib.rs` declares `SCHEMA_VERSION = 7`

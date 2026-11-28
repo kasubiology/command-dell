@@ -121,7 +121,7 @@ The v5 → v6 migration is a **redeploy**, not an in-place upgrade. The canonica
 
 ### Phase 2 — Deploy v6 (operator)
 
-- [ ] Build the v6 WASM (`cargo build --target wasm32v1-none --release -p karis_ky_escrow`).
+- [ ] Build the v6 WASM (`cargo build --target wasm32v1-none --release -p command_dell_escrow`).
 - [ ] Deploy to the **same network** as the v5 instance.
 - [ ] Run `scripts/verify_deployment.sh` against the new instance; confirm exit code `0`.
 - [ ] Call `get_version`; confirm it returns `6`.

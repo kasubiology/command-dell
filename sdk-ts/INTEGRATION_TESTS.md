@@ -2,7 +2,7 @@
 
 ## Overview
 
-Comprehensive integration test suite for the karis-ky escrow contract TypeScript SDK, covering the full request-response cycle with XDR encoding validation.
+Comprehensive integration test suite for the Command-dell escrow contract TypeScript SDK, covering the full request-response cycle with XDR encoding validation.
 
 ## Test Suite Structure
 

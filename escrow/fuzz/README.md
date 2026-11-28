@@ -1,6 +1,6 @@
 # Escrow Contract Fuzzing
 
-This directory contains fuzzing harnesses for the karis-ky escrow contract, using [cargo-fuzz](https://rust-fuzz.github.io/book/cargo-fuzz.html) (libfuzzer) to generate random operation sequences and verify contract invariants.
+This directory contains fuzzing harnesses for the Command-dell escrow contract, using [cargo-fuzz](https://rust-fuzz.github.io/book/cargo-fuzz.html) (libfuzzer) to generate random operation sequences and verify contract invariants.
 
 ## Overview
 

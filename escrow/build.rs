@@ -1,4 +1,4 @@
-//! Build script for the karis-ky escrow contract.
+//! Build script for the Command-dell escrow contract.
 //!
 //! Captures build-time metadata (git commit, timestamp, package version) and
 //! embeds it into the WASM artifact via two outputs:

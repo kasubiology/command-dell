@@ -17,7 +17,7 @@ def test_summary_logs_include_escrow_id_for_every_outcome(monkeypatch, caplog):
     monkeypatch.setattr(
         backend_server, "_read_escrow_summary", lambda _contract_id: {"status": "open"}
     )
-    caplog.set_level(logging.INFO, logger="karis_ky.backend")
+    caplog.set_level(logging.INFO, logger="command_dell.backend")
 
     http_server = HTTPServer(("127.0.0.1", 0), backend_server.Handler)
     thread = Thread(target=http_server.serve_forever)

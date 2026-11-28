@@ -1,4 +1,4 @@
-# DEPENDENCIES.md — karis-ky Escrow Dependency Audit Trail
+# DEPENDENCIES.md — Command-dell Escrow Dependency Audit Trail
 
 > **Issue:** #250  
 > **Review cadence:** Quarterly (next review: 2026-10-24)  

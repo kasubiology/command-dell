@@ -1,0 +1,48 @@
+[package]
+name = "Command-dell-sdk"
+version = "0.1.0"
+edition = "2021"
+license.workspace = true
+description = "Rust SDK for Command-dell Escrow Soroban contracts"
+
+[lints]
+workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+# Serialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Stellar SDK
+stellar-sdk = "0.1"
+stellar-strkey = "0.0.8"
+
+# HTTP client
+reqwest = { version = "0.12", features = ["json"], optional = true }
+
+# Async runtime
+tokio = { version = "1", features = ["macros", "rt"], optional = true }
+
+# Error handling
+thiserror = "1.0"
+anyhow = "1.0"
+
+# WASM support
+wasm-bindgen = { version = "0.2", optional = true }
+wasm-bindgen-futures = { version = "0.4", optional = true }
+js-sys = { version = "0.3", optional = true }
+web-sys = { version = "0.3", features = ["Window", "Request", "Response"], optional = true }
+
+# Time
+chrono = { version = "0.4", features = ["serde"] }
+
+[features]
+default = ["native"]
+native = ["reqwest", "tokio"]
+wasm = ["wasm-bindgen", "wasm-bindgen-futures", "js-sys", "web-sys"]
+
+[dev-dependencies]
+tokio = { version = "1", features = ["full"] }

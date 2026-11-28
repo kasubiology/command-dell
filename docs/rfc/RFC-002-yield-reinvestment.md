@@ -1,7 +1,7 @@
 # RFC-002: Yield Reinvestment
 
 **Status:** IMPLEMENTED  
-**Author:** Product Team (@karis-ky)  
+**Author:** Product Team (@Command-dell)  
 **Date Proposed:** 2026-07-27  
 **Target Release:** v1.5 (Q4 2026)  
 
@@ -391,7 +391,7 @@ T=40 days: Reserve naturally expires. Cron job (off-chain):
 ## References
 
 - **ADR-005 (Tiered Yield):** [`docs/adr/ADR-005-tiered-yield.md`](../adr/ADR-005-tiered-yield.md)
-- **GitHub Issue #892:** "Enable yield auto-reinvestment" (karis-ky/escrow-contracts#892)
+- **GitHub Issue #892:** "Enable yield auto-reinvestment" (Command-dell/escrow-contracts#892)
 - **Related RFC:** RFC-001 (Multi-Token) — may need coordination on settlement flows
 - **Related RFC:** RFC-003 (Registry) — reinvestment matching could benefit from registry lookup
 

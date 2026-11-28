@@ -125,11 +125,11 @@ fn compute_investor_payout_cached(
 
 ### 3. Off-Contract Parallel Library
 
-**New crate:** `karis-ky-yield-parallel` (separate from contract)
+**New crate:** `Command-dell-yield-parallel` (separate from contract)
 
 ```toml
 [package]
-name = "karis_ky_yield_parallel"
+name = "command_dell_yield_parallel"
 version = "0.1.0"
 
 [dependencies]
@@ -206,7 +206,7 @@ impl YieldCompute {
 **Usage in backend/indexer:**
 
 ```rust
-use karis_ky_yield_parallel::YieldCompute;
+use command_dell_yield_parallel::YieldCompute;
 
 // After settlement, compute all payouts in parallel
 let compute = YieldCompute {
@@ -229,7 +229,7 @@ default = []
 parallel-yield = []
 
 [dev-dependencies]
-karis_ky_yield_parallel = { path = "../../yield-parallel", optional = true }
+command_dell_yield_parallel = { path = "../../yield-parallel", optional = true }
 ```
 
 ### 5. In-Contract New Entrypoint (Optional)
@@ -275,7 +275,7 @@ fn bench_compute_payouts_batch_vs_sequential(b: &mut Bencher) {
 
 #[bench]
 fn bench_compute_payouts_parallel_offchain(b: &mut Bencher) {
-    use karis_ky_yield_parallel::YieldCompute;
+    use command_dell_yield_parallel::YieldCompute;
     
     let investor_data: Vec<InvestorData> = (0..1000)
         .map(|i| InvestorData {

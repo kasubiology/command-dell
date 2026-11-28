@@ -179,8 +179,8 @@ With these events emitted and indexed:
 CI Workflow: `.github/workflows/ci.yml`
 
 The following steps verify the implementation:
-1. **Formatting check**: `cargo fmt -p karis_ky_escrow -- --check`
-2. **Linting**: `cargo clippy -p karis_ky_escrow -- -D warnings`
+1. **Formatting check**: `cargo fmt -p command_dell_escrow -- --check`
+2. **Linting**: `cargo clippy -p command_dell_escrow -- -D warnings`
 3. **Compilation**: `cargo build`
 4. **Unit tests**: `cargo test` (includes new batch event tests)
 5. **Integration tests**: Existing integration suite covers fund gating behavior

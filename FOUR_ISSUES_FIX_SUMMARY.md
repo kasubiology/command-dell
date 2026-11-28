@@ -1,6 +1,6 @@
 # Four Issues Fix Summary
 
-This document summarizes the implementation of fixes for four audit-trail and test-coverage gaps in the KARIS-KY escrow system.
+This document summarizes the implementation of fixes for four audit-trail and test-coverage gaps in the Command-dell escrow system.
 
 ## Issue 1: Delegation Events (COMPLETE ✅)
 

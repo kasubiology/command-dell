@@ -6,7 +6,7 @@ This document summarizes the fixes applied to address four GitHub issues:
 
 **Problem:** The TypeScript SDK types were missing 10+ error codes from the Rust contract errors.rs, causing test failures when new error codes were added to the contract.
 
-**Solution:** Updated `/workspaces/KARIS-KY/sdk-ts/src/types.ts` to include all 118 error codes from the Rust contract.
+**Solution:** Updated `/workspaces/Command-dell/sdk-ts/src/types.ts` to include all 118 error codes from the Rust contract.
 
 ### Changes Made:
 
@@ -179,7 +179,7 @@ if from_version == 7 && SCHEMA_VERSION > 7 {
 
 ### Issue 1 - Error Coverage
 ```bash
-cd /workspaces/KARIS-KY/sdk-ts
+cd /workspaces/Command-dell/sdk-ts
 npm install
 npm test -- src/__tests__/escrow-error-coverage.test.ts
 # Expected: ✓ PASS
@@ -187,7 +187,7 @@ npm test -- src/__tests__/escrow-error-coverage.test.ts
 
 ### Issues 2, 3, 4 - Rust Contract (Future Verification)
 ```bash
-cd /workspaces/KARIS-KY/escrow
+cd /workspaces/Command-dell/escrow
 cargo test clone_settled_escrow  # All clone tests
 cargo test dry_run_migrate        # New dry-run migration test
 # Expected: All tests pass
@@ -197,10 +197,10 @@ cargo test dry_run_migrate        # New dry-run migration test
 
 ## Files Modified
 
-1. `/workspaces/KARIS-KY/sdk-ts/src/types.ts` — Error code sync
-2. `/workspaces/KARIS-KY/escrow/src/contract.rs` — Dry-run endpoint
-3. `/workspaces/KARIS-KY/escrow/src/admin.rs` — Dry-run implementation
-4. `/workspaces/KARIS-KY/escrow/src/tests/clone.rs` — Clone auth and isolation tests
+1. `/workspaces/Command-dell/sdk-ts/src/types.ts` — Error code sync
+2. `/workspaces/Command-dell/escrow/src/contract.rs` — Dry-run endpoint
+3. `/workspaces/Command-dell/escrow/src/admin.rs` — Dry-run implementation
+4. `/workspaces/Command-dell/escrow/src/tests/clone.rs` — Clone auth and isolation tests
 
 ---
 

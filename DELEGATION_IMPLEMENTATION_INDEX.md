@@ -242,24 +242,24 @@ cargo test
 cargo test delegation
 
 # Lint check
-cargo clippy -p karis-ky_escrow -- -D warnings
+cargo clippy -p Command-dell_escrow -- -D warnings
 
 # Coverage analysis
-cargo llvm-cov --features testutils --fail-under-lines 95 -p karis-ky_escrow
+cargo llvm-cov --features testutils --fail-under-lines 95 -p Command-dell_escrow
 ```
 
 ### Build WASM
 ```bash
 rustup target add wasm32v1-none
-cargo build --target wasm32v1-none --release -p karis-ky_escrow
-# Output: target/wasm32v1-none/release/karis-ky_escrow.wasm
+cargo build --target wasm32v1-none --release -p Command-dell_escrow
+# Output: target/wasm32v1-none/release/Command-dell_escrow.wasm
 ```
 
 ### Deployment (On-chain)
 ```bash
 # Soroban CLI with WASM hash governance approval
 stellar contract deploy \
-  --wasm "target/wasm32v1-none/release/karis-ky_escrow.wasm" \
+  --wasm "target/wasm32v1-none/release/Command-dell_escrow.wasm" \
   --source-account $DEPLOYER_KEY \
   --network testnet
 ```

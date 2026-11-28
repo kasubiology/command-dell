@@ -1,6 +1,6 @@
 # Liquifact Escrow Typed Error Codes
 
-karis-ky escrow emits typed Soroban contract errors through [`EscrowError`](../escrow/src/lib.rs).
+Command-dell escrow emits typed Soroban contract errors through [`EscrowError`](../escrow/src/lib.rs).
 Client SDKs **must branch on the numeric `ContractError(code)` value**, not on panic strings or
 diagnostic text.
 

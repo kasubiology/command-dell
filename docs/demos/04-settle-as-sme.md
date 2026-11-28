@@ -210,7 +210,7 @@ InvestorPayoutClaimed INV001  investor=GINV1...
 InvestorPayoutClaimed INV001  investor=GINV2...
 ```
 
-_"Five categories of events across the four demos. Indexers and the karis-ky
+_"Five categories of events across the four demos. Indexers and the Command-dell
 backend subscribe to these to update their off-chain state."_
 
 ---

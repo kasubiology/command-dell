@@ -183,7 +183,7 @@ Implement **per-ledger rate-limiting**:
 All documents are in the repository root:
 
 ```
-/workspaces/KARIS-KY/
+/workspaces/Command-dell/
 ├── ISSUE_SUMMARY_ATTESTATION_RATE_LIMIT.md
 ├── SECURITY_ISSUE_ATTESTATION_RATE_LIMIT.md
 └── README_SECURITY_ISSUE_ATTESTATION_RATE_LIMIT.md (this file)

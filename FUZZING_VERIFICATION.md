@@ -126,7 +126,7 @@ Beyond the acceptance criteria, the implementation includes:
 ## File Structure
 
 ```
-/workspaces/KARIS-KY/
+/workspaces/Command-dell/
 ├── FUZZING_IMPLEMENTATION.md          ✅ 456 lines - Technical details
 ├── FUZZING_GUIDE.md                   ✅ 318 lines - User guide
 ├── FUZZING_VERIFICATION.md            ✅ This file
@@ -150,11 +150,11 @@ Beyond the acceptance criteria, the implementation includes:
 
 ```bash
 # Verify fuzz directory exists
-ls -la /workspaces/KARIS-KY/escrow/fuzz/
+ls -la /workspaces/Command-dell/escrow/fuzz/
 # Expected: Cargo.toml, README.md, fuzz_targets/, .gitignore
 
 # Verify fuzz targets
-ls -la /workspaces/KARIS-KY/escrow/fuzz/fuzz_targets/
+ls -la /workspaces/Command-dell/escrow/fuzz/fuzz_targets/
 # Expected: 3 .rs files
 ```
 
@@ -165,7 +165,7 @@ ls -la /workspaces/KARIS-KY/escrow/fuzz/fuzz_targets/
 ```bash
 # Check for cargo-fuzz metadata
 grep -n "cargo-fuzz\|#!\[no_main\]\|fuzz_target!" \
-  /workspaces/KARIS-KY/escrow/fuzz/fuzz_targets/escrow_funding_operations.rs
+  /workspaces/Command-dell/escrow/fuzz/fuzz_targets/escrow_funding_operations.rs
 ```
 
 **Status:** ✅ Proper cargo-fuzz structure
@@ -174,7 +174,7 @@ grep -n "cargo-fuzz\|#!\[no_main\]\|fuzz_target!" \
 
 ```bash
 # Count invariant assertions
-grep -c "INVARIANT" /workspaces/KARIS-KY/escrow/fuzz/fuzz_targets/*.rs
+grep -c "INVARIANT" /workspaces/Command-dell/escrow/fuzz/fuzz_targets/*.rs
 ```
 
 **Status:** ✅ 21 distinct invariants across 3 targets
@@ -184,7 +184,7 @@ grep -c "INVARIANT" /workspaces/KARIS-KY/escrow/fuzz/fuzz_targets/*.rs
 ```bash
 # Verify Cargo.toml has required deps
 grep -E "libfuzzer-sys|arbitrary|soroban-sdk" \
-  /workspaces/KARIS-KY/escrow/fuzz/Cargo.toml
+  /workspaces/Command-dell/escrow/fuzz/Cargo.toml
 ```
 
 **Status:** ✅ All dependencies configured

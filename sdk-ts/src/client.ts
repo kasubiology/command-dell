@@ -1,4 +1,4 @@
-// karis-ky Escrow SDK — Client Wrapper
+// Command-dell Escrow SDK — Client Wrapper
 //
 // Provides a typed client for invoking the LiquifactEscrow Soroban contract.
 // All numeric values use string representation for i128/u64/i64 precision.
@@ -143,7 +143,7 @@ export interface SorobanEventQuery {
 // EscrowClient
 // ---------------------------------------------------------------------------
 
-/** Typed client for the karis-ky LiquifactEscrow contract. */
+/** Typed client for the Command-dell LiquifactEscrow contract. */
 export class EscrowClient {
   private contractId: string;
   private rpc: SorobanRpcClient;
@@ -158,7 +158,7 @@ export class EscrowClient {
     this.contractId = config.contractId || "";
     this.rpc = rpcClient;
     this.spec = config.spec || null;
-    this.specUrl = config.specUrl || "https://spec.karis-ky.com/escrow/spec.json";
+    this.specUrl = config.specUrl || "https://spec.Command-dell.com/escrow/spec.json";
   }
 
   // ---- Spec loading ----

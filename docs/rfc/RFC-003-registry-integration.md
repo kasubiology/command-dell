@@ -1,7 +1,7 @@
 # RFC-003: Registry Integration
 
 **Status:** IMPLEMENTED  
-**Author:** Platform Architecture (@karis-ky)  
+**Author:** Platform Architecture (@Command-dell)  
 **Date Proposed:** 2026-06-15  
 **Date Accepted:** 2026-07-10  
 **Target Release:** v1.4 (Q3 2026)  
@@ -407,7 +407,7 @@ Registry is **external to escrow contract**. Escrow changes minimal:
 
 ## References
 
-- **GitHub Issue #756:** "Enable escrow discovery via registry" (karis-ky/escrow-contracts#756)
+- **GitHub Issue #756:** "Enable escrow discovery via registry" (Command-dell/escrow-contracts#756)
 - **Soroswap Registry Pattern:** https://github.com/soroswap/soroswap-core (external reference)
 - **Related RFC:** RFC-002 (Yield Reinvestment) — could benefit from registry for reinvestment matching
 

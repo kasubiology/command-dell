@@ -28,7 +28,7 @@ SnapshotDeltaChain,
 SnapshotDelta(u32),
 ```
 
-**Location**: `/workspaces/KARIS-KY/escrow/src/storage.rs` (added after `LegalHoldProposalExpiresAt`)
+**Location**: `/workspaces/Command-dell/escrow/src/storage.rs` (added after `LegalHoldProposalExpiresAt`)
 
 **Rationale**:
 - **FullSnapshot**: Stores the baseline state from which the delta chain is applied, enabling reconstruction without recalculating from genesis.
@@ -57,7 +57,7 @@ pub(crate) fn reconstruct_snapshot_from_deltas(env: &Env) -> Result<InvoiceEscro
 
 **Fallback Behavior**: If `SnapshotDeltaChain` is absent, returns current `Escrow` unchanged (graceful degradation for pre-delta instances).
 
-**Location**: `/workspaces/KARIS-KY/escrow/src/lib.rs` lines 7659–7768
+**Location**: `/workspaces/Command-dell/escrow/src/lib.rs` lines 7659–7768
 
 ### 3. Comprehensive Test Suite (escrow/tests/delta_reconstruction_integrity.rs)
 
@@ -111,7 +111,7 @@ Eight integration tests validate the reconstruction algorithm under real Soroban
 - Delta 4 incorrectly references delta 3
 - Expects failure, confirming validation happens for all deltas, not just the head
 
-**Location**: `/workspaces/KARIS-KY/escrow/tests/delta_reconstruction_integrity.rs` (1–564 lines)
+**Location**: `/workspaces/Command-dell/escrow/tests/delta_reconstruction_integrity.rs` (1–564 lines)
 
 ### 4. Documentation Updates (docs/adr/ADR-009-delta-encoded-snapshots.md)
 
@@ -139,7 +139,7 @@ Added detailed descriptions of four critical test categories:
    - Validation steps
    - Importance statement
 
-**Location**: `/workspaces/KARIS-KY/docs/adr/ADR-009-delta-encoded-snapshots.md` lines 186–220
+**Location**: `/workspaces/Command-dell/docs/adr/ADR-009-delta-encoded-snapshots.md` lines 186–220
 
 ### 5. Type Exports (escrow/src/lib.rs)
 
@@ -150,9 +150,9 @@ mod types;
 pub use types::{SnapshotDelta, InvoiceEscrow};
 ```
 
-**Location**: `/workspaces/KARIS-KY/escrow/src/lib.rs` lines 299–301
+**Location**: `/workspaces/Command-dell/escrow/src/lib.rs` lines 299–301
 
-**Rationale**: Integration tests run outside the contract binary and need access to `SnapshotDelta` and `DataKey` types. These are now publicly exported from the `karis_ky_escrow` crate.
+**Rationale**: Integration tests run outside the contract binary and need access to `SnapshotDelta` and `DataKey` types. These are now publicly exported from the `command_dell_escrow` crate.
 
 ## Acceptance Criteria
 
@@ -241,7 +241,7 @@ To verify this implementation:
 
 ```bash
 # Build the contract (requires Rust/Cargo)
-cd /workspaces/KARIS-KY/escrow
+cd /workspaces/Command-dell/escrow
 cargo build
 
 # Run the new tests
@@ -260,8 +260,8 @@ cargo test delta_reconstruction_integrity
 
 ## References
 
-- **ADR-009**: `/workspaces/KARIS-KY/docs/adr/ADR-009-delta-encoded-snapshots.md`
-- **Storage Keys**: `/workspaces/KARIS-KY/escrow/src/storage.rs`
-- **Reconstruction Implementation**: `/workspaces/KARIS-KY/escrow/src/lib.rs` (lines 7659–7768)
-- **Test Suite**: `/workspaces/KARIS-KY/escrow/tests/delta_reconstruction_integrity.rs`
-- **Storage Evolution ADR**: `/workspaces/KARIS-KY/docs/adr/ADR-007-storage-key-evolution.md`
+- **ADR-009**: `/workspaces/Command-dell/docs/adr/ADR-009-delta-encoded-snapshots.md`
+- **Storage Keys**: `/workspaces/Command-dell/escrow/src/storage.rs`
+- **Reconstruction Implementation**: `/workspaces/Command-dell/escrow/src/lib.rs` (lines 7659–7768)
+- **Test Suite**: `/workspaces/Command-dell/escrow/tests/delta_reconstruction_integrity.rs`
+- **Storage Evolution ADR**: `/workspaces/Command-dell/docs/adr/ADR-007-storage-key-evolution.md`

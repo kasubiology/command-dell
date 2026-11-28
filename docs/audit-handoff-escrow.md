@@ -1,6 +1,6 @@
-# karis-ky Escrow — Audit Handoff Bundle
+# Command-dell Escrow — Audit Handoff Bundle
 
-**Contract:** `karis-ky_escrow` (`escrow/src/lib.rs`)
+**Contract:** `Command-dell_escrow` (`escrow/src/lib.rs`)
 **Schema version:** 7 (`SCHEMA_VERSION`)
 **Soroban SDK:** 25.0
 **Stellar protocol:** SEP-41 token interface
@@ -164,7 +164,7 @@ The Soroban host model executes each host function to completion before allowing
 Soroban contracts do not support the classic EVM reentrancy attack pattern:
 
 - The Soroban host executes each cross-contract call to completion before returning to the caller.
-- There is no mechanism for a token contract to re-enter `karis-ky_escrow` mid-execution.
+- There is no mechanism for a token contract to re-enter `Command-dell_escrow` mid-execution.
 - The pre/post balance checks in `transfer_funding_token_with_balance_checks` are a **defense-in-depth** against non-compliant token behavior (fee-on-transfer, balance manipulation), not a reentrancy guard.
 
 No reentrancy vectors were identified.
@@ -318,8 +318,8 @@ Token-transfer security tests are split across two dedicated modules:
 Run locally:
 
 ```bash
-cargo test -p karis-ky_escrow
-cargo llvm-cov --features testutils --fail-under-lines 95 --summary-only -p karis-ky_escrow
+cargo test -p Command-dell_escrow
+cargo llvm-cov --features testutils --fail-under-lines 95 --summary-only -p Command-dell_escrow
 ```
 
 ---

@@ -45,7 +45,7 @@ Pre-deployment verification checklist covering multisig governance, HSM key stor
 ### Overview
 Implemented `DisputePaused` state for admin-gated temporary escrow freezes independent of legal holds. Features include auto-expiration, event logging, and integration with fund/settle/withdraw blocking.
 
-### Changes to `/workspaces/KARIS-KY/escrow/src/lib.rs`
+### Changes to `/workspaces/Command-dell/escrow/src/lib.rs`
 
 #### Error Codes Added
 - `DisputePausedBlocksFunding` (165)
@@ -101,7 +101,7 @@ Implemented `DisputePaused` state for admin-gated temporary escrow freezes indep
 - Changelog entry: "Added `DisputePaused` state for temporary dispute resolution (separate from legal hold) — Additive keys — no `migrate` call required"
 - Backward compatible; old instances default to no pause
 
-### Changes to `/workspaces/KARIS-KY/escrow/src/tests/admin.rs`
+### Changes to `/workspaces/Command-dell/escrow/src/tests/admin.rs`
 
 #### Test Suite (11 tests)
 1. **test_pause_dispute_success** — Verify pause state set correctly with ticket_id and duration
@@ -116,7 +116,7 @@ Implemented `DisputePaused` state for admin-gated temporary escrow freezes indep
 10. **test_dispute_pause_event_emitted_on_pause** — DisputePausedEvt emitted with correct fields
 11. **test_dispute_pause_event_emitted_on_resume** — DisputePausedEvt emitted on resume with action=0
 
-### Changes to `/workspaces/KARIS-KY/README.md`
+### Changes to `/workspaces/Command-dell/README.md`
 
 #### Schema Version Changelog (Updated)
 - Added row 7: dispute pause feature with additive keys upgrade path
@@ -165,10 +165,10 @@ Implemented `DisputePaused` state for admin-gated temporary escrow freezes indep
 
 ## Files Modified
 
-1. `/workspaces/KARIS-KY/docs/DEPLOYER_SECURITY.md` (NEW) — 377 lines
+1. `/workspaces/Command-dell/docs/DEPLOYER_SECURITY.md` (NEW) — 377 lines
    - Comprehensive deployer guide with key management, audit, monitoring, incident response
 
-2. `/workspaces/KARIS-KY/escrow/src/lib.rs`
+2. `/workspaces/Command-dell/escrow/src/lib.rs`
    - Added 7 error codes (165–171)
    - Added DisputePauseState struct and DisputePausedEvt event
    - Added DataKey::DisputePaused variant
@@ -177,10 +177,10 @@ Implemented `DisputePaused` state for admin-gated temporary escrow freezes indep
    - Updated SCHEMA_VERSION 6 → 7
    - Added DisputePauseState to module documentation
 
-3. `/workspaces/KARIS-KY/escrow/src/tests/admin.rs`
+3. `/workspaces/Command-dell/escrow/src/tests/admin.rs`
    - Added 11 comprehensive test cases for dispute pause feature (169 lines)
 
-4. `/workspaces/KARIS-KY/README.md`
+4. `/workspaces/Command-dell/README.md`
    - Updated schema version changelog table
    - Updated public entrypoints table (added 4 new functions)
    - Updated test organization table

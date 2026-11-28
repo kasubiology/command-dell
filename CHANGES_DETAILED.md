@@ -2,7 +2,7 @@
 
 ## File-by-File Summary
 
-### 1. `/workspaces/KARIS-KY/escrow/src/events.rs`
+### 1. `/workspaces/Command-dell/escrow/src/events.rs`
 
 **Lines 44-50 (NEW - FundingDeadlineSet event)**
 
@@ -24,7 +24,7 @@ pub struct FundingDeadlineSet {
 
 ---
 
-### 2. `/workspaces/KARIS-KY/escrow/src/funding.rs`
+### 2. `/workspaces/Command-dell/escrow/src/funding.rs`
 
 **Lines 371-378 (NEW - Event emission)**
 
@@ -44,7 +44,7 @@ Located in `init_internal()` immediately after `EscrowInitialized` event:
 
 ---
 
-### 3. `/workspaces/KARIS-KY/escrow/src/tests.rs`
+### 3. `/workspaces/Command-dell/escrow/src/tests.rs`
 
 **Line 12 (MODIFIED - Added FundingDeadlineSet import)**
 
@@ -102,7 +102,7 @@ mod external_calls;
 
 ---
 
-### 4. `/workspaces/KARIS-KY/escrow/src/tests/health_warnings.rs`
+### 4. `/workspaces/Command-dell/escrow/src/tests/health_warnings.rs`
 
 **Lines 522-751 (NEW - 5 maturity semantics tests)**
 
@@ -141,7 +141,7 @@ mod external_calls;
 
 ---
 
-### 5. `/workspaces/KARIS-KY/escrow/src/tests/event_schema_conformance.rs`
+### 5. `/workspaces/Command-dell/escrow/src/tests/event_schema_conformance.rs`
 
 **NEW FILE (~400 lines)**
 
@@ -190,7 +190,7 @@ mod external_calls;
 
 ---
 
-### 6. `/workspaces/KARIS-KY/docs/EVENT_SCHEMA.md`
+### 6. `/workspaces/Command-dell/docs/EVENT_SCHEMA.md`
 
 **Line 50: Updated event count**
 - Before: "The event catalog below lists 24 event structs."

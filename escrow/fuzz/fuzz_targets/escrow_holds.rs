@@ -3,7 +3,7 @@ use arbitrary::Arbitrary;
 use libfuzzer_sys::fuzz_target;
 use soroban_sdk::{testutils::*, Address, Env, String};
 
-use karis_ky_escrow::{DataKey, InvoiceEscrow, LiquifactEscrow, LiquifactEscrowClient};
+use command_dell_escrow::{DataKey, InvoiceEscrow, LiquifactEscrow, LiquifactEscrowClient};
 
 #[derive(Arbitrary, Debug)]
 struct HoldSequence {

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-backup_escrow_state.py — Off-chain point-in-time snapshot of karis-ky escrow state.
+backup_escrow_state.py — Off-chain point-in-time snapshot of Command-dell escrow state.
 
 Queries all read-only entrypoints via the Stellar/Soroban RPC and writes a
 timestamped JSON file.  No contract auth is required; no on-chain storage is
@@ -391,7 +391,7 @@ load_snapshot = import_snapshot
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(
-        description="Off-chain point-in-time snapshot of karis-ky escrow state.",
+        description="Off-chain point-in-time snapshot of Command-dell escrow state.",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog=__doc__,
     )

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-WASM size check script for karis-ky escrow contract.
+WASM size check script for Command-dell escrow contract.
 
 Usage:
     python3 scripts/check_wasm_size.py [--wasm PATH] [--baseline PATH] [--record]
@@ -22,7 +22,7 @@ from pathlib import Path
 # ---------------------------------------------------------------------------
 # Defaults
 # ---------------------------------------------------------------------------
-DEFAULT_WASM = "target/wasm32-unknown-unknown/release/karis_ky_escrow.wasm"
+DEFAULT_WASM = "target/wasm32-unknown-unknown/release/command_dell_escrow.wasm"
 DEFAULT_BASELINE = "scripts/wasm_size_baseline.json"
 
 ABSOLUTE_LIMIT_BYTES = 1_000_000          # 1 MB hard cap
@@ -192,7 +192,7 @@ def check_size(wasm_path: Path, baseline_path: Path, record: bool) -> int:
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="Check karis-ky escrow WASM artifact size against baseline."
+        description="Check Command-dell escrow WASM artifact size against baseline."
     )
     parser.add_argument(
         "--wasm",

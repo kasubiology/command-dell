@@ -2,7 +2,7 @@
 
 ## Overview
 
-This implementation adds automatic yield distribution snapshot capability to the KARIS-KY escrow contract. The feature allows settlement to pre-compute and store per-investor yield amounts, enabling batch claim operations and reducing the need for individual `claim_investor_payout` calls.
+This implementation adds automatic yield distribution snapshot capability to the Command-dell escrow contract. The feature allows settlement to pre-compute and store per-investor yield amounts, enabling batch claim operations and reducing the need for individual `claim_investor_payout` calls.
 
 ## Key Features
 

@@ -259,10 +259,10 @@ assert_eq!(warning, 4004); // Funding stalled!
 
 | File | Changes |
 |------|---------|
-| `/workspaces/KARIS-KY/escrow/src/lib.rs` | Added DataKey variants, updated compute_and_emit_health_warning, updated fund_impl, updated init signature |
-| `/workspaces/KARIS-KY/escrow/src/tests/health_warnings.rs` | Added 6 new test cases |
-| `/workspaces/KARIS-KY/docs/adr/ADR-008-escrow-health-warnings.md` | Updated warning codes table, computation logic, storage keys, testing section |
-| `/workspaces/KARIS-KY/README.md` | Added check_escrow_health to entrypoint table |
+| `/workspaces/Command-dell/escrow/src/lib.rs` | Added DataKey variants, updated compute_and_emit_health_warning, updated fund_impl, updated init signature |
+| `/workspaces/Command-dell/escrow/src/tests/health_warnings.rs` | Added 6 new test cases |
+| `/workspaces/Command-dell/docs/adr/ADR-008-escrow-health-warnings.md` | Updated warning codes table, computation logic, storage keys, testing section |
+| `/workspaces/Command-dell/README.md` | Added check_escrow_health to entrypoint table |
 
 ---
 

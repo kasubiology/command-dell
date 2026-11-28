@@ -2,7 +2,7 @@
 
 ## Executive Summary
 
-Successfully implemented a **guardian-based legal hold mechanism** for the KARIS-KY escrow contract that enforces guardian/admin distinctness at **configuration time** (init), not proposal time. This prevents invalid states from ever being stored on-chain.
+Successfully implemented a **guardian-based legal hold mechanism** for the Command-dell escrow contract that enforces guardian/admin distinctness at **configuration time** (init), not proposal time. This prevents invalid states from ever being stored on-chain.
 
 ## What Was Delivered
 
@@ -142,7 +142,7 @@ Hold NOT active yet
 4. **Changes Summary** - Detailed code changes with line numbers
 5. **Line Reference** - Quick navigation guide
 
-All documents located in `/workspaces/KARIS-KY/`
+All documents located in `/workspaces/Command-dell/`
 
 ## Test Results Summary
 
@@ -191,7 +191,7 @@ Checklist:
 ## Questions & Support
 
 For questions about this implementation:
-- See documentation files in `/workspaces/KARIS-KY/`
+- See documentation files in `/workspaces/Command-dell/`
 - Review inline code comments in `lib.rs`
 - Check test cases in `legal_hold.rs`
 - Reference ADR-004 for legal hold philosophy

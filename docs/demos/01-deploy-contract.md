@@ -29,18 +29,18 @@ rustup target add wasm32v1-none
 _"That's idempotent — if the target is already installed it's a no-op."_
 
 ```bash
-cargo build --target wasm32v1-none --release -p karis-ky_escrow
+cargo build --target wasm32v1-none --release -p Command-dell_escrow
 ```
 
 _"The release build produces an optimised WASM artifact."_
 
 ```bash
-ls -lh target/wasm32v1-none/release/karis-ky_escrow.wasm
+ls -lh target/wasm32v1-none/release/Command-dell_escrow.wasm
 ```
 
 **Expected output:**
 ```
--rw-r--r-- 1 user user 143K Jul 25 09:00 target/wasm32v1-none/release/karis-ky_escrow.wasm
+-rw-r--r-- 1 user user 143K Jul 25 09:00 target/wasm32v1-none/release/Command-dell_escrow.wasm
 ```
 
 _"Good. We have a WASM file. The exact size will vary with the release."_
@@ -155,7 +155,7 @@ owns the contract instance."_
 
 ```bash
 CONTRACT_ID=$(stellar contract deploy \
-  --wasm target/wasm32v1-none/release/karis-ky_escrow.wasm \
+  --wasm target/wasm32v1-none/release/Command-dell_escrow.wasm \
   --source admin \
   --network local)
 
@@ -214,7 +214,7 @@ _"Copy these exports into your shell session before running Demo 02."_
 
 | Step | What happened |
 |------|---------------|
-| Build | `cargo build --target wasm32v1-none --release` produced `karis-ky_escrow.wasm` |
+| Build | `cargo build --target wasm32v1-none --release` produced `Command-dell_escrow.wasm` |
 | Start node | `stellar container start local` launched a Soroban standalone validator |
 | Identities | Five named keypairs created and funded from the local friendbot |
 | Token | Native XLM wrapped as a SEP-41 token via `stellar contract asset deploy` |

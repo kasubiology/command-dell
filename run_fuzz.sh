@@ -1,5 +1,5 @@
 #!/bin/bash
-# Quick fuzzing runner for karis-ky escrow contract
+# Quick fuzzing runner for Command-dell escrow contract
 # Usage: ./run_fuzz.sh [target] [duration] [workers]
 
 set -e
@@ -28,7 +28,7 @@ GREEN='\033[0;32m'
 YELLOW='\033[1;33m'
 NC='\033[0m' # No Color
 
-echo -e "${GREEN}=== Karis-KY Escrow Fuzzer ===${NC}"
+echo -e "${GREEN}=== Command-dell Escrow Fuzzer ===${NC}"
 echo "Target: $TARGET"
 echo "Duration: ${DURATION}s"
 echo "Workers: $WORKERS"

@@ -1,4 +1,4 @@
-# karis-ky Escrow State Machine Implementation — Issue #271
+# Command-dell Escrow State Machine Implementation — Issue #271
 
 **Status:** Complete ✅
 
